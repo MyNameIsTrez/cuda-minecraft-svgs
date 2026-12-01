@@ -212,11 +212,11 @@ class Iso:
         return out
 
     def block(self, x, y, z, top, side=None, size=1.0, tint=None, tint_op=0.45,
-              show=("left", "right", "top")):
+              show=("left", "right", "top"), edge=True):
         side = side or top
         return self.tex_box(x, y, z, size, size, size,
                             {"top": (top, None), "left": (side, None), "right": (side, None)},
-                            tint, tint_op, show)
+                            tint, tint_op, show, edge)
 
     def slab(self, x, y, z, nx, h, nz, tex):
         """nx * nz blocks of a one-texture slab of height h (top and the two visible sides)."""
@@ -550,6 +550,78 @@ def fig_order():
     return svg(W, H, body, "Shared memory and syncthreads inside a block, no ordering between blocks, kernel launches as stages")
 
 
+# --------------------------------------------------------------------------
+# One terrain for the whole figure: a block-level heightmap of the 64 x 48 block world
+# (4 x 3 subchunks wide). The world view samples it in 4-block tiles, the zoomed
+# subchunk draws it block by block, so both show the same grass, dirt and stone.
+# --------------------------------------------------------------------------
+def _surface(X, Z):
+    # a plateau (at least 18 blocks high) under the highlighted subchunk, sloping off around it
+    d = math.hypot(max(48 - X, 0, X - 63), max(32 - Z, 0, Z - 47))
+    return max(18 - 0.5 * d, 15 + 4.5 * math.sin(0.11 * X + 0.6) + 3.5 * math.sin(0.15 * Z + 1.3)
+            + 2.5 * math.sin(0.09 * (X + Z) + 2) + 1.2 * math.sin(0.35 * X + 0.2 * Z)
+            + 4 * math.exp(-((X - 54) ** 2 + (Z - 40) ** 2) / (2 * 11 ** 2)) + 0.698)
+
+
+def surface_height(X, Z):
+    """Number of solid blocks in world column (X, Z): y = 0 .. height - 1."""
+    return max(4, round(_surface(X, Z)))
+
+
+def tile_height(tx, tz):
+    """The same terrain at 4-block resolution (one tile = 4 x 4 x 4 blocks)."""
+    return round(sum(surface_height(4 * tx + i, 4 * tz + j) for i in range(4) for j in range(4)) / 64)
+
+
+def _material(y, top, dirt_depth):
+    if y == top - 1:
+        return ("grass_top", "grass_side")
+    if y >= top - 1 - dirt_depth:
+        return ("dirt", "dirt")
+    return ("stone", "stone")
+
+
+def terrain_voxels(iso, nx, nz, height, dirt_depth, y_base=0, edge=True):
+    """Draw solid columns far to near, emitting only the faces a viewer can see.
+
+    height(x, z) = solid blocks counted from y_base's world origin; y_base shifts the drawing
+    window up (used for the zoomed subchunk, which only shows world y >= y_base).
+    """
+    out = []
+    for x in range(nx):
+        for z in range(nz):
+            h = height(x, z)
+            for y in range(max(0, y_base), h):
+                show = []
+                if z + 1 >= nz or height(x, z + 1) <= y:
+                    show.append("left")
+                if x + 1 >= nx or height(x + 1, z) <= y:
+                    show.append("right")
+                if y == h - 1:
+                    show.append("top")
+                if not show:
+                    continue
+                top, side = _material(y, h, dirt_depth)
+                out += iso.block(x, y - y_base, z, top, side, show=tuple(show), edge=edge)
+    return out
+
+
+def xray_strips(iso, N):
+    """Warp 0 (z = 0, y = 0..1) as a see-through selection box, like WorldEdit's, over the terrain."""
+    out = []
+    for yy in (0, 1):
+        for xx in range(N):
+            out.append(iso.poly([(xx, yy, 1), (xx + 1, yy, 1), (xx + 1, yy + 1, 1), (xx, yy + 1, 1)],
+                                GREEN, "#ffffff", 0.8, 0.42))
+            if yy == 1:
+                out.append(iso.poly([(xx, 2, 0), (xx + 1, 2, 0), (xx + 1, 2, 1), (xx, 2, 1)],
+                                    GREEN, "#ffffff", 0.8, 0.42))
+        out.append(iso.poly([(N, yy, 0), (N, yy, 1), (N, yy + 1, 1), (N, yy + 1, 0)],
+                            GREEN, "#ffffff", 0.8, 0.42))
+    out.append(iso.poly([(0, 0, 1), (N, 0, 1), (N, 2, 1), (0, 2, 1)], "none", "#4ade80", 1.8))
+    return out
+
+
 def ghost_back(iso, x0, y0, z0, nx, ny, nz, fill, op, edge):
     """Back faces and hidden edges of a translucent box (draw before the contents)."""
     x1, y1, z1 = x0 + nx, y0 + ny, z0 + nz
@@ -712,14 +784,17 @@ def fig_world():
     w = Iso(52, 215, 270)
     grey = ("#e5e7eb", "#d1d5db", "#bfc3c9")
     hot = ("#93c5fd", "#60a5fa", "#3b82f6")
-    for y in range(GY):
+    t4 = Iso(13, w.ox, w.oy)                       # one tile = 4 blocks = a quarter subchunk
+    body += ghost_back(w, HX, HY, HZ, 1, 1, 1, "#dbeafe", 0.22, BLUE)
+    body += terrain_voxels(t4, 4 * GX, 4 * GZ, tile_height, 1)
+    for y in range(GY):                            # faint subchunk grid, the sky layer included
         for x in range(GX):
             for zz in range(GZ):
-                kind = "surface" if y == GY - 1 else "underground"
-                if (x, y, zz) == (HX, HY, HZ):
-                    body += w.terrain_cube(x, y, zz, kind, 4, tint=BLUE, tint_op=0.18, edge=BLUE, esw=2.5)
-                else:
-                    body += w.terrain_cube(x, y, zz, kind, 4, dim=0.2)
+                for f in ([(x, y, zz + 1), (x + 1, y, zz + 1), (x + 1, y + 1, zz + 1), (x, y + 1, zz + 1)],
+                          [(x + 1, y, zz), (x + 1, y, zz + 1), (x + 1, y + 1, zz + 1), (x + 1, y + 1, zz)],
+                          [(x, y + 1, zz), (x + 1, y + 1, zz), (x + 1, y + 1, zz + 1), (x, y + 1, zz + 1)]):
+                    body.append(w.poly(f, "none", "#ffffff", 0.8).replace("stroke-linejoin", 'stroke-opacity="0.18" stroke-linejoin'))
+    body += ghost_front(w, HX, HY, HZ, 1, 1, 1, "#bfdbfe", 0.16, BLUE, 2.5)
     for i in range(GX):
         px, py = w.p(i + 0.5, 0, GZ)
         body.append(text(px - 10, py + 18, str(i), 14, MUTED, "middle"))
@@ -749,8 +824,12 @@ def fig_world():
     for a, b in (((HX, HY + 1, HZ), (0, N, 0)), ((HX + 1, HY, HZ + 1), (0, 0, N))):
         (x1, y1), (x2, y2) = w.p(*a), z.p(*b)
         body.append(line(x1, y1, x2, y2, BLUE, 1.5, "6 5"))
-    body += warp_cube(z, N, lane_lines=True)
-    body += z.block(TX, TY, TZ, "grass_top", "grass_side")
+    BASE = HY * N                                   # world y of the subchunk's bottom layer
+    col = lambda x, zq: surface_height(HX * N + x, HZ * N + zq)
+    assert col(TX, TZ) - BASE == TY + 1             # the thread stands on the surface grass block
+    body += ghost_back(z, 0, 0, 0, N, N, N, "#dbeafe", 0.3, BLUE)
+    body += terrain_voxels(z, N, N, lambda x, zq: min(col(x, zq), BASE + N), 3, y_base=BASE)
+    body += xray_strips(z, N)
     body.append(z.outline(TX, TY, TZ, 1, ORANGE, 2.2))
     body += z.creeper(TX + 0.5, TY + 1, TZ + 0.5, 1)
     for i in range(1, N):                # faint 16x16 grid on the top face
@@ -798,6 +877,7 @@ def fig_world():
     body.append(text(1246, 668, "32 threads in lockstep", 14, MUTED, halo=True))
     body.append(text(1246, 688, "= two strips of 16 blocks", 14, MUTED, halo=True))
     body.append(text(1246, 708, "numbers on the strips = lane IDs", 14, MUTED, halo=True))
+    body.append(text(1246, 728, "(drawn see-through, like a WorldEdit selection)", 14, MUTED, halo=True))
 
     # ---- formulas -------------------------------------------------------
     body.append(line(40, 818, W - 40, 818, "#d1d5db", 1))
