@@ -390,29 +390,39 @@ def fig_sm():
     qx, qy, cs = 40, 150, 56
     body.append(text(qx, qy - 30, "CUDA grid", 19, BLUE, weight="bold"))
     body.append(text(qx, qy - 10, "MC: the queue of chunk tasks", 15, MUTED))
-    q = Iso(34, qx + 3 * 29.4, qy + 38)
-    for x in range(4):                     # painter order: far to near
-        for zq in range(3):
-            i = zq * 4 + x
-            done = i < 8
-            if done:
-                body += q.terrain_cube(x, 0, zq, "surface", 4, dim=0.3)
-            else:
-                body += q.terrain_cube(x, 0, zq, "surface", 4, edge=BLUE, esw=2)
-            tx_, ty_ = q.p(x + 0.5, 1, zq + 0.5)
-            body.append(text(tx_, ty_ + 5, f"b{i}", 13, "#ffffff", "middle", "bold", MONO, halo=True))
-    body.append(text(qx, qy + 175, "dark = already handed to an SM", 14, MUTED))
-    body.append(text(qx, qy + 195, "bright, blue edges = still waiting", 14, MUTED))
+    GX, GY, GZ = 4, 2, 3                   # the same gridDim as figure 1, with the same terrain
+    ids = lambda x, y, z: x + y * GX + z * GX * GY      # linear block id: x fastest, then y, then z
+    DONE = 8                               # blocks 0..7 (the z = 0 slab) are already on SMs
+    q = Iso(11, 162, 230)
+    dim = lambda x, y, z: ("#000000", 0.55) if ids(x // 4, y // 4, z // 4) < DONE else None
+    body += terrain_voxels(q, 4 * GX, 4 * GZ, tile_height, 1, tint_of=dim,
+                           overlay=grid_overlay(q, GX, GY, GZ, hot=lambda c: ids(*c) >= DONE))
+    for z_ in range(GZ):                   # ids on the faces that can be seen from the front
+        for y_ in range(GY):
+            for x_ in range(GX):
+                if y_ == GY - 1:
+                    px, py = q.p(4 * (x_ + 0.5), 4 * GY, 4 * (z_ + 0.5))
+                elif z_ == GZ - 1:
+                    px, py = q.p(4 * (x_ + 0.5), 4 * (y_ + 0.5), 4 * GZ)
+                elif x_ == GX - 1:
+                    px, py = q.p(4 * GX, 4 * (y_ + 0.5), 4 * (z_ + 0.5))
+                else:
+                    continue                # inside the grid, hidden behind other blocks
+                body.append(text(px, py + 4, f"b{ids(x_, y_, z_)}", 11, "#ffffff", "middle", "bold", MONO, halo=True))
+    body.append(text(qx, qy + 262, "gridDim = (4, 2, 3), the same grid as figure 1", 14, MUTED))
+    body.append(text(qx, qy + 282, "dark = already handed to an SM (b0..b7)", 14, MUTED))
+    body.append(text(qx, qy + 302, "blue edges = still waiting (b8..b23)", 14, MUTED))
+    body.append(text(qx, qy + 322, "b = x + y * 4 + z * 8; b0..b2 and b8..b10 are hidden inside", 13, MUTED))
 
     # scheduler
-    sx, sy, sw_, sh = 350, 215, 170, 150
+    sx, sy, sw_, sh = 380, 215, 170, 150
     body.append(rr(sx, sy, sw_, sh, "#f3f4f6", INK, 2, 12))
     body.append(text(sx + sw_ / 2, sy + 40, "Block scheduler", 18, INK, "middle", "bold"))
     body.append(text(sx + sw_ / 2, sy + 64, "MC: the pool's", 15, MUTED, "middle"))
     body.append(text(sx + sw_ / 2, sy + 83, "dispatcher", 15, MUTED, "middle"))
     body.append(text(sx + sw_ / 2, sy + 112, "next block goes to", 14, INK, "middle"))
     body.append(text(sx + sw_ / 2, sy + 130, "any SM with room", 14, INK, "middle"))
-    body += arrow(qx + 4 * (cs + 8) + 4, 270, sx - 4, 285, INK)
+    body += arrow(328, 285, sx - 4, 285, INK)
     # bus from the scheduler through the gap between the SM rows
     bus_y, bus_x = 420, 600
     body.append(line(sx + sw_, sy + sh / 2, bus_x, sy + sh / 2, "#9ca3af", 1.5))
@@ -424,7 +434,7 @@ def fig_sm():
 
     # SMs
     boxes = [(640, 110), (980, 110), (640, 440), (980, 440)]
-    res = [(0, 4), (1, 5), (2, 6), (3, 7)]
+    res = [(0, 4), (1, 5), (2, 6), (3, 7)]              # (y = 0, y = 1) block of the z = 0 slab, per SM
     for n, ((bx, by), (r1, r2)) in enumerate(zip(boxes, res)):
         bw, bh = 300, 290
         body.append(rr(bx, by, bw, bh, "#111a2e", INK, 2, 14))
@@ -432,8 +442,10 @@ def fig_sm():
         body.append(text(bx + bw - 16, by + 30, "MC: one worker", 14, MUTED, "end"))
         body.append(text(bx + 16, by + 62, "resident blocks (occupancy)", 14, MUTED))
         for k, b in enumerate((r1, r2)):
-            mc = Iso(24, bx + 16 + k * 134 + 30, by + 98)
-            body += mc.terrain_cube(0, 0, 0, "surface", 2, edge=BLUE, esw=2)
+            mc = Iso(6, bx + 16 + k * 134 + 30, by + 98)
+            body += ghost_back(mc, 0, 0, 0, 4, 4, 4, "#dbeafe", 0, BLUE)
+            body += chunk_voxels(mc, b % GX, b // GX % GY, b // (GX * GY))
+            body += ghost_front(mc, 0, 0, 0, 4, 4, 4, "#bfdbfe", 0, BLUE, 2)
             body.append(text(bx + 16 + k * 134 + 62, by + 104, f"b{b}", 17, BLUE, "start", "bold", MONO))
         body.append(tile_row("planks_oak", bx + 16, by + 142, bw - 32, 26))
         body.append(rect(bx + 16, by + 142, bw - 32, 26, "none", ORANGE, 1.5))
@@ -599,7 +611,8 @@ def _material(y, top, dirt_depth):
     return ("stone", "stone")
 
 
-def terrain_voxels(iso, nx, nz, height, dirt_depth, y_base=0, edge=False, overlay=()):
+def terrain_voxels(iso, nx, nz, height, dirt_depth, y_base=0, edge=False, overlay=(), mat_height=None,
+                   tint_of=None):
     """Draw solid columns far to near, emitting only the faces a viewer can see.
 
     height(x, z) = solid blocks counted from y_base's world origin; y_base shifts the drawing
@@ -607,6 +620,8 @@ def terrain_voxels(iso, nx, nz, height, dirt_depth, y_base=0, edge=False, overla
     overlay = [(depth, [svg, ...])]: extra drawings (e.g. grid lines) merged into the same
     far-to-near order, so blocks in front of them hide them. depth = x + y + z of the
     drawing's midpoint; a block's depth is its centre's x + y + z.
+    mat_height(x, z) = the true column height when height() is clipped (picks grass/dirt/stone);
+    tint_of(x, y, z) = None or (colour, opacity) laid over that block (e.g. to dim it).
     """
     items = []
     for x in range(nx):
@@ -622,12 +637,53 @@ def terrain_voxels(iso, nx, nz, height, dirt_depth, y_base=0, edge=False, overla
                     show.append("top")
                 if not show:
                     continue
-                top, side = _material(y, h, dirt_depth)
+                top, side = _material(y, mat_height(x, z) if mat_height else h, dirt_depth)
+                tint, op = tint_of(x, y, z) if tint_of and tint_of(x, y, z) else (None, 0.45)
                 items.append((x + (y - y_base) + z + 1.5, 0,
-                              iso.block(x, y - y_base, z, top, side, show=tuple(show), edge=edge)))
+                              iso.block(x, y - y_base, z, top, side, tint=tint, tint_op=op,
+                                        show=tuple(show), edge=edge)))
     items += [(depth, 1, els) for depth, els in overlay]
     items.sort(key=lambda t: (t[0], t[1]))          # equal depth: the block first, then the line
     return [e for _, _, els in items for e in els]
+
+
+def grid_overlay(t, GX, GY, GZ, hot=lambda c: False):
+    """The subchunk grid as tile-length segments for terrain_voxels(overlay=...).
+
+    Each edge shared by several subchunks is drawn once. Edges of a subchunk for which hot(chunk)
+    is true are blue, the rest a faint white.
+    """
+    edges = {}
+    for y in range(GY):
+        for x in range(GX):
+            for zz in range(GZ):
+                for f in ([(x, y, zz + 1), (x + 1, y, zz + 1), (x + 1, y + 1, zz + 1), (x, y + 1, zz + 1)],
+                          [(x + 1, y, zz), (x + 1, y, zz + 1), (x + 1, y + 1, zz + 1), (x + 1, y + 1, zz)],
+                          [(x, y + 1, zz), (x + 1, y + 1, zz), (x + 1, y + 1, zz + 1), (x, y + 1, zz + 1)]):
+                    for e1, e2 in zip(f, f[1:] + f[:1]):
+                        k = tuple(sorted((e1, e2)))
+                        edges[k] = edges.get(k, False) or hot((x, y, zz))
+    out = []
+    for (e1, e2), is_hot in sorted(edges.items()):
+        A = [4 * c for c in e1]
+        axis = next(i for i in range(3) if e1[i] != e2[i])
+        for i in range(4):
+            P = list(A)
+            P[axis] += i
+            Q = list(P)
+            Q[axis] += 1
+            (x1, y1), (x2, y2) = t.p(*P), t.p(*Q)
+            col, sw, op = (BLUE, 1.3, 0.95) if is_hot else ("#ffffff", 0.8, 0.2)
+            out.append((sum(P) + 0.5, [line(x1, y1, x2, y2, col, sw, cap="butt")
+                                       .replace("/>", f' stroke-opacity="{op}"/>')]))
+    return out
+
+
+def chunk_voxels(iso, bx, by, bz, tint_of=None):
+    """One subchunk (blockIdx bx, by, bz) cut out of the shared world, at 4-block tile resolution."""
+    th = lambda x, z: tile_height(4 * bx + x, 4 * bz + z)
+    return terrain_voxels(iso, 4, 4, lambda x, z: min(th(x, z), 4 * by + 4), 1, y_base=4 * by,
+                          mat_height=th, tint_of=tint_of)
 
 
 def xray_strips(iso, N, y0):
@@ -809,27 +865,7 @@ def fig_world():
     grey = ("#e5e7eb", "#d1d5db", "#bfc3c9")
     hot = ("#93c5fd", "#60a5fa", "#3b82f6")
     t4 = Iso(13, w.ox, w.oy)                       # one tile = 4 blocks = a quarter subchunk
-    edges = set()                                  # faint subchunk grid, each shared edge once
-    for y in range(GY):
-        for x in range(GX):
-            for zz in range(GZ):
-                for f in ([(x, y, zz + 1), (x + 1, y, zz + 1), (x + 1, y + 1, zz + 1), (x, y + 1, zz + 1)],
-                          [(x + 1, y, zz), (x + 1, y, zz + 1), (x + 1, y + 1, zz + 1), (x + 1, y + 1, zz)],
-                          [(x, y + 1, zz), (x + 1, y + 1, zz), (x + 1, y + 1, zz + 1), (x, y + 1, zz + 1)]):
-                    for e1, e2 in zip(f, f[1:] + f[:1]):
-                        edges.add(tuple(sorted((e1, e2))))
-    grid = []                                      # one segment per tile, so each can be hidden separately
-    for e1, e2 in sorted(edges):
-        A = [4 * c for c in e1]
-        axis = next(i for i in range(3) if e1[i] != e2[i])
-        for i in range(4):
-            P = list(A)
-            P[axis] += i
-            Q = list(P)
-            Q[axis] += 1
-            (x1, y1), (x2, y2) = t4.p(*P), t4.p(*Q)
-            grid.append((sum(P) + 0.5, [line(x1, y1, x2, y2, "#ffffff", 0.8, cap="butt")
-                                        .replace("/>", ' stroke-opacity="0.2"/>')]))
+    grid = grid_overlay(t4, GX, GY, GZ)
     body += ghost_back(w, HX, HY, HZ, 1, 1, 1, "#dbeafe", 0.22, BLUE)
     body += terrain_voxels(t4, 4 * GX, 4 * GZ, tile_height, 1, overlay=grid)
     body += ghost_front(w, HX, HY, HZ, 1, 1, 1, "#bfdbfe", 0.16, BLUE, 2.5)
