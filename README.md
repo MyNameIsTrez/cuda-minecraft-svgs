@@ -27,7 +27,7 @@ execution model to people who already know Minecraft's 16x16x16 subchunks.
 Figures (all dark mode; isometric ones use a translucent subchunk so inner structure shows through):
 
 - `01-world-and-subchunk.svg`: grid, block, warp and thread as world, subchunk, two strips and block, in one
-  translucent subchunk with lane IDs on the strips; per-axis formulas, `linear`/`warp`/`lane`, flat index.
+  translucent subchunk with lane IDs on the strips; per-axis formulas, `linear`/`warp`/`lane`.
 - `02-index-1d.svg`: the 1D calculation on a row of 4 subchunks (tid = 2 * 16 + 5 = 37). Flat on purpose:
   a 64-block row in 3D would slope off the page.
 - `03-sm-scheduler.svg`: grid queue of cubes, block scheduler, SMs, occupancy, shared memory, registers.

@@ -863,7 +863,7 @@ def fig_warp_behaviour():
 # 01: the world, and one translucent subchunk with a warp and a thread inside it
 # --------------------------------------------------------------------------
 def fig_world():
-    W, H = 1500, 965
+    W, H = 1500, 935
     N = 16
     body = [text(40, 52, "A CUDA launch as a Minecraft world", 30, INK, weight="bold"),
             text(40, 82, "Same shape, different names. Blue = block / subchunk, orange = thread / block, "
@@ -978,9 +978,6 @@ def fig_world():
                      weight="normal"))
     body.append(text(760, 908, f"{tsp('lane', GREEN)} = {lin} % 32 = {lin % 32}", 18, INK, family=MONO,
                      weight="normal"))
-    body.append(text(760, 944,
-                     f"flat array index (x is the fast axis):  {tsp('(z * height + y) * width + x', INK)}",
-                     16, MUTED, family=MONO, weight="normal"))
     return svg(W, H, body, "A CUDA grid, block, warp and thread drawn as a Minecraft world with a translucent subchunk")
 
 
