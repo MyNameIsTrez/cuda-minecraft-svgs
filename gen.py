@@ -560,16 +560,22 @@ def _surface(X, Z):
     """Natural rolling terrain, flattened to a low plateau under the highlighted subchunk.
 
     Inside subchunk (3, 1, 2) the ground is 2 blocks into it along the back row (z = 0), where
-    warp 0 lives, and one block lower in front of it, so warp 0 sits on top of the surface.
+    warp 0 lives, and rising to the front, never hiding it, so warp 0 sits on top of the surface.
     """
     natural = (15 + 4.5 * math.sin(0.11 * X + 0.6) + 3.5 * math.sin(0.15 * Z + 1.3)
                + 2.5 * math.sin(0.09 * (X + Z) + 2) + 1.2 * math.sin(0.35 * X + 0.2 * Z)
                + 4 * math.exp(-((X - 54) ** 2 + (Z - 40) ** 2) / (2 * 11 ** 2)) + 0.698)
     d = math.hypot(max(48 - X, 0, X - 63), max(32 - Z, 0, Z - 47))
     if d == 0:                                     # inside the highlighted subchunk
-        return 18 if Z == 32 else 17 - (0.6 if math.sin(0.5 * X + 0.4 * Z) > 0.75 else 0)
+        k = Z - 32                                 # rows in front of warp 0
+        if k == 0:
+            return 18
+        # a slope of at most 1 block per row keeps every block of warp 0 in view: a column k rows
+        # in front of the warp can be at most k blocks high before it hides the strips behind it
+        cap = 6 + (1 if math.sin(0.5 * X + 0.7 * Z) > 0.2 else 0) - (1 if math.sin(1.3 * X + Z) > 0.8 else 0)
+        return 16 + min(k, cap)
     w = min(1.0, d / 10)                           # blend back to the natural hills over 10 blocks
-    return 18 * (1 - w) + natural * w
+    return 22 * (1 - w) + natural * w
 
 
 def surface_height(X, Z):
