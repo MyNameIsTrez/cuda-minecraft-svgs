@@ -557,11 +557,19 @@ def fig_order():
 # subchunk draws it block by block, so both show the same grass, dirt and stone.
 # --------------------------------------------------------------------------
 def _surface(X, Z):
-    # a plateau (at least 18 blocks high) under the highlighted subchunk, sloping off around it
+    """Natural rolling terrain, flattened to a low plateau under the highlighted subchunk.
+
+    Inside subchunk (3, 1, 2) the ground is 2 blocks into it along the back row (z = 0), where
+    warp 0 lives, and one block lower in front of it, so warp 0 sits on top of the surface.
+    """
+    natural = (15 + 4.5 * math.sin(0.11 * X + 0.6) + 3.5 * math.sin(0.15 * Z + 1.3)
+               + 2.5 * math.sin(0.09 * (X + Z) + 2) + 1.2 * math.sin(0.35 * X + 0.2 * Z)
+               + 4 * math.exp(-((X - 54) ** 2 + (Z - 40) ** 2) / (2 * 11 ** 2)) + 0.698)
     d = math.hypot(max(48 - X, 0, X - 63), max(32 - Z, 0, Z - 47))
-    return max(18 - 0.5 * d, 15 + 4.5 * math.sin(0.11 * X + 0.6) + 3.5 * math.sin(0.15 * Z + 1.3)
-            + 2.5 * math.sin(0.09 * (X + Z) + 2) + 1.2 * math.sin(0.35 * X + 0.2 * Z)
-            + 4 * math.exp(-((X - 54) ** 2 + (Z - 40) ** 2) / (2 * 11 ** 2)) + 0.698)
+    if d == 0:                                     # inside the highlighted subchunk
+        return 18 if Z == 32 else 17 - (0.6 if math.sin(0.5 * X + 0.4 * Z) > 0.75 else 0)
+    w = min(1.0, d / 10)                           # blend back to the natural hills over 10 blocks
+    return 18 * (1 - w) + natural * w
 
 
 def surface_height(X, Z):
