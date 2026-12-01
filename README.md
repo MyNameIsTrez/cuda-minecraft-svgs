@@ -11,7 +11,7 @@ execution model to people who already know Minecraft's 16x16x16 subchunks.
 | MC chunk (16x16x256) | a group of 16 CUDA blocks, not one block |
 | `blockIdx.x * blockDim.x` | world X of the subchunk's first block |
 | `threadIdx.x` | block offset inside the subchunk |
-| SM (NVIDIA) / CU, WGP (AMD) | a worker thread in the chunk pool |
+| SM (NVIDIA) / CU (AMD CDNA), WGP (AMD RDNA) | a worker thread in the chunk pool |
 | block scheduler | the pool's dispatcher |
 | occupancy | several chunk tasks resident on one worker |
 | warp | 32 consecutive threads of a block (two 16-block strips) |

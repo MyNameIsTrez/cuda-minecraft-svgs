@@ -2327,7 +2327,7 @@
 <text x="996.0" y="706.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">green = running, gray = waiting on memory;</text>
 <text x="996.0" y="722.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">the SM runs a ready warp</text>
 <line x1="40.0" y1="580.0" x2="560.0" y2="580.0" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
-<text x="40.0" y="612.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM (NVIDIA) = CU / WGP (AMD)</text>
+<text x="40.0" y="612.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM (NVIDIA) = CU (AMD CDNA) or WGP (AMD RDNA)</text>
 <text x="40.0" y="632.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="start">a worker thread in the pool</text>
 <text x="40.0" y="656.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#e5e7eb" text-anchor="start">a block stays on one SM</text>
 <text x="40.0" y="676.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="start">until it finishes (no migration)</text>

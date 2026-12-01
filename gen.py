@@ -485,7 +485,7 @@ def fig_sm():
 
     # legend
     body.append(line(40, 580, 560, 580, "#d1d5db", 1))
-    rows = [("SM (NVIDIA) = CU / WGP (AMD)", "a worker thread in the pool"),
+    rows = [("SM (NVIDIA) = CU (AMD CDNA) or WGP (AMD RDNA)", "a worker thread in the pool"),
             ("a block stays on one SM", "until it finishes (no migration)"),
             ("occupancy", "how many blocks fit on an SM at once"),
             ("RTX 4090", "128 SMs = 128 workers")]
