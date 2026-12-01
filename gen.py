@@ -784,7 +784,7 @@ TEXFILL = {"stone": ("stone", None), "dirt": ("dirt", None)}
 
 
 def fig_warp_behaviour():
-    SH = 250                                  # room for the bigger zoomed subchunk
+    SH = 400                                  # room for the bigger zoomed subchunk
     W, H = 1220, 1150 + SH
     c, x0, N = 24, 60, 32
     body = [text(40, 48, "What a warp does: four things to know", 28, INK, weight="bold"),
@@ -792,7 +792,7 @@ def fig_warp_behaviour():
 
     # ---- 1 + 2: lockstep and shuffle in the translucent subchunk
     body.append(text(40, 118, "1. Lockstep and 2. Shuffle", 20, GREEN, weight="bold"))
-    z = Iso(20, 320, 465)
+    z = Iso(20, 610, 465)
     N16, HX, HY, HZ = 16, 3, 1, 2                      # the same subchunk (blockIdx) and terrain as figure 1
     Y0 = 2 * WARP
     BASE = HY * N16
@@ -828,18 +828,24 @@ def fig_warp_behaviour():
         body += arrow(qx_, qy_, p1[0], p1[1], ORANGE, 2.5)
     body += ghost_front(z, 0, 0, 0, N16, N16, N16, "#bfdbfe", 0, BLUE, 2)
 
-    tx = 640
-    body.append(text(tx, 150, "Lockstep", 18, GREEN, weight="bold"))
-    body.append(text(tx, 174, "All 32 green lanes run the same instruction at the", 15, INK))
-    body.append(text(tx, 194, "same moment. MC: one /fill on two strips of blocks,", 15, INK))
-    body.append(text(tx, 214, "not 32 separate scripts.", 15, INK))
-    body.append(text(tx, 262, "Lane ID", 18, GREEN, weight="bold"))
-    body.append(text(tx, 286, f"lane = linear % 32. The lower strip (y = {Y0}) is lanes", 15, INK))
-    body.append(text(tx, 306, f"0 to 15, the strip above it (y = {Y0 + 1}) is lanes 16 to 31.", 15, INK))
-    body.append(text(tx, 354, "Shuffle (orange)", 18, ORANGE, weight="bold"))
-    body.append(text(tx, 378, "__shfl_sync(mask_2_11, v, 4): lanes 2 and 11 read lane 4's v", 15, INK, family=MONO))
-    body.append(text(tx, 402, "straight from its register, no memory involved. Every lane", 15, INK))
-    body.append(text(tx, 422, "in the mask gets it; two are drawn. MC: blocks copying a neighbour.", 15, INK))
+    ty = 840                                           # the three notes sit in columns under the render
+    cols = (60, 440, 820)
+    body.append(text(cols[0], ty, "Lockstep", 18, GREEN, weight="bold"))
+    body.append(text(cols[0], ty + 24, "All 32 green lanes run the same", 15, INK))
+    body.append(text(cols[0], ty + 44, "instruction at the same moment.", 15, INK))
+    body.append(text(cols[0], ty + 64, "MC: one /fill on two strips of blocks,", 15, INK))
+    body.append(text(cols[0], ty + 84, "not 32 separate scripts.", 15, INK))
+    body.append(text(cols[1], ty, "Lane ID", 18, GREEN, weight="bold"))
+    body.append(text(cols[1], ty + 24, "lane = linear % 32.", 15, INK))
+    body.append(text(cols[1], ty + 44, f"The lower strip (y = {Y0}) is lanes 0 to 15,", 15, INK))
+    body.append(text(cols[1], ty + 64, f"the strip above it (y = {Y0 + 1}) is lanes", 15, INK))
+    body.append(text(cols[1], ty + 84, "16 to 31.", 15, INK))
+    body.append(text(cols[2], ty, "Shuffle (orange)", 18, ORANGE, weight="bold"))
+    body.append(text(cols[2], ty + 24, "__shfl_sync(mask_2_11, v, 4):", 15, INK, family=MONO))
+    body.append(text(cols[2], ty + 44, "lanes 2 and 11 read lane 4's v", 15, INK, family=MONO))
+    body.append(text(cols[2], ty + 64, "straight from its register, no memory", 15, INK))
+    body.append(text(cols[2], ty + 84, "involved. Every lane in the mask gets it;", 15, INK))
+    body.append(text(cols[2], ty + 104, "two are drawn. MC: blocks copying a neighbour.", 15, INK))
 
     def strip(y, fills, numbers=True, stroke="#ffffff", op=None):
         out = []
