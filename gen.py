@@ -582,13 +582,16 @@ def _material(y, top, dirt_depth):
     return ("stone", "stone")
 
 
-def terrain_voxels(iso, nx, nz, height, dirt_depth, y_base=0, edge=False):
+def terrain_voxels(iso, nx, nz, height, dirt_depth, y_base=0, edge=False, overlay=()):
     """Draw solid columns far to near, emitting only the faces a viewer can see.
 
     height(x, z) = solid blocks counted from y_base's world origin; y_base shifts the drawing
     window up (used for the zoomed subchunk, which only shows world y >= y_base).
+    overlay = [(depth, [svg, ...])]: extra drawings (e.g. grid lines) merged into the same
+    far-to-near order, so blocks in front of them hide them. depth = x + y + z of the
+    drawing's midpoint; a block's depth is its centre's x + y + z.
     """
-    out = []
+    items = []
     for x in range(nx):
         for z in range(nz):
             h = height(x, z)
@@ -603,8 +606,11 @@ def terrain_voxels(iso, nx, nz, height, dirt_depth, y_base=0, edge=False):
                 if not show:
                     continue
                 top, side = _material(y, h, dirt_depth)
-                out += iso.block(x, y - y_base, z, top, side, show=tuple(show), edge=edge)
-    return out
+                items.append((x + (y - y_base) + z + 1.5, 0,
+                              iso.block(x, y - y_base, z, top, side, show=tuple(show), edge=edge)))
+    items += [(depth, 1, els) for depth, els in overlay]
+    items.sort(key=lambda t: (t[0], t[1]))          # equal depth: the block first, then the line
+    return [e for _, _, els in items for e in els]
 
 
 def xray_strips(iso, N):
@@ -786,20 +792,29 @@ def fig_world():
     grey = ("#e5e7eb", "#d1d5db", "#bfc3c9")
     hot = ("#93c5fd", "#60a5fa", "#3b82f6")
     t4 = Iso(13, w.ox, w.oy)                       # one tile = 4 blocks = a quarter subchunk
-    body += ghost_back(w, HX, HY, HZ, 1, 1, 1, "#dbeafe", 0.22, BLUE)
-    body += terrain_voxels(t4, 4 * GX, 4 * GZ, tile_height, 1)
-    edges = set()                                  # faint subchunk grid, each shared edge drawn once
+    edges = set()                                  # faint subchunk grid, each shared edge once
     for y in range(GY):
         for x in range(GX):
             for zz in range(GZ):
                 for f in ([(x, y, zz + 1), (x + 1, y, zz + 1), (x + 1, y + 1, zz + 1), (x, y + 1, zz + 1)],
                           [(x + 1, y, zz), (x + 1, y, zz + 1), (x + 1, y + 1, zz + 1), (x + 1, y + 1, zz)],
                           [(x, y + 1, zz), (x + 1, y + 1, zz), (x + 1, y + 1, zz + 1), (x, y + 1, zz + 1)]):
-                    for a, b in zip(f, f[1:] + f[:1]):
-                        edges.add(tuple(sorted((a, b))))
-    for a, b in sorted(edges):
-        (x1, y1), (x2, y2) = w.p(*a), w.p(*b)
-        body.append(line(x1, y1, x2, y2, "#ffffff", 0.8, cap="butt").replace("/>", ' stroke-opacity="0.2"/>'))
+                    for e1, e2 in zip(f, f[1:] + f[:1]):
+                        edges.add(tuple(sorted((e1, e2))))
+    grid = []                                      # one segment per tile, so each can be hidden separately
+    for e1, e2 in sorted(edges):
+        A = [4 * c for c in e1]
+        axis = next(i for i in range(3) if e1[i] != e2[i])
+        for i in range(4):
+            P = list(A)
+            P[axis] += i
+            Q = list(P)
+            Q[axis] += 1
+            (x1, y1), (x2, y2) = t4.p(*P), t4.p(*Q)
+            grid.append((sum(P) + 0.5, [line(x1, y1, x2, y2, "#ffffff", 0.8, cap="butt")
+                                        .replace("/>", ' stroke-opacity="0.2"/>')]))
+    body += ghost_back(w, HX, HY, HZ, 1, 1, 1, "#dbeafe", 0.22, BLUE)
+    body += terrain_voxels(t4, 4 * GX, 4 * GZ, tile_height, 1, overlay=grid)
     body += ghost_front(w, HX, HY, HZ, 1, 1, 1, "#bfdbfe", 0.16, BLUE, 2.5)
     for i in range(GX):
         px, py = w.p(i + 0.5, 0, GZ)
