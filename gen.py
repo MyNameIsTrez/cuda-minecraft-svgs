@@ -371,7 +371,7 @@ def fig_1d():
 
 
 
-MEM_FILL, WAIT = "#475569", "#6b7280"      # flat fills for abstract things: memory, a stalled warp
+MEM_FILL, WAIT = "#475569", "#6b7280"      # flat fills: memory strips in figure 4, a stalled warp
 
 
 def rr(x, y, w, h, fill, stroke="none", sw=1.5, rx=10, op=1):
@@ -457,10 +457,17 @@ def fig_sm():
             body += chunk_voxels(mc, b % GX, b // GX % GY, b // (GX * GY))
             body += ghost_front(mc, 0, 0, 0, 4, 4, 4, "#bfdbfe", 0, BLUE, 2)
             body.append(text(bx + 16 + k * 134 + 62, by + 104, f"b{b}", 17, BLUE, "start", "bold", MONO))
-        body.append(rr(bx + 16, by + 142, bw - 32, 26, MEM_FILL, BLUE, 1.5, 4))
-        body.append(text(bx + bw / 2, by + 160, "shared memory (per block)", 14, "#ffffff", "middle"))
-        body.append(rr(bx + 16, by + 176, bw - 32, 26, MEM_FILL, ORANGE, 1.5, 4))
-        body.append(text(bx + bw / 2, by + 194, "registers (per thread)", 14, "#ffffff", "middle"))
+        for k, b in enumerate((r1, r2)):               # the SM's shared memory, one slice per resident block
+            mx = bx + 16 + k * 134
+            body.append(rr(mx, by + 142, 126, 26, BLUE, "none", 0, 4, 0.2))
+            body.append(rr(mx, by + 142, 126, 26, "none", BLUE, 1.5, 4))
+            body.append(text(mx + 63, by + 160, f"shared mem, b{b}", 13, INK, "middle"))
+        body.append(rr(bx + 16, by + 176, bw - 32, 26, ORANGE, "none", 0, 4, 0.2))      # the register file,
+        for i in range(1, 32):                                                            # one slice per thread
+            sx_ = bx + 16 + i * (bw - 32) / 32
+            body.append(line(sx_, by + 176, sx_, by + 202, ORANGE, 1, cap="butt"))
+        body.append(rr(bx + 16, by + 176, bw - 32, 26, "none", ORANGE, 1.5, 4))
+        body.append(text(bx + bw / 2, by + 194, "register file: a slice per thread", 13, INK, "middle", halo=True))
         for k in range(8):
             run = k in (0, 1)
             body.append(rr(bx + 16 + k * 34, by + 218, 28, 22, GREEN if run else WAIT, "none", 0, 3))
