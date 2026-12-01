@@ -549,7 +549,7 @@ def fig_order():
             body += mc.terrain_cube(0, 0, 0, "surface", 2, edge=BLUE, esw=1.8)
             body.append(text(740 + i * 84 + 24, yy + 30, f"b{blk}", 16, BLUE, "start", "bold", MONO))
         body += arrow(740 + 4 * 84 - 20, yy + 22, 740 + 4 * 84 + 20, yy + 22, "#9ca3af", 1.5)
-    body.append(text(1100, 192, "time", 14, MUTED))
+    body.append(text(1076, 172, "time", 14, MUTED, "middle"))
     body.append(text(640, 312, "GPU: block 0 reads what block 1 wrote, no sync = data race", 15, "#dc2626", weight="bold"))
     body.append(text(640, 332, "same location, concurrent, a write, no synchronization", 14, MUTED))
     body.append(text(640, 362, "MC: if load order can change the result, that is a race condition,", 15, INK))
