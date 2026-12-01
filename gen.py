@@ -554,7 +554,7 @@ def fig_sm():
 # 06: order, sync and shared memory
 # --------------------------------------------------------------------------
 def fig_order():
-    W, H = 1200, 915
+    W, H = 1200, 880
     body = [text(40, 48, "Inside a block you can sync. Between blocks you normally cannot.", 28, INK, weight="bold"),
             text(40, 76, "Same rule as Minecraft: a chunk must not depend on which neighbour happened to load first.", 17, MUTED)]
 
@@ -601,8 +601,11 @@ def fig_order():
     body.append(text(1076, 172, "time", 14, MUTED, "middle"))
     body.append(text(640, 312, "GPU: block 0 reads what block 1 wrote, no sync = data race", 15, "#dc2626", weight="bold"))
     body.append(text(640, 332, "same location, concurrent, a write, no synchronization", 14, MUTED))
-    body.append(text(640, 362, "MC: if load order can change the result, that is a race condition,", 15, INK))
-    body.append(text(640, 382, "and only a data race if chunk access itself is unsynchronized.", 15, INK))
+    url = "https://blog.regehr.org/archives/490"       # John Regehr: race condition vs data race
+    link = lambda t: f'<a href="{url}" target="_blank"><tspan fill="{BLUE}" text-decoration="underline">{t}</tspan></a>'
+    for yy, line_ in ((362, f"MC: if load order can change the result, that is a {link('race condition')},"),
+                      (382, f"and only a {link('data race')} if chunk access itself is unsynchronized.")):
+        body.append(text(640, yy, line_, 15, INK))
 
     # C: launches as generation stages (gantt)
     body.append(line(40, 402, W - 40, 402, "#d1d5db", 1))
@@ -642,10 +645,6 @@ def fig_order():
     body.append(text(40, 790, "Order inside a launch is free (each SM keeps two blocks resident, placed differently each launch); between launches it is guaranteed.", 15, INK))
     body.append(text(40, 830, "Best of all, make each block depend only on its own inputs, like per-chunk seeded worldgen:", 15, INK))
     body.append(text(40, 854, "then the order stops mattering and no sync is needed.", 15, INK))
-    body.append('<a href="https://blog.regehr.org/archives/490" target="_blank">'
-                + text(40, 892, "Race condition (ordering affects correctness) vs. data race (unsynchronized "
-                                "conflicting access): blog.regehr.org/archives/490", 14, BLUE, family=MONO)
-                + "</a>")
     return svg(W, H, body, "Shared memory and syncthreads inside a block, no ordering between blocks, kernel launches as stages")
 
 
