@@ -784,14 +784,15 @@ TEXFILL = {"stone": ("stone", None), "dirt": ("dirt", None)}
 
 
 def fig_warp_behaviour():
-    SH = 355                                  # room for the bigger zoomed subchunk
+    SH = 385                                  # room for the bigger zoomed subchunk
     W, H = 1220, 1150 + SH
     c, x0, N = 24, 60, 32
     body = [text(40, 48, "What a warp does: four things to know", 28, INK, weight="bold"),
-            text(40, 76, f"Warp {WARP} is two strips of 16 blocks in a subchunk; flattened it is lanes 0 to 31.", 17, MUTED)]
+            text(40, 76, f"Warp {WARP} is two strips of 16 blocks in a subchunk; flattened it is lanes 0 to 31.", 17, MUTED),
+            text(40, 100, "AMD calls a warp a wavefront (or wave), with 32 or 64 lanes depending on the GPU.", 15, MUTED)]
 
     # ---- 1 + 2: lockstep and shuffle in the translucent subchunk
-    z = Iso(20, 610, 420)
+    z = Iso(20, 610, 450)
     N16, HX, HY, HZ = 16, 3, 1, 2                      # the same subchunk (blockIdx) and terrain as figure 1
     Y0 = 2 * WARP
     BASE = HY * N16
@@ -827,7 +828,7 @@ def fig_warp_behaviour():
         body += arrow(qx_, qy_, p1[0], p1[1], ORANGE, 2.5)
     body += ghost_front(z, 0, 0, 0, N16, N16, N16, "#bfdbfe", 0, BLUE, 2)
 
-    ty = 795                                           # the three notes sit in columns under the render
+    ty = 825                                           # the three notes sit in columns under the render
     cols = (60, 440, 820)
     body.append(text(cols[0], ty, "Lockstep", 18, GREEN, weight="bold"))
     body.append(text(cols[0], ty + 24, "All 32 green lanes run the same", 15, INK))

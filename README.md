@@ -14,7 +14,7 @@ execution model to people who already know Minecraft's 16x16x16 subchunks.
 | SM (NVIDIA) / CU (AMD CDNA), WGP (AMD RDNA) | a worker thread in the chunk pool |
 | block scheduler | the pool's dispatcher |
 | occupancy | several chunk tasks resident on one worker |
-| warp | 32 consecutive threads of a block (two 16-block strips) |
+| warp (NVIDIA) / wavefront or wave (AMD) | 32 consecutive threads of a block (two 16-block strips); 32 lanes on NVIDIA and AMD RDNA wave32, 64 on AMD CDNA |
 | lane ID | position in the warp, `linear % 32` |
 | lockstep | one `/fill` applied to a strip |
 | divergence | both branches run, other lanes masked |
