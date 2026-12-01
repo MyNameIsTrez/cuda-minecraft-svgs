@@ -260,7 +260,11 @@ class Iso:
         s_ = size
         pts = [(x, y, z + s_), (x + s_, y, z + s_), (x + s_, y, z), (x + s_, y + s_, z),
                (x, y + s_, z), (x, y + s_, z + s_)]
-        return self.poly(pts, "none", stroke, sw).replace('fill-opacity="1"', "")
+        out = [self.poly(pts, "none", stroke, sw).replace('fill-opacity="1"', "")]
+        near = (x + s_, y + s_, z + s_)                 # the corner facing the camera: its three edges show it is a cube
+        for far in ((x, y + s_, z + s_), (x + s_, y, z + s_), (x + s_, y + s_, z)):
+            out.append(self.line(near, far, stroke, sw))
+        return "".join(out)
 
     def creeper(self, cx, y, cz, s=1.0):
         """A creeper (standard 64x32 skin UV) standing at feet-centre (cx, y, cz); s = block size."""

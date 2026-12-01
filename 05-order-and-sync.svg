@@ -33,19 +33,19 @@
 <use href="#tx-grass_side" transform="matrix(1.2666 -0.7312 0.0000 1.4625 158.97 239.00)"/>
 <polygon points="159.0,239.0 179.2,227.3 179.2,250.7 159.0,262.4" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(1.2666 0.7313 -1.2666 0.7313 158.97 215.60)"/>
-<polygon points="138.7,250.7 159.0,262.4 179.2,250.7 179.2,227.3 159.0,215.6 138.7,227.3" fill="none"  stroke="#ea580c" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="138.7,250.7 159.0,262.4 179.2,250.7 179.2,227.3 159.0,215.6 138.7,227.3" fill="none"  stroke="#ea580c" stroke-width="1.6" stroke-linejoin="round"/><line x1="159.0" y1="239.0" x2="138.7" y2="227.3" stroke="#ea580c" stroke-width="1.6" stroke-linecap="butt"/><line x1="159.0" y1="239.0" x2="159.0" y2="262.4" stroke="#ea580c" stroke-width="1.6" stroke-linecap="butt"/><line x1="159.0" y1="239.0" x2="179.2" y2="227.3" stroke="#ea580c" stroke-width="1.6" stroke-linecap="butt"/>
 <use href="#tx-grass_side" transform="matrix(1.2666 0.7312 0.0000 1.4625 158.97 239.00)"/>
 <polygon points="159.0,239.0 179.2,250.7 179.2,274.1 159.0,262.4" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_side" transform="matrix(1.2666 -0.7312 0.0000 1.4625 179.24 250.70)"/>
 <polygon points="179.2,250.7 199.5,239.0 199.5,262.4 179.2,274.1" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(1.2666 0.7312 -1.2666 0.7312 179.24 227.30)"/>
-<polygon points="159.0,262.4 179.2,274.1 199.5,262.4 199.5,239.0 179.2,227.3 159.0,239.0" fill="none"  stroke="#ea580c" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="159.0,262.4 179.2,274.1 199.5,262.4 199.5,239.0 179.2,227.3 159.0,239.0" fill="none"  stroke="#ea580c" stroke-width="1.6" stroke-linejoin="round"/><line x1="179.2" y1="250.7" x2="159.0" y2="239.0" stroke="#ea580c" stroke-width="1.6" stroke-linecap="butt"/><line x1="179.2" y1="250.7" x2="179.2" y2="274.1" stroke="#ea580c" stroke-width="1.6" stroke-linecap="butt"/><line x1="179.2" y1="250.7" x2="199.5" y2="239.0" stroke="#ea580c" stroke-width="1.6" stroke-linecap="butt"/>
 <use href="#tx-grass_side" transform="matrix(1.2666 0.7312 0.0000 1.4625 179.24 250.70)"/>
 <polygon points="179.2,250.7 199.5,262.4 199.5,285.8 179.2,274.1" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_side" transform="matrix(1.2666 -0.7312 0.0000 1.4625 199.50 262.40)"/>
 <polygon points="199.5,262.4 219.8,250.7 219.8,274.1 199.5,285.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(1.2666 0.7312 -1.2666 0.7312 199.50 239.00)"/>
-<polygon points="179.2,274.1 199.5,285.8 219.8,274.1 219.8,250.7 199.5,239.0 179.2,250.7" fill="none"  stroke="#ea580c" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="179.2,274.1 199.5,285.8 219.8,274.1 219.8,250.7 199.5,239.0 179.2,250.7" fill="none"  stroke="#ea580c" stroke-width="1.6" stroke-linejoin="round"/><line x1="199.5" y1="262.4" x2="179.2" y2="250.7" stroke="#ea580c" stroke-width="1.6" stroke-linecap="butt"/><line x1="199.5" y1="262.4" x2="199.5" y2="285.8" stroke="#ea580c" stroke-width="1.6" stroke-linecap="butt"/><line x1="199.5" y1="262.4" x2="219.8" y2="250.7" stroke="#ea580c" stroke-width="1.6" stroke-linecap="butt"/>
 <use href="#tx-creeper" transform="matrix(1.2666 0.7312 0.0000 1.4625 171.64 193.66)" clip-path="url(#cl0)"/>
 <polygon points="176.7,225.8 181.8,228.8 181.8,237.5 176.7,234.6" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-creeper" transform="matrix(1.2666 -0.7312 0.0000 1.4625 171.64 205.36)" clip-path="url(#cl1)"/>
