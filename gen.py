@@ -444,7 +444,7 @@ def fig_sm():
 
     # SMs
     boxes = [(640, 110), (980, 110), (640, 440), (980, 440)]
-    RUNNING = [{0, 1}, {2}, {0, 2, 3}, {1, 3}]         # which of each SM's 4 warps run now: 1 to 3, varies
+    RUNNING = [{1}, {2}, {0, 3}, {1, 2}]               # running warps per SM (index = block * 2 + layer pair): never a whole block
     res = [(2, 5), (0, 7), (3, 4), (1, 6)]              # the two resident blocks per SM: any assignment is valid
     for n, ((bx, by), (r1, r2)) in enumerate(zip(boxes, res)):
         bw, bh = 300, 290
@@ -461,11 +461,11 @@ def fig_sm():
             wcol = lambda y_: GREEN if (k * 2 + y_ // 2) in RUNNING[n] else WAIT
             for y_ in range(4):
                 for i in range(4):
-                    body.append(mc.poly([(i, y_, 4), (i + 1, y_, 4), (i + 1, y_ + 1, 4), (i, y_ + 1, 4)], "none", wcol(y_), 1.3))
-                    body.append(mc.poly([(4, y_, i), (4, y_, i + 1), (4, y_ + 1, i + 1), (4, y_ + 1, i)], "none", wcol(y_), 1.3))
+                    body.append(mc.poly([(i, y_, 4), (i + 1, y_, 4), (i + 1, y_ + 1, 4), (i, y_ + 1, 4)], wcol(y_), wcol(y_), 1.3, 0.4))
+                    body.append(mc.poly([(4, y_, i), (4, y_, i + 1), (4, y_ + 1, i + 1), (4, y_ + 1, i)], wcol(y_), wcol(y_), 1.3, 0.4))
             for i in range(4):
                 for j in range(4):
-                    body.append(mc.poly([(i, 4, j), (i + 1, 4, j), (i + 1, 4, j + 1), (i, 4, j + 1)], "none", wcol(3), 1.3))
+                    body.append(mc.poly([(i, 4, j), (i + 1, 4, j), (i + 1, 4, j + 1), (i, 4, j + 1)], wcol(3), wcol(3), 1.3, 0.4))
             body += ghost_front(mc, 0, 0, 0, 4, 4, 4, "#bfdbfe", 0, BLUE, 2)
             body.append(text(bx + 16 + k * 134 + 67 + 46, by + 130, f"b{b}", 17, BLUE, "start", "bold", MONO))
         for k, b in enumerate((r1, r2)):               # the SM's shared memory, one slice per resident block
