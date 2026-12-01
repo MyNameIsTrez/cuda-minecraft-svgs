@@ -364,7 +364,7 @@ def fig_1d():
                      19, INK, family=MONO))
     body.append(text(40, 442,
                      f"{tsp('MC', MUTED)}    block_x = {tsp('subchunk.x', BLUE)} * 16 + "
-                     f"{tsp('block_x_offset_inside_subchunk', ORANGE)}",
+                     f"{tsp('block_x_offset_in_subchunk', ORANGE)}",
                      19, INK, family=MONO))
     return svg(W, H, body, "The 1D CUDA thread index tid = blockIdx.x * blockDim.x + threadIdx.x on a row of Minecraft blocks")
 
