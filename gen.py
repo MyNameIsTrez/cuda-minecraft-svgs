@@ -499,10 +499,10 @@ def fig_order():
                      ([(nx, 0, 0), (nx, 0, nz), (nx, 0.7, nz), (nx, 0.7, 0)], "#334155")):
         body.append(c.poly(pts, col, "none", 0, 1))
     for i in range(3):
-        tx0 = 0.3 + i * 0.9
-        body += c.block(tx0, 1.4, 1.7, "grass_top", "grass_side", size=0.7)
-        body.append(c.outline(tx0, 1.4, 1.7, 0.7, ORANGE, 1.6))
-    body += c.creeper(0.3 + 0.9 + 0.35, 2.1, 2.05, 0.7)
+        tx0 = 0.1 + i * 0.9                      # size 0.9 and spacing 0.9: the blocks touch
+        body += c.block(tx0, 1.4, 1.7, "grass_top", "grass_side", size=0.9)
+        body.append(c.outline(tx0, 1.4, 1.7, 0.9, ORANGE, 1.6))
+    body += c.creeper(0.1 + 0.9 + 0.45, 2.3, 2.15, 0.9)
     # the sync plane cuts the whole block, planks included: its nearest vertical edge runs down the planks'
     # front face; the rest of the plane below the floor is hidden inside the opaque slab
     body.append(c.poly([(3, 0.7, 0), (3, ny, 0), (3, ny, nz), (3, 0.7, nz)], "#9ca3af", "none", 0, 0.35))
@@ -510,7 +510,7 @@ def fig_order():
         body.append(c.line(a_, b_, INK, 2, "7 5"))
     body += ghost_front(c, 0, 0, 0, nx, ny, nz, "#bfdbfe", 0, BLUE)
     for (px_, py_), (lx, ly), lab, sub in (
-            (c.p(1.2, 2.1, 2.05), (360, 170), "threads t0, t1, ...", "MC: workers inside the subchunk"),
+            (c.p(1.45, 2.3, 2.15), (360, 170), "threads t0, t1, ...", "MC: workers inside the subchunk"),
             (c.p(3, 3.2, 2), (360, 232), "__syncthreads()", "a barrier: everyone waits at this plane"),
             (c.p(3.2, 0.7, 3.3), (360, 294), "__shared__ memory", "fast scratchpad of this block")):
         body.append(line(px_, py_, lx - 8, ly - 5, INK, 1.3))
