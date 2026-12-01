@@ -571,9 +571,8 @@ def _surface(X, Z):
         k = Z - 32                                 # rows in front of the warp
         if k == 0:
             return 16 + (7 if (X - 48) in AIR_LANES else 8)
-        # never above the warp's top (8), with gentle dips down to 5 so it still reads as terrain
-        dip = (1 if math.sin(0.5 * X + 0.7 * Z) > 0.1 else 0) + (1 if math.sin(0.9 * X - 0.6 * Z + 1) > 0.3 else 0) \
-            + (1 if math.sin(0.35 * X + 1.1 * Z + 2) > 0.7 else 0)
+        # never above the warp's top (8); one smooth, low-frequency dip down to 5 (broad terraces, not noise)
+        dip = int(3.4 * (0.5 + 0.5 * math.sin(0.2 * X + 0.17 * Z + 1.2)) ** 1.6)
         return 16 + min(6 + k, 8 - dip)
     w = min(1.0, d / 10)                           # blend back to the natural hills over 10 blocks
     return 24 * (1 - w) + natural * w
