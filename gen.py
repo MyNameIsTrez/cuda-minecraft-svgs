@@ -636,12 +636,12 @@ def xray_strips(iso, N, y0):
     for yy in (y0, y0 + 1):
         for xx in range(N):
             out.append(iso.poly([(xx, yy, 1), (xx + 1, yy, 1), (xx + 1, yy + 1, 1), (xx, yy + 1, 1)],
-                                GREEN, "#ffffff", 0.8, 0.42))
+                                GREEN, "#4ade80", 0.8, 0.42))
             if yy == y0 + 1:
                 out.append(iso.poly([(xx, y0 + 2, 0), (xx + 1, y0 + 2, 0), (xx + 1, y0 + 2, 1), (xx, y0 + 2, 1)],
-                                    GREEN, "#ffffff", 0.8, 0.42))
+                                    GREEN, "#4ade80", 0.8, 0.42))
         out.append(iso.poly([(N, yy, 0), (N, yy, 1), (N, yy + 1, 1), (N, yy + 1, 0)],
-                            GREEN, "#ffffff", 0.8, 0.42))
+                            GREEN, "#4ade80", 0.8, 0.42))
     out.append(iso.poly([(0, y0, 1), (N, y0, 1), (N, y0 + 2, 1), (0, y0 + 2, 1)], "none", "#4ade80", 1.8))
     return out
 
@@ -913,7 +913,6 @@ def fig_world():
     body.append(text(1246, 668, "32 threads in lockstep", 14, MUTED, halo=True))
     body.append(text(1246, 688, "= two strips of 16 blocks", 14, MUTED, halo=True))
     body.append(text(1246, 708, "numbers on the strips = lane IDs", 14, MUTED, halo=True))
-    body.append(text(1246, 728, "(x-ray, like a WorldEdit selection)", 14, MUTED, halo=True))
 
     # ---- formulas -------------------------------------------------------
     body.append(line(40, 818, W - 40, 818, "#d1d5db", 1))
