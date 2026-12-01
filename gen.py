@@ -734,28 +734,27 @@ def ghost_front(iso, x0, y0, z0, nx, ny, nz, fill, op, edge, sw=2.5):
         [(x0, y1, z0), (x1, y1, z0), (x1, y1, z1), (x0, y1, z1)])]
 
 
-STRIP0 = ("#4ade80", "#16a34a", "#15803d")     # warp 0, lanes 0..15  (threadIdx.y = 0)
-STRIP1 = ("#86efac", "#22c55e", "#16a34a")     # warp 0, lanes 16..31 (threadIdx.y = 1)
+STRIP0 = ("#4ade80", "#16a34a", "#15803d")     # lanes 0..15 of the highlighted warp (its lower strip)
+STRIP1 = ("#86efac", "#22c55e", "#16a34a")     # lanes 16..31 (its upper strip)
+WARP = 3                                       # the highlighted warp: threadIdx.y = 2 * WARP and 2 * WARP + 1 at z = 0
 
 
 def warp_cube(iso, N=16, lane_lines=True):
-    """Translucent subchunk with the z = 0 slice split into warps; warp 0 as two strips."""
+    """Translucent subchunk with the highlighted warp (two strips at z = 0) standing on the warps below it."""
     out = ghost_back(iso, 0, 0, 0, N, N, N, "#dbeafe", 0, BLUE)
-    for k in range(N // 2):
-        if k == 0:
-            for yy in (0, 1):
-                for xx in range(N):
-                    show = ("left",) + (("top",) if yy == 1 else ()) + (("right",) if xx == N - 1 else ())
+    for k in range(WARP + 1):                      # warps below the highlighted one are ground; above is air
+        for yy in (2 * k, 2 * k + 1):
+            for xx in range(N):
+                if k == WARP:
+                    show = ("left",) + (("top",) if yy == 2 * k + 1 else ()) + (("right",) if xx == N - 1 else ())
                     out += iso.block(xx, yy, 0, "stone", tint=GREEN, tint_op=0.5, show=show)
-            if lane_lines:
-                for yy in (0, 1):
-                    for i in range(1, N):
-                        out.append(iso.line((i, yy, 1), (i, yy + 1, 1), "#ffffff", 0.8))
-        else:
-            for yy in (2 * k, 2 * k + 1):
-                for xx in range(N):
-                    show = ("left",) + (("top",) if yy == N - 1 else ()) + (("right",) if xx == N - 1 else ())
+                else:
+                    show = ("left",) + (("right",) if xx == N - 1 else ())
                     out += iso.block(xx, yy, 0, "stone", tint=GREEN, tint_op=0.05 if k % 2 else 0.14, show=show)
+    if lane_lines:
+        for yy in (2 * WARP, 2 * WARP + 1):
+            for i in range(1, N):
+                out.append(iso.line((i, yy, 1), (i, yy + 1, 1), "#ffffff", 0.8))
     return out
 
 
@@ -770,19 +769,20 @@ def fig_warp_behaviour():
     W, H = 1120, 1150
     c, x0, N = 24, 60, 32
     body = [text(40, 48, "What a warp does: four things to know", 28, INK, weight="bold"),
-            text(40, 76, "Warp 0 is two strips of 16 blocks in a subchunk; flattened it is lanes 0 to 31.", 17, MUTED)]
+            text(40, 76, f"Warp {WARP} is two strips of 16 blocks in a subchunk; flattened it is lanes 0 to 31.", 17, MUTED)]
 
     # ---- 1 + 2: lockstep and shuffle in the translucent subchunk
     body.append(text(40, 118, "1. Lockstep and 2. Shuffle", 20, GREEN, weight="bold"))
     z = Iso(12.5, 230, 345)
     body += warp_cube(z, 16)
-    body += z.block(4, 1, 0, "grass_top", "grass_side")                                      # lane 20
-    body += z.block(5, 0, 0, "grass_top", "grass_side", show=("left", "right"))              # lane 5
-    body.append(z.outline(4, 1, 0, 1, ORANGE, 2))
-    body.append(z.outline(5, 0, 0, 1, ORANGE, 2))
-    body += z.creeper(4.5, 2, 0.5, 1)
+    Y0 = 2 * WARP
+    body += z.block(4, Y0 + 1, 0, "grass_top", "grass_side")                                 # lane 20
+    body += z.block(5, Y0, 0, "grass_top", "grass_side", show=("left", "right"))             # lane 5
+    body.append(z.outline(4, Y0 + 1, 0, 1, ORANGE, 2))
+    body.append(z.outline(5, Y0, 0, 1, ORANGE, 2))
+    body += z.creeper(4.5, Y0 + 2, 0.5, 1)
     body += ghost_front(z, 0, 0, 0, 16, 16, 16, "#bfdbfe", 0, BLUE, 2)
-    p0, p1 = z.p(4.5, 1.5, 1), z.p(5.5, 0.5, 1)
+    p0, p1 = z.p(4.5, Y0 + 1.5, 1), z.p(5.5, Y0 + 0.5, 1)
     cx_, cy_ = (p0[0] + p1[0]) / 2 - 46, (p0[1] + p1[1]) / 2 - 6
     t = 0.88
     qx_ = (1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * cx_ + t * t * p1[0]
@@ -797,13 +797,12 @@ def fig_warp_behaviour():
     body.append(text(tx, 194, "same moment. MC: one /fill on two strips of blocks,", 15, INK))
     body.append(text(tx, 214, "not 32 separate scripts.", 15, INK))
     body.append(text(tx, 262, "Lane ID", 18, GREEN, weight="bold"))
-    body.append(text(tx, 286, "lane = linear % 32. The bottom strip (y = 0) is lanes", 15, INK))
-    body.append(text(tx, 306, "0 to 15, the strip above it (y = 1) is lanes 16 to 31.", 15, INK))
+    body.append(text(tx, 286, f"lane = linear % 32. The lower strip (y = {Y0}) is lanes", 15, INK))
+    body.append(text(tx, 306, f"0 to 15, the strip above it (y = {Y0 + 1}) is lanes 16 to 31.", 15, INK))
     body.append(text(tx, 354, "Shuffle (orange)", 18, ORANGE, weight="bold"))
     body.append(text(tx, 378, "__shfl_sync(mask, v, 20): lane 5 reads lane 20's v", 15, INK, family=MONO))
     body.append(text(tx, 402, "straight from its register, no memory involved.", 15, INK))
     body.append(text(tx, 422, "MC: a block reading its neighbour in the next strip.", 15, INK))
-    sx_, sy_ = z.p(4.5, 1.5, 1)
     body.append(line(cx_ - 20, cy_ + 8, tx - 12, 372, ORANGE, 1.3, "5 4"))
 
     def strip(y, fills, numbers=True, stroke="#ffffff", op=None):
@@ -905,7 +904,7 @@ def fig_world():
 
     # ---- the zoomed subchunk: translucent, warp 0 and one thread inside ---
     z = Iso(19, 930, 480)
-    WY = 6                               # warp 3 = threadIdx.y 6..7 at z = 0
+    WY = 2 * WARP                        # warp 3 = threadIdx.y 6..7 at z = 0
     TX, TY, TZ = 5, WY + 1, 0            # threadIdx: lane 21 of that warp
     for a, b in (((HX, HY + 1, HZ), (0, N, 0)), ((HX + 1, HY, HZ + 1), (0, 0, N))):
         (x1, y1), (x2, y2) = w.p(*a), z.p(*b)
