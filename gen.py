@@ -870,7 +870,8 @@ def fig_world():
     body += terrain_voxels(z, N, N, lambda x, zq: min(col(x, zq), BASE + N), 3, y_base=BASE)
     body += xray_strips(z, N, WY)
     body.append(z.outline(TX, TY, TZ, 1, ORANGE, 2.2))
-    body += z.creeper(TX + 0.5, TY + 1, TZ + 0.5, 1)
+    CX, CZ = 9, 2                        # the creeper stands on the ground at threadIdx.x = 9, z = 2
+    body += z.creeper(CX + 0.5, col(CX, CZ) - BASE, CZ + 0.5, 1)
     for yy in (WY, WY + 1):
         for i in range(N):
             lx, ly = z.p(i + 0.5, yy + 0.5, 1)
