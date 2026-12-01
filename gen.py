@@ -506,7 +506,7 @@ def fig_sm():
 # --------------------------------------------------------------------------
 def fig_order():
     W, H = 1200, 915
-    body = [text(40, 48, "Inside a block you can sync. Between blocks you cannot.", 28, INK, weight="bold"),
+    body = [text(40, 48, "Inside a block you can sync. Between blocks you normally cannot.", 28, INK, weight="bold"),
             text(40, 76, "Same rule as Minecraft: a chunk must not depend on which neighbour happened to load first.", 17, MUTED)]
 
     # A: inside one block (translucent subchunk)
@@ -514,15 +514,14 @@ def fig_order():
     c = Iso(26, 195, 252)
     nx, ny, nz = 4, 4, 4
     body += ghost_back(c, 0, 0, 0, nx, ny, nz, "#dbeafe", 0, BLUE)
-    for pts, col in (([(0, 0.7, 0), (nx, 0.7, 0), (nx, 0.7, nz), (0, 0.7, nz)], "#64748b"),
-                     ([(0, 0, nz), (nx, 0, nz), (nx, 0.7, nz), (0, 0.7, nz)], "#475569"),
-                     ([(nx, 0, 0), (nx, 0, nz), (nx, 0.7, nz), (nx, 0.7, 0)], "#334155")):
+    for pts, col in (([(0, 0.7, 0), (nx, 0.7, 0), (nx, 0.7, nz), (0, 0.7, nz)], "#2a5a9a"),
+                     ([(0, 0, nz), (nx, 0, nz), (nx, 0.7, nz), (0, 0.7, nz)], "#234b80"),
+                     ([(nx, 0, 0), (nx, 0, nz), (nx, 0.7, nz), (nx, 0.7, 0)], "#1b3a64")):
         body.append(c.poly(pts, col, "none", 0, 1))
     for i in range(3):
         tx0 = 0.1 + i * 0.9                      # size 0.9 and spacing 0.9: the blocks touch
         body += c.block(tx0, 1.4, 1.7, "grass_top", "grass_side", size=0.9)
         body.append(c.outline(tx0, 1.4, 1.7, 0.9, ORANGE, 1.6))
-    body += c.creeper(0.1 + 0.9 + 0.45, 2.3, 2.15, 0.9)
     # the sync plane cuts the whole block, planks included: its nearest vertical edge runs down the planks'
     # front face; the rest of the plane below the floor is hidden inside the opaque slab
     body.append(c.poly([(3, 0.7, 0), (3, ny, 0), (3, ny, nz), (3, 0.7, nz)], "#9ca3af", "none", 0, 0.35))
@@ -530,14 +529,14 @@ def fig_order():
         body.append(c.line(a_, b_, INK, 2, "7 5"))
     body += ghost_front(c, 0, 0, 0, nx, ny, nz, "#bfdbfe", 0, BLUE)
     for (px_, py_), (lx, ly), lab, sub in (
-            (c.p(1.45, 2.3, 2.15), (360, 170), "threads t0, t1, ...", "MC: workers inside the subchunk"),
+            (c.p(1.45, 2.3, 2.15), (360, 170), "threads t0, t1, ...", "MC: the blocks inside the subchunk"),
             (c.p(3, 3.2, 2), (360, 232), "__syncthreads()", "a barrier: everyone waits at this plane"),
             (c.p(3.2, 0.7, 3.3), (360, 294), "__shared__ memory", "fast scratchpad of this block")):
         body.append(line(px_, py_, lx - 8, ly - 5, INK, 1.3))
         body.append(dot(px_, py_, INK, 3.5))
         body.append(text(lx, ly, lab, 16, INK, weight="bold", family=MONO))
         body.append(text(lx, ly + 20, sub, 14, MUTED))
-    body.append(text(40, 380, "MC: the workers inside one subchunk can pause together and share a scratchpad.", 15, INK))
+    body.append(text(40, 380, "MC: the blocks in one subchunk can pause together and share a scratchpad.", 15, INK))
 
     # B: between blocks
     body.append(text(640, 130, "Between blocks: no order, no waiting", 20, BLUE, weight="bold"))
@@ -558,35 +557,40 @@ def fig_order():
 
     # C: launches as generation stages (gantt)
     body.append(line(40, 402, W - 40, 402, "#d1d5db", 1))
-    body.append(text(40, 440, "Kernel launches are the only global sync (MC: generation stages)", 20, BLUE, weight="bold"))
-    gx, gy, rowh, sc = 130, 510, 56, 2.0
+    body.append(text(40, 440, "Kernel launches are the usual global sync (MC: generation stages)", 20, BLUE, weight="bold"))
+    gx, gy, rowh, sc, bh = 130, 510, 66, 2.6, 24
     sms = ["SM 0", "SM 1", "SM 2"]
-    k1 = [[("b0", 100), ("b3", 80), ("b6", 60)], [("b1", 60), ("b4", 120), ("b7", 70)], [("b2", 90), ("b5", 70)]]
-    k2 = [[("b0", 70), ("b3", 90), ("b6", 50)], [("b1", 110), ("b4", 60), ("b7", 50)], [("b2", 60), ("b5", 100), ("b8", 40)]]
-    ends = [sum(w for _, w in r) for r in k1]
+    # each SM keeps two blocks resident at once (two slots, as in figure 3); the same 8 blocks run in both
+    # launches, placed differently
+    k1 = [[[("b0", 100), ("b6", 60)], [("b3", 80)]], [[("b1", 60), ("b4", 120)], [("b7", 70)]], [[("b2", 90)], [("b5", 70)]]]
+    k2 = [[[("b5", 70), ("b1", 90)], [("b6", 50)]], [[("b2", 110)], [("b0", 60), ("b7", 50)]], [[("b4", 100)], [("b3", 60)]]]
+    ends = [sum(w for _, w in slot) for r in k1 for slot in r]
     barrier = gx + max(ends) * sc + 14
     for r, name in enumerate(sms):
         yy = gy + r * rowh
-        body.append(text(gx - 14, yy + 28, name, 15, MUTED, "end", family=MONO))
-        xx = gx
-        for lab, wd in k1[r]:
-            body.append(rr(xx, yy, wd * sc - 4, 44, "#1e3a5f", BLUE, 2, 4))
-            body.append(text(xx + wd * sc / 2 - 2, yy + 28, lab, 14, "#ffffff", "middle", "bold", MONO, halo=True))
-            xx += wd * sc
-        if xx < barrier - 14:
-            body.append(rr(xx, yy, barrier - 14 - xx, 44, "#f3f4f6", "#d1d5db", 1, 8))
-            body.append(text((xx + barrier - 14) / 2, yy + 27, "idle", 13, MUTED, "middle"))
-        xx = barrier + 14
-        for lab, wd in k2[r]:
-            body.append(rr(xx, yy, wd * sc - 4, 44, "#134e4a", "#2dd4bf", 2, 4))
-            body.append(text(xx + wd * sc / 2 - 2, yy + 28, lab, 14, "#ffffff", "middle", "bold", MONO, halo=True))
-            xx += wd * sc
-    body.append(line(barrier, gy - 22, barrier, gy + 3 * rowh, INK, 3, cap="butt"))
+        body.append(text(gx - 14, yy + 33, name, 15, MUTED, "end", family=MONO))
+        for si in range(2):
+            ys = yy + si * (bh + 4)
+            xx = gx
+            for lab, wd in k1[r][si]:
+                body.append(rr(xx, ys, wd * sc - 4, bh, "#1e3a5f", BLUE, 2, 4))
+                body.append(text(xx + wd * sc / 2 - 2, ys + 17, lab, 13, "#ffffff", "middle", "bold", MONO, halo=True))
+                xx += wd * sc
+            if xx < barrier - 14:
+                body.append(rr(xx, ys, barrier - 14 - xx, bh, "#f3f4f6", "#d1d5db", 1, 6))
+                if barrier - 14 - xx > 50:
+                    body.append(text((xx + barrier - 14) / 2, ys + 17, "idle", 12, MUTED, "middle"))
+            xx = barrier + 14
+            for lab, wd in k2[r][si]:
+                body.append(rr(xx, ys, wd * sc - 4, bh, "#134e4a", "#2dd4bf", 2, 4))
+                body.append(text(xx + wd * sc / 2 - 2, ys + 17, lab, 13, "#ffffff", "middle", "bold", MONO, halo=True))
+                xx += wd * sc
+    body.append(line(barrier, gy - 22, barrier, gy + 3 * rowh - 8, INK, 3, cap="butt"))
     body.append(text(barrier, gy - 30, "end of launch 1", 14, INK, "middle", "bold", MONO))
     body.append(text(gx, gy - 30, "launch 1 (e.g. structures)", 15, BLUE, weight="bold"))
-    body.append(text(barrier + 14, gy + 3 * rowh + 24, "launch 2 (e.g. features): starts after all of launch 1 is done", 15, "#0f766e", weight="bold"))
-    body.append(text(40, 760, "MC: ChunkStatus stages. A chunk advances to the next stage only when its neighbours reached the previous one.", 15, INK))
-    body.append(text(40, 790, "Order inside a launch is free; order between launches is guaranteed.", 15, INK))
+    body.append(text(barrier + 14, gy + 3 * rowh + 16, "launch 2 (e.g. features): starts after all of launch 1 is done", 15, "#0f766e", weight="bold"))
+    body.append(text(40, 760, "MC: ChunkStatus stages. A chunk needs its neighbours to have finished the previous stage; a launch boundary is the strict, global version.", 15, INK))
+    body.append(text(40, 790, "Order inside a launch is free (each SM keeps two blocks resident, placed differently each launch); between launches it is guaranteed.", 15, INK))
     body.append(text(40, 830, "Best of all, make each block depend only on its own inputs, like per-chunk seeded worldgen:", 15, INK))
     body.append(text(40, 854, "then the order stops mattering and no sync is needed.", 15, INK))
     body.append('<a href="https://blog.regehr.org/archives/490" target="_blank">'

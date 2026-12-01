@@ -3,20 +3,10 @@
 <defs>
 <image id="tx-grass_side" width="16" height="16" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABX0lEQVR42nVSSUuDQQydXyN48OhCse4LVg+KFhcUaxXrMqJiFbwoIvKBIBQFexFcEHexrlAQix68+KOeJJCPNG0PmWSyvJdkxqXfYtj46MPaaw9mrxpZlp86MXlaC//Qhq2vIY4v3LUgdR3F/G0zps7r0Z+pwtJjO9z6ey8n7ufHsJMbwO7LIEaj1Zi7aULyooGBjn6mkSkkmISKKZ/AFu9b4Q4+J7jg5M9j5jLCDHRfyXWxpg63C3EcfieR/U2xbzhbg8RZHduODu89X0hWn7tDm4Q6IE3tkt6MR8IY2e7Yx9ggnd8b54D4dLIQSW4IIEnk1GC6UIOJTUKEjg7tDIKgKEHi2tZEzibrTnQ35fwMYJ1aS8u2WMecXYrdshU7itOMdmYBFr8eRXblys2lGejp9Aj6mfkjWacFqSTSVdEIJOmRjpLFyRiyF/1azibpDev5LVEJgP0DsqRK7y8E/2kQKqTzJTeEAAAAAElFTkSuQmCC"/>
 <image id="tx-grass_top" width="16" height="16" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAC6UExURVRuNG+RRFRtM0xjL1FqMkheLFBoMVp1N1VvNE5mME1kL198OkBTJ1BpMVVuNFt3OFZwNVdxNUlfLUpgLWB9O157Ok9nMV15OUddLEtiLk1lL1JrMlp2N2KAPERYKmeHQENXKUxjLlJrM1NsM0phLlx4OWJ/PGOBPWqKQWF/PEhdLFZxNURZKklgLVhzNlFpMll0Nl56OmeGP1l0N0dcK116OWF+O2aFPmiIQG2OQ0VaKkZbK0VaK1x3OJ8JJisAAAAHdElNRQfqDAEKJC9R6UEJAAAAJXRFWHRkYXRlOmNyZWF0ZQAyMDI2LTEyLTAxVDEwOjM1OjM0KzAwOjAwWdL/lwAAACV0RVh0ZGF0ZTptb2RpZnkAMjAyNi0xMi0wMVQxMDozNTozNCswMDowMCiPRysAAAAodEVYdGRhdGU6dGltZXN0YW1wADIwMjYtMTItMDFUMTA6MzY6NDcrMDA6MDCvgM5zAAAA6UlEQVQY0w3Mi2JDMBQA0CvikRiC1CNqHjFtaai1ZXT9/9/azgccAA3pOjZMyyaUOB8ueKbPgjCIDH5AmkljSNw0IyLP4cgL+hmWUNWENUEqjdZlOHZS+GqLtjuJ7lyFzqUXLgTD9aBsb6SeaK9iAuhvcy5bYmT0u2schgHTe5w/nhkrqMK+wcEZy6VTxW1dIlkjqwcW/bjmsIS0kXxasYLRYnNUTmjbnRaL/yMr9IRlkjBpvlYjJXBmigRN/Usakh7nnYHilUwDpb0RH33BT5C8t9d6AdR7HuX3eIfaFuQ5AJq2B89yYf0BCuAZShkAnVoAAAAASUVORK5CYII="/>
-<image id="tx-creeper" width="64" height="32" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAYAAACinX6EAAAABGdBTUEAALGPC/xhBQAACvBJREFUaN7VmftTU2cax539YaeX6XRmdau2br1VR6kQUS4BuYdAICcXSEJISAgQriqCIkKVuiILqAgm3BQQW+vSWuoqFyGEawS5YxKOxliMZYZ1Zv+M777nZeoP+4v7iwWZOZPknJxwns/7XL7P827Y8Ja/sHu+uOgswT22A23uJnSxnRCZojG8/BC5M2qkTkgxwPYi1cXg+BMtkhpUeOD5CeMrQxhmLdjwvv8FXvVFeG0w/k4gZL5IQIknE+LaOEy/HkdicwKYnjBYl7uQ50zGqTEjxjxWyE0SdDk70em5/f4DiB3zR/xUMOStDE6zRhQOGOHxePDN8xwULOkxvjSKqdc2pA0k4EdPO5IvqVH6axaSJ2PQ5f7x/QeQ/UQF/WMpVA1KpC1IoeuX4PGyDWecmciyqTDg6kav/T5YlsXS0hJ9LXJmQN4tQKP98vsPIGEoCoLeANhco9TVc6waamTp1FEcs+jp+1NzaSiazYDb7YbT/QRpj+QwVBvQ7773/gMIr+ZDZ5Oi1V0HVVMiXr9+DeNNI13tzN4kkuisKFs8irxuHYUhq5FSSJm3SD5Ytr7/ADqffo87zlvY0LEBkkEG88vT0Jg0SDGlwNBkgNqUBPlAFBzL81A0yqE1J9NKkT+XgtMzxvcfgHyYQfpjBQXw8e2P8XLlBQUw4R5Fwk0GBlIGs5YUUA0oIJ4JwzGXBonX5DjjMaJoJGv9AxA7QiEbFKDd2QjDpAyagXik1GiQPZUE/bgMHU++w8afPwXTG4n26Xbq5pWe0/h24QQkpnjkOdQomExD87OrFNJXXV8ipiYKuRMaZAwp8NKzBMOYHCesabR69Lu7cNylxdEFLZi6+LUHlDQiguyKFFfZ8xA1CyGxhqOGvYiYwWAqgPY37CVgNIi0BODEbBYYswiFHj2yhlUURn6fAbFmAQbtgxQAd/S4O3HmcS6W//MShjY9bCtW5I3r6bVd7btQMpdFKkgS6u3Vaw9A3iCFy+XCPSJarrO1VO1FVIUh4hoBYC9C7GQAtis3g5/siwb3VahvJOFL6Rb6mVvRrFtZNPvfnr+Ng90H8fkvW5FSoYW6VQnW5cTZX3NwhhhsWbC8AZQ0LsblxUqcmM5YewAl89l4tfIKamcsUp6JiXq7A4v7PpqJsa1uE5j5UGow+SpyHCrE9gTR95uDN6HUnkO9gQORsaiAho3HC89zev8kEUech5zz5KJ4LBdWdz+2PNiET376GG2zbQhrDIXA5o8/tW34YE0BGHoTV6XsvJauDt/iBz0rhnghBBVsGS6TcMiyqNFIyuA22Sb8jfkME6wNoqtCpDoZKHujqaEVv51E0dCqN3BGn7XnoZmtQQuBmN2TDNa9iPzpFBSNZdE+Qt4sRfZT5dp7QNpEAq6Th4w0h1EAGzv/grQ5CSJ6/NGx1IZ/sq1IuC6lLs+tPHdsV21BjluFMXYIxyZ0VPzIWhiUTOZRnXBqIR2nHhmpoZw8ltYxVDFmP1ZD36xH/ssUKBwCTLnH1x5AWCMft9gGnJg/iuDrfCjrExH+4DAqSAI02ytpV5dzO/uN8b8fhmE5Em5IwLTHUQ+4Y2+FwpQIfasOJ0czsLKygjl2BhOkV9C36BBdE4nCkXR6/hviHWqLiMDQrQMPmJNSAziBc9vVhHaSBBVD0bjvvAtRQwxd6Yu/FdKYb2D/Qc9zYXCkLhC5pAQq5qJwz3kHTSREuATKGX3GlofFZTu0Ji0KHHocd2iRYJaTRHsHNqIO8x+lQtEiR+lCzvrTCYktMrS7zDQJXmBLsVP4BaRyCaKkEeDL/d76wLENkWCXnbRBcrldyB9KxUPSE3R4voOV7cMPzlZIrsfRkOBCwTiqxC1nM4qfGmEgTdeaA+AqgrA2AudJCTTbK7Al4DPslu8EUxqFbcxf3/qAXOkMvHIQja5LNAfozDqI62NRay9H5nMF5I4oqhtanGYE1vrDt3M/wizBKHcVIn4obO0BpFal4qwjF0mT0bScbRVthF/xfuxV7cZ2ZutbH/BIJZkfzPChnxBjkXUii1VA/1QMeRORzG4CYESADncbjOS8n8VrtfJY/ZAyymB25fHaA3CszCL7hQqZw9xo60fslHyBbTGbsclvI3YwW/4vD5DPh0NpEcJOfqvAoUPheAYi64jkXghF6rAUvUudBHAcNv+8EaJRIaoXy3GB3MdVjD/cYK6pybQroLWLYX5WQ1dkR/cXSK5Ww8aO4viYHkx3KKrsxTQkYrsDaW4Q9vMR3cunozLBIz8IJwLodzj5nPwoDvHVQsyyUwg+6wuDRY5z5Dx3Td0rolVHOiyAvldOc0HWYiK9/wK5ziVS79K92JO4g+ahdw6A+6eSJ2GI+lcAri1UrXZ9dz+Etk2DRbcDSdcUKLClo4sMOne170CZvRSShjiaI8LJwFReLgLv/G7sy9+OhIvx2KPahXRbIhIbZXjmfgp/lR9iykJIBfgJAbWHcYtoDklDPBVTeSNa2jcYnyfQ0nvsSi68tPvAO7kHksY4CvedA2BMcTCSdpd7EJ/GA+Dd8EY/WZV0Vo6CmVRML4/Th5e1M9h+fxttjPwue4NfdxhB5OBf8YXQwqer73+JhwMaL5TUnIZmLhax08EUaHC9Pw5ke9Ey2OK8BklTHFTNCuiaUiC7KoFhRI6SqtPgaQ4QbSGjylTvYEh7HfruARTOGPDtq6N4trwI/aIY517lwdBswMnFNJyezIaTdUA7G4dcjwp+Nasj8oDLPGpwiJm4PnF/xh5CGyfllADJrjjwdQE4eGEfjvQchHgoBtt6PsP21s/B03mjib2EaFIquWlR0k0FlHPRCK7kQVepgnJBANXTmNUw7NsK3dgfUBar/12MotFVDZ87nfx7qXvzOr80i9QhKTLGlLRbvE7iUkoMjh0MQhBxacmTIxA8DKTuWki6O25qnF6XhkMlXuCf5L3pAEP7D0FZIYOMhIxfhRd4xXuwW/0lfC7sgTdx+Upyv9ImhMgaQr//wXd/xqFir3cP4MzjHOgadRTA/xrPvXIH1xAl9Ano6nP7BHFTfAgf+qOCrDo3MPWv5tEEJq+XQmsRU7GTaItGFZkxfNj4IT76/iMIe4/Q+wXmcEjmwhBrCVn9zN1/+SD9rUhTKETdYWTUpgOveh8Nl3U/UQoy+1PjuaTISenLpIMMLQ9EIMkPnFHi6SCEVB5CcU0hvSZqjkbGiAL3yU4TFzahDXw6Z+B+w+ruQ1ntNwhWBkPbqsb95Z/XPwDe+a+QVq6G8GIQ4q+E4duKMtrl0QELyfjS+RBkj2hQUHkUQed9oBqMoeU0uj4SkoUIpLtkmFoZh2I6koZDdkUaupd/wQP2Lm3H1z0AdS9DY3a/dRdUJOHlVhgRWO4NNUlm3CzgEgmDFAuDTmcHgsp8wCvci/zKXOxR7wL/ojf8Tnmh9Mpp+JBS6lO8l3qGYYaB3B5JvWrdAzjU8zUFcPAGD0f6falbf31uF/YX7ISJ9ANccgu7trq3qBuQQlrD0AqjmAun/YLwYQDdR4xsIBOivkA6kUqaEyCy6zBVh+sewKc/fEIBZBB94N24n2qD6O4gFF45isKqYxgiO8QpLRpITWLE9wXThKqxi0jl8EeEORiKVikFxYGT1oshaIpABBFFd9gbdB6x/sfqUyFEvppovFaRg1s1bqJ8l2ym8LQ+OPsyhyi9RMiaGFpGuZ0kZV8MAeWPJEc0VHNCjLqtdABTR+D84voBMQN8+jnaFP7OAfwXFltjLMIUKXcAAAAASUVORK5CYII="/>
 <image id="tx-dirt" width="16" height="16" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA0UlEQVR42nWSsQ1CMQxEvQ4rINFR0SOBxAgpaRgA/Q3YhelAF+mi9+/nF1YS2zn7zq7v+/H7tEu31/XYbea7nw6ruM/SRYlM0HtZluEzIO+KycporsI3qzGHeSW01tpwsJukkl0MAAcV0GdyJ6AKpa/cVlZyq9SG9yFicpR4TKDipOmzMjnH525m/g6QTp5uOT8zNt2D5J68SaVyPORsYPtJxVrVjBcraHSkwDH3TUxnguyZu1pRkD1v541wpjHb0MokKkz+WWgDkDtgkfbm7wJ/9oUoq3qXqFkAAAAASUVORK5CYII="/>
-<clipPath id="cl0"><rect x="4" y="20" width="4" height="6"/></clipPath>
-<clipPath id="cl1"><rect x="8" y="20" width="4" height="6"/></clipPath>
-<clipPath id="cl2"><rect x="4" y="16" width="4" height="4"/></clipPath>
-<clipPath id="cl3"><rect x="20" y="20" width="8" height="12"/></clipPath>
-<clipPath id="cl4"><rect x="28" y="20" width="4" height="12"/></clipPath>
-<clipPath id="cl5"><rect x="20" y="16" width="8" height="4"/></clipPath>
-<clipPath id="cl6"><rect x="8" y="8" width="8" height="8"/></clipPath>
-<clipPath id="cl7"><rect x="16" y="8" width="8" height="8"/></clipPath>
-<clipPath id="cl8"><rect x="8" y="0" width="8" height="8"/></clipPath>
 </defs>
 <rect width="1200" height="915" fill="#0b1220"/>
-<text x="40.0" y="48.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="bold" fill="#e5e7eb" text-anchor="start">Inside a block you can sync. Between blocks you cannot.</text>
+<text x="40.0" y="48.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="bold" fill="#e5e7eb" text-anchor="start">Inside a block you can sync. Between blocks you normally cannot.</text>
 <text x="40.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="normal" fill="#9ca3af" text-anchor="start">Same rule as Minecraft: a chunk must not depend on which neighbour happened to load first.</text>
 <text x="40.0" y="130.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#60a5fa" text-anchor="start">Inside one block (MC subchunk)</text>
 <polygon points="195.0,252.0 285.1,304.0 195.0,356.0 104.9,304.0" fill="#1e40af" fill-opacity="0" stroke="none" stroke-width="0" stroke-linejoin="round"/>
@@ -25,9 +15,9 @@
 <line x1="195.0" y1="252.0" x2="285.1" y2="304.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-dasharray="5 4"/>
 <line x1="195.0" y1="252.0" x2="195.0" y2="148.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-dasharray="5 4"/>
 <line x1="195.0" y1="252.0" x2="104.9" y2="304.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-dasharray="5 4"/>
-<polygon points="195.0,233.8 285.1,285.8 195.0,337.8 104.9,285.8" fill="#64748b" fill-opacity="1" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="104.9,304.0 195.0,356.0 195.0,337.8 104.9,285.8" fill="#475569" fill-opacity="1" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="285.1,304.0 195.0,356.0 195.0,337.8 285.1,285.8" fill="#334155" fill-opacity="1" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="195.0,233.8 285.1,285.8 195.0,337.8 104.9,285.8" fill="#2a5a9a" fill-opacity="1" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="104.9,304.0 195.0,356.0 195.0,337.8 104.9,285.8" fill="#234b80" fill-opacity="1" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="285.1,304.0 195.0,356.0 195.0,337.8 285.1,285.8" fill="#1b3a64" fill-opacity="1" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_side" transform="matrix(1.2666 0.7312 0.0000 1.4625 138.71 227.30)"/>
 <polygon points="138.7,227.3 159.0,239.0 159.0,262.4 138.7,250.7" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_side" transform="matrix(1.2666 -0.7312 0.0000 1.4625 158.97 239.00)"/>
@@ -46,36 +36,6 @@
 <polygon points="199.5,262.4 219.8,250.7 219.8,274.1 199.5,285.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(1.2666 0.7312 -1.2666 0.7312 199.50 239.00)"/>
 <polygon points="179.2,274.1 199.5,285.8 219.8,274.1 219.8,250.7 199.5,239.0 179.2,250.7" fill="none"  stroke="#ea580c" stroke-width="1.6" stroke-linejoin="round"/><line x1="199.5" y1="262.4" x2="179.2" y2="250.7" stroke="#ea580c" stroke-width="1.6" stroke-linecap="butt"/><line x1="199.5" y1="262.4" x2="199.5" y2="285.8" stroke="#ea580c" stroke-width="1.6" stroke-linecap="butt"/><line x1="199.5" y1="262.4" x2="219.8" y2="250.7" stroke="#ea580c" stroke-width="1.6" stroke-linecap="butt"/>
-<use href="#tx-creeper" transform="matrix(1.2666 0.7312 0.0000 1.4625 171.64 193.66)" clip-path="url(#cl0)"/>
-<polygon points="176.7,225.8 181.8,228.8 181.8,237.5 176.7,234.6" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<use href="#tx-creeper" transform="matrix(1.2666 -0.7312 0.0000 1.4625 171.64 205.36)" clip-path="url(#cl1)"/>
-<polygon points="181.8,228.8 186.8,225.8 186.8,234.6 181.8,237.5" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<use href="#tx-creeper" transform="matrix(1.2666 0.7313 -1.2666 0.7313 196.97 208.29)" clip-path="url(#cl2)"/>
-<use href="#tx-creeper" transform="matrix(1.2666 0.7313 0.0000 1.4625 176.71 196.59)" clip-path="url(#cl0)"/>
-<polygon points="181.8,228.8 186.8,231.7 186.8,240.5 181.8,237.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<use href="#tx-creeper" transform="matrix(1.2666 -0.7313 0.0000 1.4625 176.71 208.29)" clip-path="url(#cl1)"/>
-<polygon points="186.8,231.7 191.9,228.8 191.9,237.5 186.8,240.5" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<use href="#tx-creeper" transform="matrix(1.2666 0.7312 -1.2666 0.7312 202.04 211.21)" clip-path="url(#cl2)"/>
-<use href="#tx-creeper" transform="matrix(1.2666 0.7313 0.0000 1.4625 161.51 199.51)" clip-path="url(#cl0)"/>
-<polygon points="166.6,231.7 171.6,234.6 171.6,243.4 166.6,240.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<use href="#tx-creeper" transform="matrix(1.2666 -0.7313 0.0000 1.4625 161.51 211.21)" clip-path="url(#cl1)"/>
-<polygon points="171.6,234.6 176.7,231.7 176.7,240.5 171.6,243.4" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<use href="#tx-creeper" transform="matrix(1.2666 0.7313 -1.2666 0.7313 186.84 214.14)" clip-path="url(#cl2)"/>
-<use href="#tx-creeper" transform="matrix(1.2666 0.7313 0.0000 1.4625 166.57 202.44)" clip-path="url(#cl0)"/>
-<polygon points="171.6,234.6 176.7,237.5 176.7,246.3 171.6,243.4" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<use href="#tx-creeper" transform="matrix(1.2666 -0.7313 0.0000 1.4625 166.57 214.14)" clip-path="url(#cl1)"/>
-<polygon points="176.7,237.5 181.8,234.6 181.8,243.4 176.7,246.3" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<use href="#tx-creeper" transform="matrix(1.2666 0.7313 -1.2666 0.7313 191.90 217.06)" clip-path="url(#cl2)"/>
-<use href="#tx-creeper" transform="matrix(1.2666 0.7313 0.0000 1.4625 146.31 167.34)" clip-path="url(#cl3)"/>
-<polygon points="171.6,211.2 181.8,217.1 181.8,234.6 171.6,228.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<use href="#tx-creeper" transform="matrix(1.2666 -0.7313 0.0000 1.4625 146.31 208.29)" clip-path="url(#cl4)"/>
-<polygon points="181.8,217.1 186.8,214.1 186.8,231.7 181.8,234.6" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<use href="#tx-creeper" transform="matrix(1.2666 0.7312 -1.2666 0.7312 171.64 181.96)" clip-path="url(#cl5)"/>
-<use href="#tx-creeper" transform="matrix(1.2666 0.7312 0.0000 1.4625 158.97 183.43)" clip-path="url(#cl6)"/>
-<polygon points="169.1,201.0 179.2,206.8 179.2,218.5 169.1,212.7" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<use href="#tx-creeper" transform="matrix(1.2666 -0.7312 0.0000 1.4625 158.97 206.82)" clip-path="url(#cl7)"/>
-<polygon points="179.2,206.8 189.4,201.0 189.4,212.7 179.2,218.5" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<use href="#tx-creeper" transform="matrix(1.2666 0.7313 -1.2666 0.7313 169.11 189.27)" clip-path="url(#cl8)"/>
 <polygon points="262.5,272.8 262.5,187.0 172.5,239.0 172.5,324.8" fill="#64748b" fill-opacity="0.35" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <line x1="262.5" y1="272.8" x2="262.5" y2="187.0" stroke="#e5e7eb" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 5"/>
 <line x1="262.5" y1="187.0" x2="172.5" y2="239.0" stroke="#e5e7eb" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 5"/>
@@ -86,7 +46,7 @@
 <line x1="179.2" y1="239.0" x2="352.0" y2="165.0" stroke="#e5e7eb" stroke-width="1.3" stroke-linecap="round"/>
 <circle cx="179.2" cy="239.0" r="3.5" fill="#e5e7eb"/>
 <text x="360.0" y="170.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#e5e7eb" text-anchor="start">threads t0, t1, ...</text>
-<text x="360.0" y="190.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">MC: workers inside the subchunk</text>
+<text x="360.0" y="190.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">MC: the blocks inside the subchunk</text>
 <line x1="217.5" y1="233.8" x2="352.0" y2="227.0" stroke="#e5e7eb" stroke-width="1.3" stroke-linecap="round"/>
 <circle cx="217.5" cy="233.8" r="3.5" fill="#e5e7eb"/>
 <text x="360.0" y="232.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#e5e7eb" text-anchor="start">__syncthreads()</text>
@@ -95,7 +55,7 @@
 <circle cx="192.7" cy="318.3" r="3.5" fill="#e5e7eb"/>
 <text x="360.0" y="294.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#e5e7eb" text-anchor="start">__shared__ memory</text>
 <text x="360.0" y="314.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">fast scratchpad of this block</text>
-<text x="40.0" y="380.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">MC: the workers inside one subchunk can pause together and share a scratchpad.</text>
+<text x="40.0" y="380.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">MC: the blocks in one subchunk can pause together and share a scratchpad.</text>
 <text x="640.0" y="130.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#60a5fa" text-anchor="start">Between blocks: no order, no waiting</text>
 <text x="640.0" y="194.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#9ca3af" text-anchor="start">run 1</text>
 <use href="#tx-grass_side" transform="matrix(0.5413 0.3125 0.0000 0.6250 722.68 172.00)"/>
@@ -253,54 +213,58 @@
 <text x="640.0" y="362.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">MC: if load order can change the result, that is a race condition,</text>
 <text x="640.0" y="382.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">and only a data race if chunk access itself is unsynchronized.</text>
 <line x1="40.0" y1="402.0" x2="1160.0" y2="402.0" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
-<text x="40.0" y="440.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#60a5fa" text-anchor="start">Kernel launches are the only global sync (MC: generation stages)</text>
-<text x="116.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="end">SM 0</text>
-<rect x="130.0" y="510.0" width="196.0" height="44.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
-<text x="228.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b0</text>
-<rect x="330.0" y="510.0" width="156.0" height="44.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
-<text x="408.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b3</text>
-<rect x="490.0" y="510.0" width="116.0" height="44.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
-<text x="548.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b6</text>
-<rect x="610.0" y="510.0" width="20.0" height="44.0" rx="8" fill="#111a2e" stroke="#334155" stroke-width="1" opacity="1"/>
-<text x="620.0" y="537.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="middle">idle</text>
-<rect x="658.0" y="510.0" width="136.0" height="44.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
-<text x="726.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b0</text>
-<rect x="798.0" y="510.0" width="176.0" height="44.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
-<text x="886.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b3</text>
-<rect x="978.0" y="510.0" width="96.0" height="44.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
-<text x="1026.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b6</text>
-<text x="116.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="end">SM 1</text>
-<rect x="130.0" y="566.0" width="116.0" height="44.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
-<text x="188.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b1</text>
-<rect x="250.0" y="566.0" width="236.0" height="44.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
-<text x="368.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b4</text>
-<rect x="490.0" y="566.0" width="136.0" height="44.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
-<text x="558.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b7</text>
-<rect x="658.0" y="566.0" width="216.0" height="44.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
-<text x="766.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b1</text>
-<rect x="878.0" y="566.0" width="116.0" height="44.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
-<text x="936.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b4</text>
-<rect x="998.0" y="566.0" width="96.0" height="44.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
-<text x="1046.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b7</text>
-<text x="116.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="end">SM 2</text>
-<rect x="130.0" y="622.0" width="176.0" height="44.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
-<text x="218.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b2</text>
-<rect x="310.0" y="622.0" width="136.0" height="44.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
-<text x="378.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b5</text>
-<rect x="450.0" y="622.0" width="180.0" height="44.0" rx="8" fill="#111a2e" stroke="#334155" stroke-width="1" opacity="1"/>
-<text x="540.0" y="649.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="middle">idle</text>
-<rect x="658.0" y="622.0" width="116.0" height="44.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
-<text x="716.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b2</text>
-<rect x="778.0" y="622.0" width="196.0" height="44.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
-<text x="876.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b5</text>
-<rect x="978.0" y="622.0" width="76.0" height="44.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
-<text x="1016.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b8</text>
-<line x1="644.0" y1="488.0" x2="644.0" y2="678.0" stroke="#e5e7eb" stroke-width="3" stroke-linecap="butt"/>
-<text x="644.0" y="480.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#e5e7eb" text-anchor="middle">end of launch 1</text>
+<text x="40.0" y="440.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#60a5fa" text-anchor="start">Kernel launches are the usual global sync (MC: generation stages)</text>
+<text x="116.0" y="543.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="end">SM 0</text>
+<rect x="130.0" y="510.0" width="256.0" height="24.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="258.0" y="527.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b0</text>
+<rect x="390.0" y="510.0" width="152.0" height="24.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="466.0" y="527.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b6</text>
+<rect x="546.0" y="510.0" width="52.0" height="24.0" rx="6" fill="#111a2e" stroke="#334155" stroke-width="1" opacity="1"/>
+<text x="572.0" y="527.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">idle</text>
+<rect x="626.0" y="510.0" width="178.0" height="24.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
+<text x="715.0" y="527.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b5</text>
+<rect x="808.0" y="510.0" width="230.0" height="24.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
+<text x="923.0" y="527.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b1</text>
+<rect x="130.0" y="538.0" width="204.0" height="24.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="232.0" y="555.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b3</text>
+<rect x="338.0" y="538.0" width="260.0" height="24.0" rx="6" fill="#111a2e" stroke="#334155" stroke-width="1" opacity="1"/>
+<text x="468.0" y="555.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">idle</text>
+<rect x="626.0" y="538.0" width="126.0" height="24.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
+<text x="689.0" y="555.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b6</text>
+<text x="116.0" y="609.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="end">SM 1</text>
+<rect x="130.0" y="576.0" width="152.0" height="24.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="206.0" y="593.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b1</text>
+<rect x="286.0" y="576.0" width="308.0" height="24.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="440.0" y="593.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b4</text>
+<rect x="626.0" y="576.0" width="282.0" height="24.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
+<text x="767.0" y="593.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b2</text>
+<rect x="130.0" y="604.0" width="178.0" height="24.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="219.0" y="621.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b7</text>
+<rect x="312.0" y="604.0" width="286.0" height="24.0" rx="6" fill="#111a2e" stroke="#334155" stroke-width="1" opacity="1"/>
+<text x="455.0" y="621.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">idle</text>
+<rect x="626.0" y="604.0" width="152.0" height="24.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
+<text x="702.0" y="621.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b0</text>
+<rect x="782.0" y="604.0" width="126.0" height="24.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
+<text x="845.0" y="621.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b7</text>
+<text x="116.0" y="675.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="end">SM 2</text>
+<rect x="130.0" y="642.0" width="230.0" height="24.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="245.0" y="659.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b2</text>
+<rect x="364.0" y="642.0" width="234.0" height="24.0" rx="6" fill="#111a2e" stroke="#334155" stroke-width="1" opacity="1"/>
+<text x="481.0" y="659.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">idle</text>
+<rect x="626.0" y="642.0" width="256.0" height="24.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
+<text x="754.0" y="659.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b4</text>
+<rect x="130.0" y="670.0" width="178.0" height="24.0" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="219.0" y="687.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b5</text>
+<rect x="312.0" y="670.0" width="286.0" height="24.0" rx="6" fill="#111a2e" stroke="#334155" stroke-width="1" opacity="1"/>
+<text x="455.0" y="687.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">idle</text>
+<rect x="626.0" y="670.0" width="152.0" height="24.0" rx="4" fill="#134e4a" stroke="#2dd4bf" stroke-width="2" opacity="1"/>
+<text x="702.0" y="687.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b3</text>
+<line x1="612.0" y1="488.0" x2="612.0" y2="700.0" stroke="#e5e7eb" stroke-width="3" stroke-linecap="butt"/>
+<text x="612.0" y="480.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#e5e7eb" text-anchor="middle">end of launch 1</text>
 <text x="130.0" y="480.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold" fill="#60a5fa" text-anchor="start">launch 1 (e.g. structures)</text>
-<text x="658.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold" fill="#5eead4" text-anchor="start">launch 2 (e.g. features): starts after all of launch 1 is done</text>
-<text x="40.0" y="760.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">MC: ChunkStatus stages. A chunk advances to the next stage only when its neighbours reached the previous one.</text>
-<text x="40.0" y="790.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">Order inside a launch is free; order between launches is guaranteed.</text>
+<text x="626.0" y="724.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold" fill="#5eead4" text-anchor="start">launch 2 (e.g. features): starts after all of launch 1 is done</text>
+<text x="40.0" y="760.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">MC: ChunkStatus stages. A chunk needs its neighbours to have finished the previous stage; a launch boundary is the strict, global version.</text>
+<text x="40.0" y="790.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">Order inside a launch is free (each SM keeps two blocks resident, placed differently each launch); between launches it is guaranteed.</text>
 <text x="40.0" y="830.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">Best of all, make each block depend only on its own inputs, like per-chunk seeded worldgen:</text>
 <text x="40.0" y="854.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">then the order stops mattering and no sync is needed.</text>
 <a href="https://blog.regehr.org/archives/490" target="_blank"><text x="40.0" y="892.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#60a5fa" text-anchor="start">Race condition (ordering affects correctness) vs. data race (unsynchronized conflicting access): blog.regehr.org/archives/490</text></a>
