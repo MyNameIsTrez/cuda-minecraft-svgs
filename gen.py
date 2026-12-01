@@ -888,12 +888,12 @@ def fig_warp_behaviour():
     # ---- 4 coalescing
     y = 880 + SH
     body.append(text(40, y - 36, "Coalescing: a warp should touch as few memory lines as possible", 20, GREEN, weight="bold"))
-    for k, (label, good) in enumerate((("good: lane i reads address (i + 1) % 32", True), ("bad: lane i reads address 32 * i", False))):
+    for k, (label, good) in enumerate((("good: lane i reads address 5 * i % 32", True), ("bad: lane i reads address 32 * i", False))):
         yy = y + k * 150
         body += strip(yy, [GREEN] * N, numbers=False)
         body += strip(yy + 72, [MEM_FILL] * N, numbers=False, stroke="#9ca3af")
         for i in range(N):
-            j = (i + 1) % N if good else i              # good: a shuffle of one line; bad: lane i in its own line
+            j = (i * 5) % N if good else i              # good: a shuffle of one line; bad: lane i in its own line
             body.append(line(x0 + i * c + c / 2, yy + c, x0 + j * c + c / 2, yy + 72,
                              "#16a34a" if good else "#dc2626", 1.4))
         body.append(text(side, yy + 17, "lanes", 14, MUTED))
