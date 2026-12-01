@@ -936,7 +936,7 @@
 <use href="#tx-stone" transform="translate(804.0 1040.0) scale(1.5)" opacity="1"/>
 <rect x="804.0" y="1040.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
 <text x="816.0" y="1056.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">31</text>
-<text x="844.0" y="1057.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">the lanes' blocks</text>
+<text x="844.0" y="1057.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">example: each lane's block, chosen to split the warp</text>
 <use href="#tx-stone" transform="translate(60.0 1086.0) scale(1.5)" opacity="1"/>
 <rect x="60.0" y="1086.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
 <use href="#tx-stone" transform="translate(84.0 1086.0) scale(1.5)" opacity="1"/>

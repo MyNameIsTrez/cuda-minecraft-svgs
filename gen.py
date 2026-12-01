@@ -874,7 +874,7 @@ def fig_warp_behaviour():
     kinds = [stone if (i < 10 or i >= 20) else dirt for i in range(N)]
     body.append(text(40, y - 30, "3. Divergence:  if (block == STONE) A(); else B();", 20, GREEN, weight="bold"))
     body += strip(y, kinds)
-    body.append(text(side, y + 17, "the lanes' blocks", 14, MUTED))
+    body.append(text(side, y + 17, "example: each lane's block, chosen to split the warp", 14, MUTED))
     body += strip(y + 46, kinds, numbers=False, op=[1 if k == stone else 0.15 for k in kinds])
     body.append(text(side, y + 46 + 17, "pass 1: run A, dirt lanes masked off", 14, INK))
     body += strip(y + 80, kinds, numbers=False, op=[1 if k == dirt else 0.15 for k in kinds])
