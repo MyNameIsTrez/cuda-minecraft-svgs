@@ -800,7 +800,7 @@ def fig_warp_behaviour():
     body += ghost_back(z, 0, 0, 0, N16, N16, N16, "#dbeafe", 0, BLUE)
     body += terrain_voxels(z, N16, N16, lambda x, zq: min(col(x, zq), BASE + N16), 3, y_base=BASE)
     body += xray_strips(z, N16, Y0)
-    lanes = {4: (4, Y0), 11: (11, Y0), 18: (2, Y0 + 1)}  # lane -> (threadIdx.x, threadIdx.y) at z = 0
+    lanes = {4: (4, Y0), 2: (2, Y0), 18: (2, Y0 + 1)}  # lane -> (threadIdx.x, threadIdx.y) at z = 0
     for lx_, ly_ in lanes.values():
         body.append(z.outline(lx_, ly_, 0, 1, ORANGE, 2.2))
     CX, CZ = 9, 13
@@ -809,14 +809,14 @@ def fig_warp_behaviour():
         for i in range(N16):
             lx, ly = z.p(i + 0.5, yy + 0.5, 1)
             body.append(text(lx, ly + 4, str(i + 16 * (yy - Y0)), 10, "#ffffff", "middle", "bold", MONO))
-    src = z.p(4.5, Y0 + 0.5, 1)                        # lane 4 supplies its v; lanes 11 and 18 receive it
-    for dst_lane in (11, 18):
+    src = z.p(4.5, Y0 + 0.5, 1)                        # lane 4 supplies its v; lanes 2 and 18 receive it
+    for dst_lane, below in ((2, True), (18, False)):
         dx_, dy_ = lanes[dst_lane]
         p1 = z.p(dx_ + 0.5, dy_ + 0.5, 1)
         mx_, my_ = (src[0] + p1[0]) / 2, (src[1] + p1[1]) / 2
         ex_, ey_ = p1[0] - src[0], p1[1] - src[1]
         nx_, ny_ = -ey_, ex_                                   # perpendicular; bow it upward on screen
-        if ny_ > 0:
+        if (ny_ > 0) != below:                                 # below = bow the arrow under the strip
             nx_, ny_ = -nx_, -ny_
         k_ = 0.45
         cx_, cy_ = mx_ + nx_ * k_, my_ + ny_ * k_
@@ -837,7 +837,7 @@ def fig_warp_behaviour():
     body.append(text(tx, 286, f"lane = linear % 32. The lower strip (y = {Y0}) is lanes", 15, INK))
     body.append(text(tx, 306, f"0 to 15, the strip above it (y = {Y0 + 1}) is lanes 16 to 31.", 15, INK))
     body.append(text(tx, 354, "Shuffle (orange)", 18, ORANGE, weight="bold"))
-    body.append(text(tx, 378, "__shfl_sync(mask_11_18, v, 4): lanes 11 and 18 read lane 4's v", 15, INK, family=MONO))
+    body.append(text(tx, 378, "__shfl_sync(mask_2_18, v, 4): lanes 2 and 18 read lane 4's v", 15, INK, family=MONO))
     body.append(text(tx, 402, "straight from its register, no memory involved. Every lane", 15, INK))
     body.append(text(tx, 422, "in the mask gets it; two are drawn. MC: blocks copying a neighbour.", 15, INK))
 
