@@ -1,60 +1,676 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 800" width="1320" height="800" role="img" aria-label="The grid as a queue, the block scheduler as a dispatcher, and SMs as workers">
 <title>The grid as a queue, the block scheduler as a dispatcher, and SMs as workers</title>
+<defs>
+<image id="tx-grass_side" width="16" height="16" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABX0lEQVR42nVSSUuDQQydXyN48OhCse4LVg+KFhcUaxXrMqJiFbwoIvKBIBQFexFcEHexrlAQix68+KOeJJCPNG0PmWSyvJdkxqXfYtj46MPaaw9mrxpZlp86MXlaC//Qhq2vIY4v3LUgdR3F/G0zps7r0Z+pwtJjO9z6ey8n7ufHsJMbwO7LIEaj1Zi7aULyooGBjn6mkSkkmISKKZ/AFu9b4Q4+J7jg5M9j5jLCDHRfyXWxpg63C3EcfieR/U2xbzhbg8RZHduODu89X0hWn7tDm4Q6IE3tkt6MR8IY2e7Yx9ggnd8b54D4dLIQSW4IIEnk1GC6UIOJTUKEjg7tDIKgKEHi2tZEzibrTnQ35fwMYJ1aS8u2WMecXYrdshU7itOMdmYBFr8eRXblys2lGejp9Aj6mfkjWacFqSTSVdEIJOmRjpLFyRiyF/1azibpDev5LVEJgP0DsqRK7y8E/2kQKqTzJTeEAAAAAElFTkSuQmCC"/>
+<image id="tx-dirt" width="16" height="16" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA0UlEQVR42nWSsQ1CMQxEvQ4rINFR0SOBxAgpaRgA/Q3YhelAF+mi9+/nF1YS2zn7zq7v+/H7tEu31/XYbea7nw6ruM/SRYlM0HtZluEzIO+KycporsI3qzGHeSW01tpwsJukkl0MAAcV0GdyJ6AKpa/cVlZyq9SG9yFicpR4TKDipOmzMjnH525m/g6QTp5uOT8zNt2D5J68SaVyPORsYPtJxVrVjBcraHSkwDH3TUxnguyZu1pRkD1v541wpjHb0MokKkz+WWgDkDtgkfbm7wJ/9oUoq3qXqFkAAAAASUVORK5CYII="/>
+<image id="tx-grass_top" width="16" height="16" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAC6UExURVRuNG+RRFRtM0xjL1FqMkheLFBoMVp1N1VvNE5mME1kL198OkBTJ1BpMVVuNFt3OFZwNVdxNUlfLUpgLWB9O157Ok9nMV15OUddLEtiLk1lL1JrMlp2N2KAPERYKmeHQENXKUxjLlJrM1NsM0phLlx4OWJ/PGOBPWqKQWF/PEhdLFZxNURZKklgLVhzNlFpMll0Nl56OmeGP1l0N0dcK116OWF+O2aFPmiIQG2OQ0VaKkZbK0VaK1x3OJ8JJisAAAAHdElNRQfqDAEKJC9R6UEJAAAAJXRFWHRkYXRlOmNyZWF0ZQAyMDI2LTEyLTAxVDEwOjM1OjM0KzAwOjAwWdL/lwAAACV0RVh0ZGF0ZTptb2RpZnkAMjAyNi0xMi0wMVQxMDozNTozNCswMDowMCiPRysAAAAodEVYdGRhdGU6dGltZXN0YW1wADIwMjYtMTItMDFUMTA6MzY6NDcrMDA6MDCvgM5zAAAA6UlEQVQY0w3Mi2JDMBQA0CvikRiC1CNqHjFtaai1ZXT9/9/azgccAA3pOjZMyyaUOB8ueKbPgjCIDH5AmkljSNw0IyLP4cgL+hmWUNWENUEqjdZlOHZS+GqLtjuJ7lyFzqUXLgTD9aBsb6SeaK9iAuhvcy5bYmT0u2schgHTe5w/nhkrqMK+wcEZy6VTxW1dIlkjqwcW/bjmsIS0kXxasYLRYnNUTmjbnRaL/yMr9IRlkjBpvlYjJXBmigRN/Usakh7nnYHilUwDpb0RH33BT5C8t9d6AdR7HuX3eIfaFuQ5AJq2B89yYf0BCuAZShkAnVoAAAAASUVORK5CYII="/>
+<image id="tx-planks_oak" width="16" height="16" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAvklEQVR42oVTIRLCQAzMa/oBFAJeAA5VgahDY5F9ABLHJ5D8rZ10ZplNbnOInbsmuSS7Se37mpb3fA5wm+PzHMN3hvuMg+/X/XbiYQbsfjYJVDCScpGmg9tltwAeXIHjONZ6GuAOO1NEN9ZzMpVKG2NOiiMXUJOwimPWpKtBhjvyPjC1MAU1b36kaDQaqArVXmRBDfwU13/7UGqg5s+dhCmgFTWmnh5IJv+FnICXqtwDx2M6/vjhnvmfDkPQYAUve2pkexUHTAAAAABJRU5ErkJggg=="/>
+<image id="tx-cobblestone" width="16" height="16" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAB/0lEQVR42k1T18qqQQzcB/QXO3axKyhWEMWCXcF+oVgQUVTE+gY+Wg6TQxYvwrebb9JmsqpWq1EkEqFQKESfz4dutxs1Gg3KZrN8Ph6PVK/XGWOxWMjtdlM6nabL5cJ4NRwOORjgx+NB/X6f4vE433u9HoPG4zFNJhPGhcNhOp1OXASm4DwcDlSpVLQTlZBgsVhoX7fbJYfDobtdrVbUbrf/J4Btt1vCOLlcjoEIajabNJ1O+Qyf0+mk8/lMEmO1Wkmt12uuBsCvJRIJDjSZTGS32xmz2Wx0R0iQyWRIvd9vqlarlM/n6fV6MWnP55MBkuj7/dJ+v+dA6Qhc4Z8qlUp88fv9tNvtqNVqMR9gXlqFIQhkDgYDms/njIciqlwuE5IUi0Wu+Pf3RwaDgc9Q6Hq9Mhc+n48VQKeYHXeopURCMQFD0uVyqf2z2YxSqRSTPRqNKBqNcmdK2sMY0iaIi8ViXE0SIBj/jUYj/RZV0Nzj8XC7wrrMnUwmeU5hHv+CwaAOBl8Ks8KJL8AIhBJQBIBCoUBms1knhWpYKhCpNxESYR+wXS6XixcK6wrJ7vc7V5MEOHc6HTZWAdXwMLDroi06Eh6gDsBIigSQGFLKdiqAwCoSwYkAfLEHUCMQCJDX69XbBzJlW6GEwouz2WwkCyWZofHvq0NHIBU+GQmS/wPBu3AKn6z5kAAAAABJRU5ErkJggg=="/>
+<image id="tx-stone" width="16" height="16" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAApklEQVR42o1SwQ3EIAzLuAzAHzZg5J6C5Mq4zrWPtGBCbCfEGOPqvR+R2FprR2tt/6u8yA9fQHAi41kQd/JsF0gQybzGZbAxGdahAAoqrvIPC062hlqEneBqjo0V8RmwQLXczDnvJMbV/6GgYubQxrLicDN3Xa8i/jFX/mHx8ZC04yyfWVldMANYnHyH3U38Mv9PD0llukmoitcxOiuHAjfz6hG5wj8uTHcw7H7mpgAAAABJRU5ErkJggg=="/>
+</defs>
 <rect width="1320" height="800" fill="#0b1220"/>
 <text x="40.0" y="48.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="bold" fill="#e5e7eb" text-anchor="start">Streaming multiprocessors: the worker pool</text>
 <text x="40.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="normal" fill="#9ca3af" text-anchor="start">A GPU is many SMs. The grid is a queue of blocks, and a scheduler hands them out.</text>
 <text x="40.0" y="120.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#60a5fa" text-anchor="start">CUDA grid</text>
 <text x="40.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="start">MC: the queue of chunk tasks</text>
-<polygon points="98.8,205.0 128.2,222.0 128.2,188.0 98.8,171.0" fill="#334155" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="157.6,205.0 128.2,222.0 128.2,188.0 157.6,171.0" fill="#293548" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="128.2,154.0 157.6,171.0 128.2,188.0 98.8,171.0" fill="#475569" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="128.2" y="176.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#9ca3af" text-anchor="middle">b0</text>
-<polygon points="69.3,222.0 98.8,239.0 98.8,205.0 69.3,188.0" fill="#334155" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="128.2,222.0 98.8,239.0 98.8,205.0 128.2,188.0" fill="#293548" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="98.8,171.0 128.2,188.0 98.8,205.0 69.3,188.0" fill="#475569" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="98.8" y="193.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#9ca3af" text-anchor="middle">b4</text>
-<polygon points="39.9,239.0 69.3,256.0 69.3,222.0 39.9,205.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="98.8,239.0 69.3,256.0 69.3,222.0 98.8,205.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="69.3,188.0 98.8,205.0 69.3,222.0 39.9,205.0" fill="#bfdbfe" fill-opacity="1" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="69.3" y="210.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">b8</text>
-<polygon points="128.2,222.0 157.6,239.0 157.6,205.0 128.2,188.0" fill="#334155" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="187.1,222.0 157.6,239.0 157.6,205.0 187.1,188.0" fill="#293548" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="157.6,171.0 187.1,188.0 157.6,205.0 128.2,188.0" fill="#475569" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="157.6" y="193.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#9ca3af" text-anchor="middle">b1</text>
-<polygon points="98.8,239.0 128.2,256.0 128.2,222.0 98.8,205.0" fill="#334155" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="157.6,239.0 128.2,256.0 128.2,222.0 157.6,205.0" fill="#293548" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="128.2,188.0 157.6,205.0 128.2,222.0 98.8,205.0" fill="#475569" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="128.2" y="210.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#9ca3af" text-anchor="middle">b5</text>
-<polygon points="69.3,256.0 98.8,273.0 98.8,239.0 69.3,222.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="128.2,256.0 98.8,273.0 98.8,239.0 128.2,222.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="98.8,205.0 128.2,222.0 98.8,239.0 69.3,222.0" fill="#bfdbfe" fill-opacity="1" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="98.8" y="227.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">b9</text>
-<polygon points="157.6,239.0 187.1,256.0 187.1,222.0 157.6,205.0" fill="#334155" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="216.5,239.0 187.1,256.0 187.1,222.0 216.5,205.0" fill="#293548" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="187.1,188.0 216.5,205.0 187.1,222.0 157.6,205.0" fill="#475569" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="187.1" y="210.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#9ca3af" text-anchor="middle">b2</text>
-<polygon points="128.2,256.0 157.6,273.0 157.6,239.0 128.2,222.0" fill="#334155" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="187.1,256.0 157.6,273.0 157.6,239.0 187.1,222.0" fill="#293548" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="157.6,205.0 187.1,222.0 157.6,239.0 128.2,222.0" fill="#475569" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="157.6" y="227.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#9ca3af" text-anchor="middle">b6</text>
-<polygon points="98.8,273.0 128.2,290.0 128.2,256.0 98.8,239.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="157.6,273.0 128.2,290.0 128.2,256.0 157.6,239.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="128.2,222.0 157.6,239.0 128.2,256.0 98.8,239.0" fill="#bfdbfe" fill-opacity="1" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="128.2" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">b10</text>
-<polygon points="187.1,256.0 216.5,273.0 216.5,239.0 187.1,222.0" fill="#334155" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="246.0,256.0 216.5,273.0 216.5,239.0 246.0,222.0" fill="#293548" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="216.5,205.0 246.0,222.0 216.5,239.0 187.1,222.0" fill="#475569" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="216.5" y="227.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#9ca3af" text-anchor="middle">b3</text>
-<polygon points="157.6,273.0 187.1,290.0 187.1,256.0 157.6,239.0" fill="#334155" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="216.5,273.0 187.1,290.0 187.1,256.0 216.5,239.0" fill="#293548" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="187.1,222.0 216.5,239.0 187.1,256.0 157.6,239.0" fill="#475569" fill-opacity="1" stroke="#9ca3af" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="187.1" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#9ca3af" text-anchor="middle">b7</text>
-<polygon points="128.2,290.0 157.6,307.0 157.6,273.0 128.2,256.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="187.1,290.0 157.6,307.0 157.6,273.0 187.1,256.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="157.6,239.0 187.1,256.0 157.6,273.0 128.2,256.0" fill="#bfdbfe" fill-opacity="1" stroke="#93c5fd" stroke-width="1.5" stroke-linejoin="round"/>
-<text x="157.6" y="261.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">b11</text>
-<text x="40.0" y="325.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">grey = already handed to an SM</text>
-<text x="40.0" y="345.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">blue = still waiting in the queue</text>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 98.76 171.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 106.12 175.25)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 113.48 179.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 120.84 183.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 98.76 179.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 106.12 183.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 113.48 188.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 120.84 192.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 98.76 188.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 106.12 192.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 113.48 196.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 120.84 200.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 98.76 196.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 106.12 200.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 113.48 205.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 120.84 209.25)"/>
+<polygon points="98.8,205.0 128.2,222.0 128.2,188.0 98.8,171.0" fill="#000000" fill-opacity="0.65" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="98.8,205.0 128.2,222.0 128.2,188.0 98.8,171.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 128.20 188.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 135.56 183.75)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 142.92 179.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 150.28 175.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 128.20 196.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 135.56 192.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 142.92 188.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 150.28 183.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 128.20 205.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 135.56 200.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 142.92 196.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 150.28 192.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 128.20 213.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 135.56 209.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 142.92 205.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 150.28 200.75)"/>
+<polygon points="157.6,205.0 128.2,222.0 128.2,188.0 157.6,171.0" fill="#000000" fill-opacity="0.8500000000000001" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="157.6,205.0 128.2,222.0 128.2,188.0 157.6,171.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 128.20 154.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 135.56 158.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 142.92 162.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 150.28 166.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 120.84 158.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 128.20 162.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 135.56 166.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 142.92 171.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 113.48 162.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 120.84 166.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 128.20 171.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 135.56 175.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 106.12 166.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 113.48 171.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 120.84 175.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 128.20 179.50)"/>
+<polygon points="128.2,154.0 157.6,171.0 128.2,188.0 98.8,171.0" fill="#000000" fill-opacity="0.45" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="128.2,154.0 157.6,171.0 128.2,188.0 98.8,171.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="128.2" y="176.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b0</text>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 69.31 188.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 76.67 192.25)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 84.03 196.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 91.39 200.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 69.31 196.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 76.67 200.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 84.03 205.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 91.39 209.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 69.31 205.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 76.67 209.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 84.03 213.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 91.39 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 69.31 213.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 76.67 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 84.03 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 91.39 226.25)"/>
+<polygon points="69.3,222.0 98.8,239.0 98.8,205.0 69.3,188.0" fill="#000000" fill-opacity="0.65" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="69.3,222.0 98.8,239.0 98.8,205.0 69.3,188.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 98.76 205.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 106.12 200.75)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 113.48 196.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 120.84 192.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 98.76 213.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 106.12 209.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 113.48 205.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 120.84 200.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 98.76 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 106.12 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 113.48 213.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 120.84 209.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 98.76 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 106.12 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 113.48 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 120.84 217.75)"/>
+<polygon points="128.2,222.0 98.8,239.0 98.8,205.0 128.2,188.0" fill="#000000" fill-opacity="0.8500000000000001" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="128.2,222.0 98.8,239.0 98.8,205.0 128.2,188.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 98.76 171.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 106.12 175.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 113.48 179.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 120.84 183.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 91.39 175.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 98.76 179.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 106.12 183.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 113.48 188.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 84.03 179.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 91.39 183.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 98.76 188.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 106.12 192.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 76.67 183.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 84.03 188.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 91.39 192.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 98.76 196.50)"/>
+<polygon points="98.8,171.0 128.2,188.0 98.8,205.0 69.3,188.0" fill="#000000" fill-opacity="0.45" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="98.8,171.0 128.2,188.0 98.8,205.0 69.3,188.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="98.8" y="193.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b4</text>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 39.87 205.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 47.23 209.25)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 54.59 213.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 61.95 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 39.87 213.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 47.23 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 54.59 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 61.95 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 39.87 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 47.23 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 54.59 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 61.95 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 39.87 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 47.23 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 54.59 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 61.95 243.25)"/>
+<polygon points="39.9,239.0 69.3,256.0 69.3,222.0 39.9,205.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="39.9,239.0 69.3,256.0 69.3,222.0 39.9,205.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 69.31 222.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 76.67 217.75)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 84.03 213.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 91.39 209.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 69.31 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 76.67 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 84.03 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 91.39 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 69.31 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 76.67 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 84.03 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 91.39 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 69.31 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 76.67 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 84.03 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 91.39 234.75)"/>
+<polygon points="98.8,239.0 69.3,256.0 69.3,222.0 98.8,205.0" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="98.8,239.0 69.3,256.0 69.3,222.0 98.8,205.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 69.31 188.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 76.67 192.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 84.03 196.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 91.39 200.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 61.95 192.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 69.31 196.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 76.67 200.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 84.03 205.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 54.59 196.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 61.95 200.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 69.31 205.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 76.67 209.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 47.23 200.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 54.59 205.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 61.95 209.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 69.31 213.50)"/>
+<polygon points="69.3,188.0 98.8,205.0 69.3,222.0 39.9,205.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<text x="69.3" y="210.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b8</text>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 128.20 188.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 135.56 192.25)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 142.92 196.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 150.28 200.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 128.20 196.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 135.56 200.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 142.92 205.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 150.28 209.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 128.20 205.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 135.56 209.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 142.92 213.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 150.28 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 128.20 213.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 135.56 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 142.92 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 150.28 226.25)"/>
+<polygon points="128.2,222.0 157.6,239.0 157.6,205.0 128.2,188.0" fill="#000000" fill-opacity="0.65" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="128.2,222.0 157.6,239.0 157.6,205.0 128.2,188.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 157.64 205.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 165.01 200.75)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 172.37 196.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 179.73 192.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 157.64 213.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 165.01 209.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 172.37 205.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 179.73 200.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 157.64 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 165.01 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 172.37 213.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 179.73 209.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 157.64 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 165.01 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 172.37 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 179.73 217.75)"/>
+<polygon points="187.1,222.0 157.6,239.0 157.6,205.0 187.1,188.0" fill="#000000" fill-opacity="0.8500000000000001" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="187.1,222.0 157.6,239.0 157.6,205.0 187.1,188.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 157.64 171.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 165.01 175.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 172.37 179.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 179.73 183.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 150.28 175.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 157.64 179.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 165.01 183.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 172.37 188.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 142.92 179.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 150.28 183.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 157.64 188.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 165.01 192.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 135.56 183.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 142.92 188.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 150.28 192.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 157.64 196.50)"/>
+<polygon points="157.6,171.0 187.1,188.0 157.6,205.0 128.2,188.0" fill="#000000" fill-opacity="0.45" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="157.6,171.0 187.1,188.0 157.6,205.0 128.2,188.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="157.6" y="193.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b1</text>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 98.76 205.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 106.12 209.25)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 113.48 213.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 120.84 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 98.76 213.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 106.12 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 113.48 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 120.84 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 98.76 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 106.12 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 113.48 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 120.84 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 98.76 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 106.12 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 113.48 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 120.84 243.25)"/>
+<polygon points="98.8,239.0 128.2,256.0 128.2,222.0 98.8,205.0" fill="#000000" fill-opacity="0.65" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="98.8,239.0 128.2,256.0 128.2,222.0 98.8,205.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 128.20 222.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 135.56 217.75)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 142.92 213.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 150.28 209.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 128.20 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 135.56 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 142.92 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 150.28 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 128.20 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 135.56 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 142.92 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 150.28 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 128.20 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 135.56 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 142.92 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 150.28 234.75)"/>
+<polygon points="157.6,239.0 128.2,256.0 128.2,222.0 157.6,205.0" fill="#000000" fill-opacity="0.8500000000000001" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="157.6,239.0 128.2,256.0 128.2,222.0 157.6,205.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 128.20 188.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 135.56 192.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 142.92 196.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 150.28 200.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 120.84 192.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 128.20 196.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 135.56 200.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 142.92 205.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 113.48 196.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 120.84 200.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 128.20 205.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 135.56 209.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 106.12 200.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 113.48 205.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 120.84 209.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 128.20 213.50)"/>
+<polygon points="128.2,188.0 157.6,205.0 128.2,222.0 98.8,205.0" fill="#000000" fill-opacity="0.45" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="128.2,188.0 157.6,205.0 128.2,222.0 98.8,205.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="128.2" y="210.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b5</text>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 69.31 222.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 76.67 226.25)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 84.03 230.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 91.39 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 69.31 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 76.67 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 84.03 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 91.39 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 69.31 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 76.67 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 84.03 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 91.39 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 69.31 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 76.67 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 84.03 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 91.39 260.25)"/>
+<polygon points="69.3,256.0 98.8,273.0 98.8,239.0 69.3,222.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="69.3,256.0 98.8,273.0 98.8,239.0 69.3,222.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 98.76 239.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 106.12 234.75)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 113.48 230.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 120.84 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 98.76 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 106.12 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 113.48 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 120.84 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 98.76 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 106.12 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 113.48 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 120.84 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 98.76 264.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 106.12 260.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 113.48 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 120.84 251.75)"/>
+<polygon points="128.2,256.0 98.8,273.0 98.8,239.0 128.2,222.0" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="128.2,256.0 98.8,273.0 98.8,239.0 128.2,222.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 98.76 205.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 106.12 209.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 113.48 213.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 120.84 217.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 91.39 209.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 98.76 213.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 106.12 217.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 113.48 222.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 84.03 213.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 91.39 217.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 98.76 222.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 106.12 226.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 76.67 217.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 84.03 222.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 91.39 226.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 98.76 230.50)"/>
+<polygon points="98.8,205.0 128.2,222.0 98.8,239.0 69.3,222.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<text x="98.8" y="227.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b9</text>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 157.64 205.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 165.01 209.25)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 172.37 213.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 179.73 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 157.64 213.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 165.01 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 172.37 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 179.73 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 157.64 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 165.01 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 172.37 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 179.73 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 157.64 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 165.01 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 172.37 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 179.73 243.25)"/>
+<polygon points="157.6,239.0 187.1,256.0 187.1,222.0 157.6,205.0" fill="#000000" fill-opacity="0.65" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="157.6,239.0 187.1,256.0 187.1,222.0 157.6,205.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 187.09 222.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 194.45 217.75)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 201.81 213.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 209.17 209.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 187.09 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 194.45 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 201.81 222.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 209.17 217.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 187.09 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 194.45 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 201.81 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 209.17 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 187.09 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 194.45 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 201.81 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 209.17 234.75)"/>
+<polygon points="216.5,239.0 187.1,256.0 187.1,222.0 216.5,205.0" fill="#000000" fill-opacity="0.8500000000000001" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="216.5,239.0 187.1,256.0 187.1,222.0 216.5,205.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 187.09 188.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 194.45 192.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 201.81 196.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 209.17 200.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 179.73 192.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 187.09 196.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 194.45 200.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 201.81 205.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 172.37 196.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 179.73 200.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 187.09 205.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 194.45 209.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 165.01 200.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 172.37 205.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 179.73 209.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 187.09 213.50)"/>
+<polygon points="187.1,188.0 216.5,205.0 187.1,222.0 157.6,205.0" fill="#000000" fill-opacity="0.45" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="187.1,188.0 216.5,205.0 187.1,222.0 157.6,205.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="187.1" y="210.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b2</text>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 128.20 222.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 135.56 226.25)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 142.92 230.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 150.28 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 128.20 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 135.56 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 142.92 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 150.28 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 128.20 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 135.56 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 142.92 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 150.28 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 128.20 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 135.56 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 142.92 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 150.28 260.25)"/>
+<polygon points="128.2,256.0 157.6,273.0 157.6,239.0 128.2,222.0" fill="#000000" fill-opacity="0.65" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="128.2,256.0 157.6,273.0 157.6,239.0 128.2,222.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 157.64 239.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 165.01 234.75)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 172.37 230.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 179.73 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 157.64 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 165.01 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 172.37 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 179.73 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 157.64 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 165.01 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 172.37 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 179.73 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 157.64 264.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 165.01 260.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 172.37 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 179.73 251.75)"/>
+<polygon points="187.1,256.0 157.6,273.0 157.6,239.0 187.1,222.0" fill="#000000" fill-opacity="0.8500000000000001" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="187.1,256.0 157.6,273.0 157.6,239.0 187.1,222.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 157.64 205.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 165.01 209.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 172.37 213.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 179.73 217.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 150.28 209.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 157.64 213.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 165.01 217.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 172.37 222.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 142.92 213.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 150.28 217.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 157.64 222.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 165.01 226.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 135.56 217.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 142.92 222.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 150.28 226.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 157.64 230.50)"/>
+<polygon points="157.6,205.0 187.1,222.0 157.6,239.0 128.2,222.0" fill="#000000" fill-opacity="0.45" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="157.6,205.0 187.1,222.0 157.6,239.0 128.2,222.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="157.6" y="227.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b6</text>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 98.76 239.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 106.12 243.25)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 113.48 247.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 120.84 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 98.76 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 106.12 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 113.48 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 120.84 260.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 98.76 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 106.12 260.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 113.48 264.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 120.84 268.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 98.76 264.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 106.12 268.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 113.48 273.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 120.84 277.25)"/>
+<polygon points="98.8,273.0 128.2,290.0 128.2,256.0 98.8,239.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="98.8,273.0 128.2,290.0 128.2,256.0 98.8,239.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 128.20 256.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 135.56 251.75)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 142.92 247.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 150.28 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 128.20 264.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 135.56 260.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 142.92 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 150.28 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 128.20 273.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 135.56 268.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 142.92 264.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 150.28 260.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 128.20 281.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 135.56 277.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 142.92 273.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 150.28 268.75)"/>
+<polygon points="157.6,273.0 128.2,290.0 128.2,256.0 157.6,239.0" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="157.6,273.0 128.2,290.0 128.2,256.0 157.6,239.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 128.20 222.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 135.56 226.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 142.92 230.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 150.28 234.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 120.84 226.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 128.20 230.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 135.56 234.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 142.92 239.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 113.48 230.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 120.84 234.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 128.20 239.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 135.56 243.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 106.12 234.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 113.48 239.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 120.84 243.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 128.20 247.50)"/>
+<polygon points="128.2,222.0 157.6,239.0 128.2,256.0 98.8,239.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<text x="128.2" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b10</text>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 187.09 222.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 194.45 226.25)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 201.81 230.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 209.17 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 187.09 230.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 194.45 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 201.81 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 209.17 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 187.09 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 194.45 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 201.81 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 209.17 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 187.09 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 194.45 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 201.81 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 209.17 260.25)"/>
+<polygon points="187.1,256.0 216.5,273.0 216.5,239.0 187.1,222.0" fill="#000000" fill-opacity="0.65" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="187.1,256.0 216.5,273.0 216.5,239.0 187.1,222.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 216.53 239.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 223.90 234.75)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 231.26 230.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 238.62 226.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 216.53 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 223.90 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 231.26 239.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 238.62 234.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 216.53 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 223.90 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 231.26 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 238.62 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 216.53 264.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 223.90 260.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 231.26 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 238.62 251.75)"/>
+<polygon points="246.0,256.0 216.5,273.0 216.5,239.0 246.0,222.0" fill="#000000" fill-opacity="0.8500000000000001" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="246.0,256.0 216.5,273.0 216.5,239.0 246.0,222.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 216.53 205.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 223.90 209.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 231.26 213.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 238.62 217.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 209.17 209.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 216.53 213.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 223.90 217.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 231.26 222.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 201.81 213.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 209.17 217.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 216.53 222.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 223.90 226.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 194.45 217.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 201.81 222.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 209.17 226.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 216.53 230.50)"/>
+<polygon points="216.5,205.0 246.0,222.0 216.5,239.0 187.1,222.0" fill="#000000" fill-opacity="0.45" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="216.5,205.0 246.0,222.0 216.5,239.0 187.1,222.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="216.5" y="227.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b3</text>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 157.64 239.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 165.01 243.25)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 172.37 247.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 179.73 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 157.64 247.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 165.01 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 172.37 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 179.73 260.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 157.64 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 165.01 260.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 172.37 264.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 179.73 268.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 157.64 264.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 165.01 268.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 172.37 273.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 179.73 277.25)"/>
+<polygon points="157.6,273.0 187.1,290.0 187.1,256.0 157.6,239.0" fill="#000000" fill-opacity="0.65" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="157.6,273.0 187.1,290.0 187.1,256.0 157.6,239.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 187.09 256.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 194.45 251.75)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 201.81 247.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 209.17 243.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 187.09 264.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 194.45 260.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 201.81 256.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 209.17 251.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 187.09 273.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 194.45 268.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 201.81 264.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 209.17 260.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 187.09 281.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 194.45 277.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 201.81 273.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 209.17 268.75)"/>
+<polygon points="216.5,273.0 187.1,290.0 187.1,256.0 216.5,239.0" fill="#000000" fill-opacity="0.8500000000000001" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="216.5,273.0 187.1,290.0 187.1,256.0 216.5,239.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 187.09 222.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 194.45 226.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 201.81 230.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 209.17 234.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 179.73 226.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 187.09 230.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 194.45 234.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 201.81 239.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 172.37 230.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 179.73 234.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 187.09 239.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 194.45 243.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 165.01 234.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 172.37 239.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 179.73 243.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 187.09 247.50)"/>
+<polygon points="187.1,222.0 216.5,239.0 187.1,256.0 157.6,239.0" fill="#000000" fill-opacity="0.45" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="187.1,222.0 216.5,239.0 187.1,256.0 157.6,239.0" fill="none" fill-opacity="1" stroke="#000000" stroke-width="1.0" stroke-linejoin="round"/>
+<text x="187.1" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b7</text>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 128.20 256.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 135.56 260.25)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 142.92 264.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 0.2656 0.0000 0.5312 150.28 268.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 128.20 264.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 135.56 268.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 142.92 273.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 150.28 277.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 128.20 273.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 135.56 277.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 142.92 281.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 150.28 285.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 128.20 281.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 135.56 285.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 142.92 290.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 0.2656 0.0000 0.5312 150.28 294.25)"/>
+<polygon points="128.2,290.0 157.6,307.0 157.6,273.0 128.2,256.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="128.2,290.0 157.6,307.0 157.6,273.0 128.2,256.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 157.64 273.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 165.01 268.75)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 172.37 264.50)"/>
+<use href="#tx-grass_side" transform="matrix(0.4601 -0.2656 0.0000 0.5312 179.73 260.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 157.64 281.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 165.01 277.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 172.37 273.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 179.73 268.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 157.64 290.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 165.01 285.75)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 172.37 281.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 179.73 277.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 157.64 298.50)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 165.01 294.25)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 172.37 290.00)"/>
+<use href="#tx-dirt" transform="matrix(0.4601 -0.2656 0.0000 0.5312 179.73 285.75)"/>
+<polygon points="187.1,290.0 157.6,307.0 157.6,273.0 187.1,256.0" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="187.1,290.0 157.6,307.0 157.6,273.0 187.1,256.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 157.64 239.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 165.01 243.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 172.37 247.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 179.73 251.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 150.28 243.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 157.64 247.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 165.01 251.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 172.37 256.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 142.92 247.50)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 150.28 251.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 157.64 256.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 165.01 260.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 135.56 251.75)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 142.92 256.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 150.28 260.25)"/>
+<use href="#tx-grass_top" transform="matrix(0.4601 0.2656 -0.4601 0.2656 157.64 264.50)"/>
+<polygon points="157.6,239.0 187.1,256.0 157.6,273.0 128.2,256.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<text x="157.6" y="261.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">b11</text>
+<text x="40.0" y="325.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">dark = already handed to an SM</text>
+<text x="40.0" y="345.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">bright, blue edges = still waiting</text>
 <rect x="350.0" y="215.0" width="170.0" height="150.0" rx="12" fill="#111a2e" stroke="#e5e7eb" stroke-width="2" opacity="1"/>
 <text x="435.0" y="255.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="bold" fill="#e5e7eb" text-anchor="middle">Block scheduler</text>
 <text x="435.0" y="279.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="middle">MC: the pool's</text>
@@ -78,104 +694,256 @@
 <text x="656.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM 0</text>
 <text x="924.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="end">MC: one worker</text>
 <text x="656.0" y="172.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">resident blocks (occupancy)</text>
-<polygon points="665.2,220.0 686.0,232.0 686.0,208.0 665.2,196.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="706.8,220.0 686.0,232.0 686.0,208.0 706.8,196.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="686.0,184.0 706.8,196.0 686.0,208.0 665.2,196.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 665.22 196.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 675.61 202.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 665.22 208.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 675.61 214.00)"/>
+<polygon points="665.2,220.0 686.0,232.0 686.0,208.0 665.2,196.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="665.2,220.0 686.0,232.0 686.0,208.0 665.2,196.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 686.00 208.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 696.39 202.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 686.00 220.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 696.39 214.00)"/>
+<polygon points="706.8,220.0 686.0,232.0 686.0,208.0 706.8,196.0" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="706.8,220.0 686.0,232.0 686.0,208.0 706.8,196.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 686.00 184.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 696.39 190.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 675.61 190.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 686.00 196.00)"/>
+<polygon points="686.0,184.0 706.8,196.0 686.0,208.0 665.2,196.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
 <text x="718.0" y="214.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="bold" fill="#60a5fa" text-anchor="start">b0</text>
-<polygon points="799.2,220.0 820.0,232.0 820.0,208.0 799.2,196.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="840.8,220.0 820.0,232.0 820.0,208.0 840.8,196.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="820.0,184.0 840.8,196.0 820.0,208.0 799.2,196.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 799.22 196.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 809.61 202.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 799.22 208.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 809.61 214.00)"/>
+<polygon points="799.2,220.0 820.0,232.0 820.0,208.0 799.2,196.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="799.2,220.0 820.0,232.0 820.0,208.0 799.2,196.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 820.00 208.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 830.39 202.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 820.00 220.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 830.39 214.00)"/>
+<polygon points="840.8,220.0 820.0,232.0 820.0,208.0 840.8,196.0" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="840.8,220.0 820.0,232.0 820.0,208.0 840.8,196.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 820.00 184.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 830.39 190.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 809.61 190.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 820.00 196.00)"/>
+<polygon points="820.0,184.0 840.8,196.0 820.0,208.0 799.2,196.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
 <text x="852.0" y="214.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="bold" fill="#60a5fa" text-anchor="start">b4</text>
-<rect x="656.0" y="252.0" width="268.0" height="26.0" rx="6" fill="#7c2d12" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
-<text x="790.0" y="270.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#fdba74" text-anchor="middle">shared memory (per block)</text>
-<rect x="656.0" y="286.0" width="268.0" height="26.0" rx="6" fill="#475569" stroke="#9ca3af" stroke-width="1.5" opacity="1"/>
-<text x="790.0" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#e5e7eb" text-anchor="middle">register file (shared by all warps)</text>
-<rect x="656.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="690.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="724.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="758.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="792.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="826.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="860.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="894.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<svg x="656.0" y="252.0" width="268.0" height="26.0" viewBox="0 0 268.0 26.0"><use href="#tx-planks_oak" transform="translate(0.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(26.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(52.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(78.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(104.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(130.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(156.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(182.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(208.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(234.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(260.0 0) scale(1.625)"/></svg>
+<rect x="656.0" y="252.0" width="268.0" height="26.0" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+<text x="790.0" y="270.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">shared memory (per block)</text>
+<svg x="656.0" y="286.0" width="268.0" height="26.0" viewBox="0 0 268.0 26.0"><use href="#tx-cobblestone" transform="translate(0.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(26.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(52.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(78.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(104.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(130.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(156.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(182.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(208.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(234.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(260.0 0) scale(1.625)"/></svg>
+<rect x="656.0" y="286.0" width="268.0" height="26.0" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="790.0" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">register file (shared by all warps)</text>
+<svg x="656.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.6"/></svg>
+<rect x="656.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="690.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.6"/></svg>
+<rect x="690.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="724.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="724.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="758.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="758.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="792.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="792.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="826.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="826.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="860.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="860.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="894.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="894.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
 <text x="656.0" y="372.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">green = warps; the SM switches to a ready</text>
 <text x="656.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">warp while others wait on memory</text>
 <rect x="980.0" y="110.0" width="300.0" height="290.0" rx="14" fill="#111a2e" stroke="#e5e7eb" stroke-width="2" opacity="1"/>
 <text x="996.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM 1</text>
 <text x="1264.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="end">MC: one worker</text>
 <text x="996.0" y="172.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">resident blocks (occupancy)</text>
-<polygon points="1005.2,220.0 1026.0,232.0 1026.0,208.0 1005.2,196.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="1046.8,220.0 1026.0,232.0 1026.0,208.0 1046.8,196.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="1026.0,184.0 1046.8,196.0 1026.0,208.0 1005.2,196.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 1005.22 196.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 1015.61 202.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 1005.22 208.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 1015.61 214.00)"/>
+<polygon points="1005.2,220.0 1026.0,232.0 1026.0,208.0 1005.2,196.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="1005.2,220.0 1026.0,232.0 1026.0,208.0 1005.2,196.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1026.00 208.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1036.39 202.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1026.00 220.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1036.39 214.00)"/>
+<polygon points="1046.8,220.0 1026.0,232.0 1026.0,208.0 1046.8,196.0" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="1046.8,220.0 1026.0,232.0 1026.0,208.0 1046.8,196.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1026.00 184.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1036.39 190.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1015.61 190.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1026.00 196.00)"/>
+<polygon points="1026.0,184.0 1046.8,196.0 1026.0,208.0 1005.2,196.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
 <text x="1058.0" y="214.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="bold" fill="#60a5fa" text-anchor="start">b1</text>
-<polygon points="1139.2,220.0 1160.0,232.0 1160.0,208.0 1139.2,196.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="1180.8,220.0 1160.0,232.0 1160.0,208.0 1180.8,196.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="1160.0,184.0 1180.8,196.0 1160.0,208.0 1139.2,196.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 1139.22 196.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 1149.61 202.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 1139.22 208.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 1149.61 214.00)"/>
+<polygon points="1139.2,220.0 1160.0,232.0 1160.0,208.0 1139.2,196.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="1139.2,220.0 1160.0,232.0 1160.0,208.0 1139.2,196.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1160.00 208.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1170.39 202.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1160.00 220.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1170.39 214.00)"/>
+<polygon points="1180.8,220.0 1160.0,232.0 1160.0,208.0 1180.8,196.0" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="1180.8,220.0 1160.0,232.0 1160.0,208.0 1180.8,196.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1160.00 184.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1170.39 190.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1149.61 190.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1160.00 196.00)"/>
+<polygon points="1160.0,184.0 1180.8,196.0 1160.0,208.0 1139.2,196.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
 <text x="1192.0" y="214.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="bold" fill="#60a5fa" text-anchor="start">b5</text>
-<rect x="996.0" y="252.0" width="268.0" height="26.0" rx="6" fill="#7c2d12" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
-<text x="1130.0" y="270.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#fdba74" text-anchor="middle">shared memory (per block)</text>
-<rect x="996.0" y="286.0" width="268.0" height="26.0" rx="6" fill="#475569" stroke="#9ca3af" stroke-width="1.5" opacity="1"/>
-<text x="1130.0" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#e5e7eb" text-anchor="middle">register file (shared by all warps)</text>
-<rect x="996.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1030.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1064.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1098.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1132.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1166.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1200.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1234.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<svg x="996.0" y="252.0" width="268.0" height="26.0" viewBox="0 0 268.0 26.0"><use href="#tx-planks_oak" transform="translate(0.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(26.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(52.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(78.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(104.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(130.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(156.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(182.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(208.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(234.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(260.0 0) scale(1.625)"/></svg>
+<rect x="996.0" y="252.0" width="268.0" height="26.0" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+<text x="1130.0" y="270.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">shared memory (per block)</text>
+<svg x="996.0" y="286.0" width="268.0" height="26.0" viewBox="0 0 268.0 26.0"><use href="#tx-cobblestone" transform="translate(0.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(26.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(52.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(78.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(104.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(130.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(156.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(182.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(208.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(234.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(260.0 0) scale(1.625)"/></svg>
+<rect x="996.0" y="286.0" width="268.0" height="26.0" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="1130.0" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">register file (shared by all warps)</text>
+<svg x="996.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.6"/></svg>
+<rect x="996.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1030.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.6"/></svg>
+<rect x="1030.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1064.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="1064.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1098.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="1098.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1132.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="1132.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1166.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="1166.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1200.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="1200.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1234.0" y="328.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="1234.0" y="328.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
 <text x="996.0" y="372.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">green = warps; the SM switches to a ready</text>
 <text x="996.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">warp while others wait on memory</text>
 <rect x="640.0" y="440.0" width="300.0" height="290.0" rx="14" fill="#111a2e" stroke="#e5e7eb" stroke-width="2" opacity="1"/>
 <text x="656.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM 2</text>
 <text x="924.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="end">MC: one worker</text>
 <text x="656.0" y="502.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">resident blocks (occupancy)</text>
-<polygon points="665.2,550.0 686.0,562.0 686.0,538.0 665.2,526.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="706.8,550.0 686.0,562.0 686.0,538.0 706.8,526.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="686.0,514.0 706.8,526.0 686.0,538.0 665.2,526.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 665.22 526.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 675.61 532.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 665.22 538.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 675.61 544.00)"/>
+<polygon points="665.2,550.0 686.0,562.0 686.0,538.0 665.2,526.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="665.2,550.0 686.0,562.0 686.0,538.0 665.2,526.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 686.00 538.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 696.39 532.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 686.00 550.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 696.39 544.00)"/>
+<polygon points="706.8,550.0 686.0,562.0 686.0,538.0 706.8,526.0" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="706.8,550.0 686.0,562.0 686.0,538.0 706.8,526.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 686.00 514.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 696.39 520.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 675.61 520.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 686.00 526.00)"/>
+<polygon points="686.0,514.0 706.8,526.0 686.0,538.0 665.2,526.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
 <text x="718.0" y="544.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="bold" fill="#60a5fa" text-anchor="start">b2</text>
-<polygon points="799.2,550.0 820.0,562.0 820.0,538.0 799.2,526.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="840.8,550.0 820.0,562.0 820.0,538.0 840.8,526.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="820.0,514.0 840.8,526.0 820.0,538.0 799.2,526.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 799.22 526.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 809.61 532.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 799.22 538.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 809.61 544.00)"/>
+<polygon points="799.2,550.0 820.0,562.0 820.0,538.0 799.2,526.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="799.2,550.0 820.0,562.0 820.0,538.0 799.2,526.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 820.00 538.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 830.39 532.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 820.00 550.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 830.39 544.00)"/>
+<polygon points="840.8,550.0 820.0,562.0 820.0,538.0 840.8,526.0" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="840.8,550.0 820.0,562.0 820.0,538.0 840.8,526.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 820.00 514.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 830.39 520.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 809.61 520.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 820.00 526.00)"/>
+<polygon points="820.0,514.0 840.8,526.0 820.0,538.0 799.2,526.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
 <text x="852.0" y="544.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="bold" fill="#60a5fa" text-anchor="start">b6</text>
-<rect x="656.0" y="582.0" width="268.0" height="26.0" rx="6" fill="#7c2d12" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
-<text x="790.0" y="600.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#fdba74" text-anchor="middle">shared memory (per block)</text>
-<rect x="656.0" y="616.0" width="268.0" height="26.0" rx="6" fill="#475569" stroke="#9ca3af" stroke-width="1.5" opacity="1"/>
-<text x="790.0" y="634.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#e5e7eb" text-anchor="middle">register file (shared by all warps)</text>
-<rect x="656.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="690.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="724.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="758.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="792.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="826.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="860.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="894.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<svg x="656.0" y="582.0" width="268.0" height="26.0" viewBox="0 0 268.0 26.0"><use href="#tx-planks_oak" transform="translate(0.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(26.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(52.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(78.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(104.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(130.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(156.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(182.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(208.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(234.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(260.0 0) scale(1.625)"/></svg>
+<rect x="656.0" y="582.0" width="268.0" height="26.0" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+<text x="790.0" y="600.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">shared memory (per block)</text>
+<svg x="656.0" y="616.0" width="268.0" height="26.0" viewBox="0 0 268.0 26.0"><use href="#tx-cobblestone" transform="translate(0.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(26.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(52.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(78.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(104.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(130.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(156.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(182.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(208.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(234.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(260.0 0) scale(1.625)"/></svg>
+<rect x="656.0" y="616.0" width="268.0" height="26.0" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="790.0" y="634.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">register file (shared by all warps)</text>
+<svg x="656.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.6"/></svg>
+<rect x="656.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="690.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.6"/></svg>
+<rect x="690.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="724.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="724.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="758.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="758.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="792.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="792.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="826.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="826.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="860.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="860.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="894.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="894.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
 <text x="656.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">green = warps; the SM switches to a ready</text>
 <text x="656.0" y="718.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">warp while others wait on memory</text>
 <rect x="980.0" y="440.0" width="300.0" height="290.0" rx="14" fill="#111a2e" stroke="#e5e7eb" stroke-width="2" opacity="1"/>
 <text x="996.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM 3</text>
 <text x="1264.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="end">MC: one worker</text>
 <text x="996.0" y="502.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">resident blocks (occupancy)</text>
-<polygon points="1005.2,550.0 1026.0,562.0 1026.0,538.0 1005.2,526.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="1046.8,550.0 1026.0,562.0 1026.0,538.0 1046.8,526.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="1026.0,514.0 1046.8,526.0 1026.0,538.0 1005.2,526.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 1005.22 526.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 1015.61 532.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 1005.22 538.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 1015.61 544.00)"/>
+<polygon points="1005.2,550.0 1026.0,562.0 1026.0,538.0 1005.2,526.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="1005.2,550.0 1026.0,562.0 1026.0,538.0 1005.2,526.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1026.00 538.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1036.39 532.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1026.00 550.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1036.39 544.00)"/>
+<polygon points="1046.8,550.0 1026.0,562.0 1026.0,538.0 1046.8,526.0" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="1046.8,550.0 1026.0,562.0 1026.0,538.0 1046.8,526.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1026.00 514.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1036.39 520.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1015.61 520.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1026.00 526.00)"/>
+<polygon points="1026.0,514.0 1046.8,526.0 1026.0,538.0 1005.2,526.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
 <text x="1058.0" y="544.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="bold" fill="#60a5fa" text-anchor="start">b3</text>
-<polygon points="1139.2,550.0 1160.0,562.0 1160.0,538.0 1139.2,526.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="1180.8,550.0 1160.0,562.0 1160.0,538.0 1180.8,526.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="1160.0,514.0 1180.8,526.0 1160.0,538.0 1139.2,526.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 1139.22 526.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 0.3750 0.0000 0.7500 1149.61 532.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 1139.22 538.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 0.3750 0.0000 0.7500 1149.61 544.00)"/>
+<polygon points="1139.2,550.0 1160.0,562.0 1160.0,538.0 1139.2,526.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="1139.2,550.0 1160.0,562.0 1160.0,538.0 1139.2,526.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1160.00 538.00)"/>
+<use href="#tx-grass_side" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1170.39 532.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1160.00 550.00)"/>
+<use href="#tx-dirt" transform="matrix(0.6495 -0.3750 0.0000 0.7500 1170.39 544.00)"/>
+<polygon points="1180.8,550.0 1160.0,562.0 1160.0,538.0 1180.8,526.0" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="1180.8,550.0 1160.0,562.0 1160.0,538.0 1180.8,526.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1160.00 514.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1170.39 520.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1149.61 520.00)"/>
+<use href="#tx-grass_top" transform="matrix(0.6495 0.3750 -0.6495 0.3750 1160.00 526.00)"/>
+<polygon points="1160.0,514.0 1180.8,526.0 1160.0,538.0 1139.2,526.0" fill="none" fill-opacity="1" stroke="#60a5fa" stroke-width="2" stroke-linejoin="round"/>
 <text x="1192.0" y="544.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="bold" fill="#60a5fa" text-anchor="start">b7</text>
-<rect x="996.0" y="582.0" width="268.0" height="26.0" rx="6" fill="#7c2d12" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
-<text x="1130.0" y="600.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#fdba74" text-anchor="middle">shared memory (per block)</text>
-<rect x="996.0" y="616.0" width="268.0" height="26.0" rx="6" fill="#475569" stroke="#9ca3af" stroke-width="1.5" opacity="1"/>
-<text x="1130.0" y="634.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#e5e7eb" text-anchor="middle">register file (shared by all warps)</text>
-<rect x="996.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1030.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1064.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1098.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1132.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1166.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1200.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
-<rect x="1234.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#14532d" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<svg x="996.0" y="582.0" width="268.0" height="26.0" viewBox="0 0 268.0 26.0"><use href="#tx-planks_oak" transform="translate(0.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(26.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(52.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(78.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(104.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(130.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(156.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(182.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(208.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(234.0 0) scale(1.625)"/><use href="#tx-planks_oak" transform="translate(260.0 0) scale(1.625)"/></svg>
+<rect x="996.0" y="582.0" width="268.0" height="26.0" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+<text x="1130.0" y="600.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">shared memory (per block)</text>
+<svg x="996.0" y="616.0" width="268.0" height="26.0" viewBox="0 0 268.0 26.0"><use href="#tx-cobblestone" transform="translate(0.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(26.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(52.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(78.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(104.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(130.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(156.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(182.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(208.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(234.0 0) scale(1.625)"/><use href="#tx-cobblestone" transform="translate(260.0 0) scale(1.625)"/></svg>
+<rect x="996.0" y="616.0" width="268.0" height="26.0" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="1130.0" y="634.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#ffffff" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">register file (shared by all warps)</text>
+<svg x="996.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.6"/></svg>
+<rect x="996.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1030.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.6"/></svg>
+<rect x="1030.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1064.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="1064.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1098.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="1098.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1132.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="1132.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1166.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="1166.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1200.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="1200.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
+<svg x="1234.0" y="658.0" width="28.0" height="22.0" viewBox="0 0 28.0 22.0"><use href="#tx-stone" transform="translate(0.0 0) scale(1.375)"/><use href="#tx-stone" transform="translate(22.0 0) scale(1.375)"/><rect width="28.0" height="22.0" fill="#16a34a" fill-opacity="0.15"/></svg>
+<rect x="1234.0" y="658.0" width="28.0" height="22.0" fill="none" stroke="#16a34a" stroke-width="1.2"/>
 <text x="996.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">green = warps; the SM switches to a ready</text>
 <text x="996.0" y="718.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">warp while others wait on memory</text>
 <line x1="40.0" y1="580.0" x2="560.0" y2="580.0" stroke="#334155" stroke-width="1" stroke-linecap="round"/>

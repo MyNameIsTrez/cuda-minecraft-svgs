@@ -9,8 +9,10 @@ Legend used everywhere:
   orange = CUDA thread = Minecraft block
   green  = CUDA warp   = 32 consecutive threads of a block
 """
+import base64
 import math
 import re
+import struct
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent
@@ -35,12 +37,79 @@ def darken(markup):
     return _DARK_RE.sub(lambda m: DARK[m.group(0).lower()], markup)
 
 
+TEXDIR = OUT / "textures"
+_TEX = {}      # name -> (w, h, base64 png), filled as figures use textures
+_CLIPS = {}    # (name, region) -> clipPath id
+
+
+def _tex(name):
+    if name not in _TEX:
+        data = (TEXDIR / f"{name}.png").read_bytes()
+        w, h = struct.unpack(">II", data[16:24])
+        _TEX[name] = (w, h, base64.b64encode(data).decode())
+    return _TEX[name]
+
+
+def _defs():
+    out = ["<defs>"]
+    for name, (w, h, b64) in _TEX.items():
+        out.append(f'<image id="tx-{name}" width="{w}" height="{h}" '
+                   f'style="image-rendering:optimizeSpeed;image-rendering:pixelated" '
+                   f'href="data:image/png;base64,{b64}"/>')
+    for (_, (sx, sy, sw, sh)), cid in _CLIPS.items():
+        out.append(f'<clipPath id="{cid}"><rect x="{sx}" y="{sy}" width="{sw}" height="{sh}"/></clipPath>')
+    out.append("</defs>")
+    _TEX_DEFS = "\n".join(out)
+    _TEX.clear()
+    _CLIPS.clear()
+    return _TEX_DEFS
+
+
+def tile(name, x, y, c, op=1):
+    """A 16x16 texture drawn as a flat square of side c (for the 2D strips)."""
+    _tex(name)
+    return (f'<use href="#tx-{name}" transform="translate({x:.1f} {y:.1f}) scale({c / 16})" '
+            f'opacity="{op}"/>')
+
+
+def tile_row(name, x, y, w, h, tint=None, op=0.45):
+    """A w x h bar filled with square tiles of a 16x16 texture (clipped at the right edge)."""
+    _tex(name)
+    parts = [f'<svg x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" viewBox="0 0 {w:.1f} {h:.1f}">']
+    for i in range(math.ceil(w / h)):
+        parts.append(f'<use href="#tx-{name}" transform="translate({i * h:.1f} 0) scale({h / 16})"/>')
+    if tint:
+        parts.append(f'<rect width="{w:.1f}" height="{h:.1f}" fill="{tint}" fill-opacity="{op}"/>')
+    parts.append("</svg>")
+    return "".join(parts)
+
+
+def sprite(tex, region, x, y, k):
+    """A sub-rectangle of a texture drawn flat with its top-left at (x, y), k px per texel."""
+    _tex(tex)
+    sx, sy, _, _ = region
+    cid = _CLIPS.setdefault((tex, region), f"cl{len(_CLIPS)}")
+    return (f'<use href="#tx-{tex}" transform="translate({x - sx * k:.2f} {y - sy * k:.2f}) scale({k})" '
+            f'clip-path="url(#{cid})"/>')
+
+
+def creeper_front(cx, feet_y, k):
+    """Front view of a creeper (2D), k px per texel; feet at feet_y, centred on cx."""
+    x0 = cx - 4 * k
+    out = [sprite("creeper", (4, 20, 4, 6), x0, feet_y - 6 * k, k),
+           sprite("creeper", (4, 20, 4, 6), x0 + 4 * k, feet_y - 6 * k, k),
+           sprite("creeper", (20, 20, 8, 12), x0, feet_y - 18 * k, k),
+           sprite("creeper", (8, 8, 8, 8), x0, feet_y - 26 * k, k)]
+    return out
+
+
 def svg(w, h, body, title):
+    markup = "\n".join(body)
     return darken(
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" '
         f'width="{w}" height="{h}" role="img" aria-label="{title}">\n'
-        f"<title>{title}</title>\n"
-        f'<rect width="{w}" height="{h}" fill="{BG}"/>\n' + "\n".join(body) + "\n</svg>\n"
+        f"<title>{title}</title>\n" + _defs() + "\n"
+        f'<rect width="{w}" height="{h}" fill="{BG}"/>\n' + markup + "\n</svg>\n"
     )
 
 
@@ -100,6 +169,114 @@ class Iso:
         (x1, y1), (x2, y2) = self.p(*a), self.p(*b)
         return line(x1, y1, x2, y2, stroke, sw, dash, cap="butt")
 
+    # ---- textured faces ------------------------------------------------
+    def quad(self, o, u, v, tex, region=None, shade=0.0, tint=None, tint_op=0.45, edge=True):
+        """One textured parallelogram. o = origin, u/v = full edge vectors in world units.
+
+        region = (sx, sy, sw, sh) picks a sub-rectangle of the texture file (default: all of it).
+        """
+        w, h, _ = _tex(tex)
+        sx, sy, sw, sh = region or (0, 0, w, h)
+        O = self.p(*o)
+        U = self.p(*(o[i] + u[i] for i in range(3)))
+        V = self.p(*(o[i] + v[i] for i in range(3)))
+        a, b = (U[0] - O[0]) / sw, (U[1] - O[1]) / sw
+        c, d = (V[0] - O[0]) / sh, (V[1] - O[1]) / sh
+        e, f = O[0] - sx * a - sy * c, O[1] - sx * b - sy * d
+        clip = ""
+        if region and region != (0, 0, w, h):
+            cid = _CLIPS.setdefault((tex, region), f"cl{len(_CLIPS)}")
+            clip = f' clip-path="url(#{cid})"'
+        out = [f'<use href="#tx-{tex}" transform="matrix({a:.4f} {b:.4f} {c:.4f} {d:.4f} {e:.2f} {f:.2f})"{clip}/>']
+        corners = [o, tuple(o[i] + u[i] for i in range(3)),
+                   tuple(o[i] + u[i] + v[i] for i in range(3)), tuple(o[i] + v[i] for i in range(3))]
+        out.append(self.poly(corners, "#000000", "none", 0, shade) if shade else "")
+        if tint:
+            out.append(self.poly(corners, tint, "none", 0, tint_op))
+        if edge:
+            out.append(self.poly(corners, "none", "#000000", 0.6, 0.35).replace('fill-opacity="1"', ""))
+        return [x for x in out if x]
+
+    def tex_box(self, x, y, z, dx, dy, dz, faces, tint=None, tint_op=0.45, show=("left", "right", "top"),
+                edge=True):
+        """Textured box. faces = {"top"|"left"|"right": (texture, region)}; left = +z, right = +x."""
+        out = []
+        for name in show:
+            tex, region = faces[name]
+            if name == "left":
+                out += self.quad((x, y + dy, z + dz), (dx, 0, 0), (0, -dy, 0), tex, region, 0.2, tint, tint_op, edge)
+            elif name == "right":
+                out += self.quad((x + dx, y + dy, z + dz), (0, 0, -dz), (0, -dy, 0), tex, region, 0.4, tint, tint_op, edge)
+            else:
+                out += self.quad((x, y + dy, z), (dx, 0, 0), (0, 0, dz), tex, region, 0.0, tint, tint_op, edge)
+        return out
+
+    def block(self, x, y, z, top, side=None, size=1.0, tint=None, tint_op=0.45,
+              show=("left", "right", "top")):
+        side = side or top
+        return self.tex_box(x, y, z, size, size, size,
+                            {"top": (top, None), "left": (side, None), "right": (side, None)},
+                            tint, tint_op, show)
+
+    def slab(self, x, y, z, nx, h, nz, tex):
+        """nx * nz blocks of a one-texture slab of height h (top and the two visible sides)."""
+        out = [e for i in range(nx) for e in self.quad((x + i, y + h, z + nz), (1, 0, 0), (0, -h, 0), tex, None, 0.2)]
+        out += [e for k in range(nz) for e in self.quad((x + nx, y + h, z + nz - k), (0, 0, -1), (0, -h, 0), tex, None, 0.4)]
+        out += [e for i in range(nx) for k in range(nz)
+                for e in self.quad((x + i, y + h, z + k), (1, 0, 0), (0, 0, 1), tex, None, 0.0)]
+        return out
+
+    def terrain_cube(self, x, y, z, kind="surface", n=4, size=1.0, dim=0.0, tint=None, tint_op=0.3,
+                     edge="#000000", esw=1.0):
+        """A cube drawn as n*n*n tiny blocks: grass over dirt ("surface") or stone ("underground")."""
+        top, rowtop, rest = ("grass_top", "grass_side", "dirt") if kind == "surface" else ("stone", "stone", "stone")
+        s_, k = size, size / n
+        out = []
+        faces = {"left": [(x, y, z + s_), (x + s_, y, z + s_), (x + s_, y + s_, z + s_), (x, y + s_, z + s_)],
+                 "right": [(x + s_, y, z), (x + s_, y, z + s_), (x + s_, y + s_, z + s_), (x + s_, y + s_, z)],
+                 "top": [(x, y + s_, z), (x + s_, y + s_, z), (x + s_, y + s_, z + s_), (x, y + s_, z + s_)]}
+        shade = {"left": 0.2, "right": 0.4, "top": 0.0}
+        for name in ("left", "right", "top"):
+            for j in range(n):
+                for i in range(n):
+                    if name == "left":
+                        out += self.quad((x + i * k, y + s_ - j * k, z + s_), (k, 0, 0), (0, -k, 0),
+                                         rowtop if j == 0 else rest, None, 0, None, 0, False)
+                    elif name == "right":
+                        out += self.quad((x + s_, y + s_ - j * k, z + s_ - i * k), (0, 0, -k), (0, -k, 0),
+                                         rowtop if j == 0 else rest, None, 0, None, 0, False)
+                    else:
+                        out += self.quad((x + i * k, y + s_, z + j * k), (k, 0, 0), (0, 0, k), top, None, 0, None, 0, False)
+            if shade[name] + dim > 0:
+                out.append(self.poly(faces[name], "#000000", "none", 0, min(shade[name] + dim, 0.9)))
+            if tint:
+                out.append(self.poly(faces[name], tint, "none", 0, tint_op))
+            out.append(self.poly(faces[name], "none", edge, esw))
+        return out
+
+    def outline(self, x, y, z, size, stroke, sw=2.0):
+        """Silhouette hexagon of a cube, for highlighting one block."""
+        s_ = size
+        pts = [(x, y, z + s_), (x + s_, y, z + s_), (x + s_, y, z), (x + s_, y + s_, z),
+               (x, y + s_, z), (x, y + s_, z + s_)]
+        return self.poly(pts, "none", stroke, sw).replace('fill-opacity="1"', "")
+
+    def creeper(self, cx, y, cz, s=1.0):
+        """A creeper (standard 64x32 skin UV) standing at feet-centre (cx, y, cz); s = block size."""
+        k = s / 16
+        T = "creeper"
+
+        def box(ox, oy, oz, dx, dy, dz, top, front, side):
+            return self.tex_box(cx + ox * k, y + oy * k, cz + oz * k, dx * k, dy * k, dz * k,
+                                {"top": (T, top), "left": (T, front), "right": (T, side)},
+                                edge=False)
+        out = []
+        for lx, lz in sorted([(-4, -4), (0, -4), (-4, 0), (0, 0)], key=sum):      # far legs first
+            out += box(lx, 0, lz, 4, 6, 4, (4, 16, 4, 4), (4, 20, 4, 6), (8, 20, 4, 6))
+        out += box(-4, 6, -2, 8, 12, 4, (20, 16, 8, 4), (20, 20, 8, 12), (28, 20, 4, 12))
+        out += box(-4, 18, -4, 8, 8, 8, (8, 0, 8, 8), (8, 8, 8, 8), (16, 8, 8, 8))
+        return out
+
 
 
 # --------------------------------------------------------------------------
@@ -107,7 +284,7 @@ class Iso:
 # --------------------------------------------------------------------------
 def fig_1d():
     W, H = 1000, 470
-    cw, x0, y0, ch = 14, 52, 190, 34
+    cw, x0, y0, ch = 14, 52, 196, 28
     nchunks, per = 4, 16
     BI, TI = 2, 5
     tid = BI * per + TI
@@ -126,26 +303,32 @@ def fig_1d():
     for c in range(nchunks):
         cx = x0 + (c * per + per / 2) * cw
         hot = c == BI
-        body.append(text(cx, y0 - 44, f"blockIdx.x = {c}", 16, BLUE if hot else MUTED, "middle",
+        body.append(text(cx, y0 - 52, f"blockIdx.x = {c}", 16, BLUE if hot else MUTED, "middle",
                          "bold" if hot else "normal", MONO))
         if hot:
-            body.append(text(cx, y0 - 26, "(MC subchunk)", 13, BLUE, "middle"))
+            body.append(text(cx, y0 - 34, "(MC subchunk)", 13, BLUE, "middle"))
 
     # cells
     for i in range(nchunks * per):
         c = i // per
-        fill = "#dbeafe" if c == BI else "#f3f4f6"
-        body.append(rect(x0 + i * cw, y0, cw, ch, fill, "#9ca3af", 0.6))
+        body.append(tile("grass_side", x0 + i * cw, y0, cw))
+        body.append(tile("dirt", x0 + i * cw, y0 + cw, cw))
+        body.append(rect(x0 + i * cw, y0, cw, ch, "#000000", "none", 0).replace("/>", ' fill-opacity="0.3"/>')
+                    if c != BI else rect(x0 + i * cw, y0, cw, ch, BLUE, "none", 0).replace("/>", ' fill-opacity="0.22"/>'))
+        body.append(rect(x0 + i * cw, y0, cw, ch, "none", "#000000", 0.5).replace("/>", ' stroke-opacity="0.35"/>'))
     for c in range(nchunks + 1):
         body.append(line(x0 + c * per * cw, y0 - 6, x0 + c * per * cw, y0 + ch + 6, BLUE, 2.5, cap="butt"))
-    body.append(rect(x0 + tid * cw, y0, cw, ch, "#fdba74", ORANGE, 3))
+    body.append(tile("grass_side", x0 + tid * cw, y0, cw))
+    body.append(tile("dirt", x0 + tid * cw, y0 + cw, cw))
+    body.append(rect(x0 + tid * cw, y0, cw, ch, "none", ORANGE, 3))
+    body += creeper_front(x0 + (tid + 0.5) * cw, y0, cw / 16)
 
     # global index ruler (every 8)
     for i in range(0, nchunks * per + 1, 8):
         body.append(text(x0 + i * cw, y0 + ch + 20, str(i), 12, MUTED, "middle", family=MONO))
 
     # tid callout
-    body.append(text(x0 + (tid + 0.5) * cw, y0 - 8, f"tid = {tid}", 16, ORANGE, "middle", "bold", MONO))
+    body.append(text(x0 + (tid + 1) * cw + 10, y0 - 8, f"tid = {tid}", 16, ORANGE, "start", "bold", MONO))
 
     # bracket 1: blockIdx.x * blockDim.x
     b1 = y0 + ch + 48
@@ -211,12 +394,14 @@ def fig_sm():
         for zq in range(3):
             i = zq * 4 + x
             done = i < 8
-            fills = ("#e5e7eb", "#d1d5db", "#bfc3c9") if done else ("#bfdbfe", "#60a5fa", "#3b82f6")
-            body += q.cuboid(x, 0, zq, 1, 1, 1, fills, "#6b7280" if done else "#1e3a8a", 1.5)
+            if done:
+                body += q.terrain_cube(x, 0, zq, "surface", 4, dim=0.45)
+            else:
+                body += q.terrain_cube(x, 0, zq, "surface", 4, edge=BLUE, esw=2)
             tx_, ty_ = q.p(x + 0.5, 1, zq + 0.5)
-            body.append(text(tx_, ty_ + 5, f"b{i}", 13, MUTED if done else "#ffffff", "middle", "bold", MONO))
-    body.append(text(qx, qy + 175, "grey = already handed to an SM", 14, MUTED))
-    body.append(text(qx, qy + 195, "blue = still waiting in the queue", 14, MUTED))
+            body.append(text(tx_, ty_ + 5, f"b{i}", 13, "#ffffff", "middle", "bold", MONO, halo=True))
+    body.append(text(qx, qy + 175, "dark = already handed to an SM", 14, MUTED))
+    body.append(text(qx, qy + 195, "bright, blue edges = still waiting", 14, MUTED))
 
     # scheduler
     sx, sy, sw_, sh = 350, 215, 170, 150
@@ -247,14 +432,17 @@ def fig_sm():
         body.append(text(bx + 16, by + 62, "resident blocks (occupancy)", 14, MUTED))
         for k, b in enumerate((r1, r2)):
             mc = Iso(24, bx + 16 + k * 134 + 30, by + 98)
-            body += mc.cuboid(0, 0, 0, 1, 1, 1, ("#93c5fd", "#60a5fa", "#3b82f6"), "#1e3a8a", 2)
+            body += mc.terrain_cube(0, 0, 0, "surface", 2, edge=BLUE, esw=2)
             body.append(text(bx + 16 + k * 134 + 62, by + 104, f"b{b}", 17, BLUE, "start", "bold", MONO))
-        body.append(rr(bx + 16, by + 142, bw - 32, 26, "#fed7aa", ORANGE, 1.5, 6))
-        body.append(text(bx + bw / 2, by + 160, "shared memory (per block)", 14, "#9a3412", "middle"))
-        body.append(rr(bx + 16, by + 176, bw - 32, 26, "#e5e7eb", "#6b7280", 1.5, 6))
-        body.append(text(bx + bw / 2, by + 194, "register file (shared by all warps)", 14, INK, "middle"))
+        body.append(tile_row("planks_oak", bx + 16, by + 142, bw - 32, 26))
+        body.append(rect(bx + 16, by + 142, bw - 32, 26, "none", ORANGE, 1.5))
+        body.append(text(bx + bw / 2, by + 160, "shared memory (per block)", 14, "#ffffff", "middle", halo=True))
+        body.append(tile_row("cobblestone", bx + 16, by + 176, bw - 32, 26))
+        body.append(rect(bx + 16, by + 176, bw - 32, 26, "none", "#6b7280", 1.5))
+        body.append(text(bx + bw / 2, by + 194, "register file (shared by all warps)", 14, "#ffffff", "middle", halo=True))
         for k in range(8):
-            body.append(rr(bx + 16 + k * 34, by + 218, 28, 22, GREEN if k in (0, 1) else "#bbf7d0", GREEN, 1.2, 4))
+            body.append(tile_row("stone", bx + 16 + k * 34, by + 218, 28, 22, GREEN, 0.6 if k in (0, 1) else 0.15))
+            body.append(rect(bx + 16 + k * 34, by + 218, 28, 22, "none", GREEN, 1.2))
         body.append(text(bx + 16, by + 262, "green = warps; the SM switches to a ready", 13, MUTED))
         body.append(text(bx + 16, by + 278, "warp while others wait on memory", 13, MUTED))
 
@@ -276,7 +464,7 @@ def fig_sm():
 # 06: order, sync and shared memory
 # --------------------------------------------------------------------------
 def fig_order():
-    W, H = 1200, 890
+    W, H = 1200, 915
     body = [text(40, 48, "Inside a block you can sync. Between blocks you cannot.", 28, INK, weight="bold"),
             text(40, 76, "Same rule as Minecraft: a chunk must not depend on which neighbour happened to load first.", 17, MUTED)]
 
@@ -285,9 +473,12 @@ def fig_order():
     c = Iso(18, 135, 245)
     nx, ny, nz = 8, 4, 4
     body += ghost_back(c, 0, 0, 0, nx, ny, nz, "#dbeafe", 0.3, BLUE)
-    body += c.cuboid(0, 0, 0, nx, 0.7, nz, ("#fed7aa", "#fdba74", "#fb923c"), ORANGE, 1.2, 0.9)
+    body += c.slab(0, 0, 0, nx, 0.7, nz, "planks_oak")
     for i in range(6):
-        body += c.cuboid(0.6 + i * 1.05, 1.4, 1.7, 0.8, 0.8, 0.8, ("#fdba74", "#fb923c", "#ea580c"), "#9a3412", 1.2)
+        tx0 = 0.6 + i * 1.05
+        body += c.block(tx0, 1.4, 1.7, "grass_top", "grass_side", size=0.8)
+        body.append(c.outline(tx0, 1.4, 1.7, 0.8, ORANGE, 1.6))
+    body += c.creeper(0.6 + 3 * 1.05 + 0.4, 2.2, 2.1, 0.8)
     body.append(c.poly([(7, 0, 0), (7, ny, 0), (7, ny, nz), (7, 0, nz)], "#9ca3af", INK, 2, 0.35, "7 5"))
     body += ghost_front(c, 0, 0, 0, nx, ny, nz, "#bfdbfe", 0.18, BLUE)
     for (px_, py_), (lx, ly), lab, sub in (
@@ -308,13 +499,14 @@ def fig_order():
         body.append(text(640, yy + 34, name, 16, MUTED, family=MONO))
         for i, blk in enumerate(order):
             mc = Iso(20, 740 + i * 84, yy + 22)
-            body += mc.cuboid(0, 0, 0, 1, 1, 1, ("#93c5fd", "#60a5fa", "#3b82f6"), "#1e3a8a", 1.8)
+            body += mc.terrain_cube(0, 0, 0, "surface", 2, edge=BLUE, esw=1.8)
             body.append(text(740 + i * 84 + 24, yy + 30, f"b{blk}", 16, BLUE, "start", "bold", MONO))
         body += arrow(740 + 4 * 84 - 20, yy + 22, 740 + 4 * 84 + 20, yy + 22, "#9ca3af", 1.5)
     body.append(text(1100, 192, "time", 14, MUTED))
-    body.append(text(640, 316, "block 0 reads what block 1 wrote?  data race: undefined result", 15, "#dc2626", weight="bold"))
-    body.append(text(640, 340, "(atomics fix single operations, not the order)", 14, MUTED))
-    body.append(text(640, 380, "MC: chunk load order near the player is not fixed either.", 15, INK))
+    body.append(text(640, 312, "GPU: block 0 reads what block 1 wrote, no sync = data race", 15, "#dc2626", weight="bold"))
+    body.append(text(640, 332, "same location, concurrent, a write, no synchronization", 14, MUTED))
+    body.append(text(640, 362, "MC: if load order can change the result, that is a race condition,", 15, INK))
+    body.append(text(640, 382, "and only a data race if chunk access itself is unsynchronized.", 15, INK))
 
     # C: launches as generation stages (gantt)
     body.append(line(40, 402, W - 40, 402, "#d1d5db", 1))
@@ -330,16 +522,18 @@ def fig_order():
         body.append(text(gx - 14, yy + 28, name, 15, MUTED, "end", family=MONO))
         xx = gx
         for lab, wd in k1[r]:
-            body.append(rr(xx, yy, wd * sc - 4, 44, "#1e40af", BLUE, 2, 8))
-            body.append(text(xx + wd * sc / 2 - 2, yy + 28, lab, 14, "#bfdbfe", "middle", "bold", MONO))
+            body.append(tile_row("stone", xx, yy, wd * sc - 4, 44, BLUE, 0.4))
+            body.append(rect(xx, yy, wd * sc - 4, 44, "none", BLUE, 2))
+            body.append(text(xx + wd * sc / 2 - 2, yy + 28, lab, 14, "#ffffff", "middle", "bold", MONO, halo=True))
             xx += wd * sc
         if xx < barrier - 14:
             body.append(rr(xx, yy, barrier - 14 - xx, 44, "#f3f4f6", "#d1d5db", 1, 8))
             body.append(text((xx + barrier - 14) / 2, yy + 27, "idle", 13, MUTED, "middle"))
         xx = barrier + 14
         for lab, wd in k2[r]:
-            body.append(rr(xx, yy, wd * sc - 4, 44, "#99f6e4", "#0f766e", 2, 8))
-            body.append(text(xx + wd * sc / 2 - 2, yy + 28, lab, 14, "#0f766e", "middle", "bold", MONO))
+            body.append(tile_row("grass_top", xx, yy, wd * sc - 4, 44))
+            body.append(rect(xx, yy, wd * sc - 4, 44, "none", "#0f766e", 2))
+            body.append(text(xx + wd * sc / 2 - 2, yy + 28, lab, 14, "#ffffff", "middle", "bold", MONO, halo=True))
             xx += wd * sc
     body.append(line(barrier, gy - 22, barrier, gy + 3 * rowh, INK, 3, cap="butt"))
     body.append(text(barrier, gy - 30, "end of launch 1", 14, INK, "middle", "bold", MONO))
@@ -349,6 +543,10 @@ def fig_order():
     body.append(text(40, 790, "Order inside a launch is free; order between launches is guaranteed.", 15, INK))
     body.append(text(40, 830, "Best of all, make each block depend only on its own inputs, like per-chunk seeded worldgen:", 15, INK))
     body.append(text(40, 854, "then the order stops mattering and no sync is needed.", 15, INK))
+    body.append('<a href="https://blog.regehr.org/archives/490" target="_blank">'
+                + text(40, 892, "Race condition (ordering affects correctness) vs. data race (unsynchronized "
+                                "conflicting access): blog.regehr.org/archives/490", 14, BLUE, family=MONO)
+                + "</a>")
     return svg(W, H, body, "Shared memory and syncthreads inside a block, no ordering between blocks, kernel launches as stages")
 
 
@@ -382,15 +580,19 @@ def warp_cube(iso, N=16, lane_lines=True):
     out = ghost_back(iso, 0, 0, 0, N, N, N, "#dbeafe", 0.3, BLUE)
     for k in range(N // 2):
         if k == 0:
-            out += iso.cuboid(0, 0, 0, N, 1, 1, STRIP0, "#14532d", 1.4)
-            out += iso.cuboid(0, 1, 0, N, 1, 1, STRIP1, "#14532d", 1.4)
+            for yy in (0, 1):
+                for xx in range(N):
+                    show = ("left",) + (("top",) if yy == 1 else ()) + (("right",) if xx == N - 1 else ())
+                    out += iso.block(xx, yy, 0, "stone", tint=GREEN, tint_op=0.5, show=show)
             if lane_lines:
                 for yy in (0, 1):
                     for i in range(1, N):
                         out.append(iso.line((i, yy, 1), (i, yy + 1, 1), "#ffffff", 0.8))
         else:
-            tint = ("#dcfce7", "#bbf7d0", "#a7f3d0") if k % 2 else ("#d1fae5", "#a7f3d0", "#86efac")
-            out += iso.cuboid(0, 2 * k, 0, N, 2, 1, tint, "#4ade80", 0.8, 0.85)
+            for yy in (2 * k, 2 * k + 1):
+                for xx in range(N):
+                    show = ("left",) + (("top",) if yy == N - 1 else ()) + (("right",) if xx == N - 1 else ())
+                    out += iso.block(xx, yy, 0, "stone", tint=GREEN, tint_op=0.05 if k % 2 else 0.14, show=show)
     return out
 
 
@@ -398,6 +600,9 @@ def warp_cube(iso, N=16, lane_lines=True):
 # --------------------------------------------------------------------------
 # 05: warp behaviour: lockstep and shuffle in 3D, divergence and coalescing as strips
 # --------------------------------------------------------------------------
+TEXFILL = {"stone": ("stone", None), "dirt": ("dirt", None), "lane": ("stone", GREEN), "mem": ("planks_oak", None)}
+
+
 def fig_warp_behaviour():
     W, H = 1120, 1150
     c, x0, N = 24, 60, 32
@@ -408,8 +613,11 @@ def fig_warp_behaviour():
     body.append(text(40, 118, "1. Lockstep and 2. Shuffle", 20, GREEN, weight="bold"))
     z = Iso(12.5, 230, 345)
     body += warp_cube(z, 16)
-    body += z.cuboid(4, 1, 0, 1, 1, 1, ("#fdba74", "#fb923c", "#ea580c"), "#9a3412", 1.6)    # lane 20
-    body += z.cuboid(5, 0, 0, 1, 1, 1, ("#fdba74", "#fb923c", "#ea580c"), "#9a3412", 1.6)    # lane 5
+    body += z.block(4, 1, 0, "grass_top", "grass_side")                                      # lane 20
+    body += z.block(5, 0, 0, "grass_top", "grass_side", show=("left", "right"))              # lane 5
+    body.append(z.outline(4, 1, 0, 1, ORANGE, 2))
+    body.append(z.outline(5, 0, 0, 1, ORANGE, 2))
+    body += z.creeper(4.5, 2, 0.5, 1)
     body += ghost_front(z, 0, 0, 0, 16, 16, 16, "#bfdbfe", 0.16, BLUE, 2)
     p0, p1 = z.p(4.5, 1.5, 1), z.p(5.5, 0.5, 1)
     cx_, cy_ = (p0[0] + p1[0]) / 2 - 46, (p0[1] + p1[1]) / 2 - 6
@@ -439,18 +647,26 @@ def fig_warp_behaviour():
         out = []
         for i in range(N):
             o = op[i] if op else 1
-            out.append(rect(x0 + i * c, y, c, c, fills[i], stroke, 1).replace("/>", f' opacity="{o}"/>'))
+            textured = fills[i] in TEXFILL
+            if textured:
+                tex_, tint_ = TEXFILL[fills[i]]
+                out.append(tile(tex_, x0 + i * c, y, c, o))
+                if tint_:
+                    out.append(rect(x0 + i * c, y, c, c, tint_).replace("/>", f' fill-opacity="{0.5 * o}"/>').replace(f'fill="{tint_}" stroke', f'fill="{tint_}" stroke', 1))
+                out.append(rect(x0 + i * c, y, c, c, "none", stroke, 1).replace("/>", f' opacity="{o}"/>'))
+            else:
+                out.append(rect(x0 + i * c, y, c, c, fills[i], stroke, 1).replace("/>", f' opacity="{o}"/>'))
             if numbers:
                 out.append(text(x0 + i * c + c / 2, y + c / 2 + 4, str(i), 10,
-                                "#ffffff" if fills[i] in (GREEN, "#64748b", "#a16207") else INK,
-                                "middle", "normal", MONO))
+                                "#ffffff" if textured or fills[i] == GREEN else INK,
+                                "middle", "bold" if textured else "normal", MONO, halo=textured))
         return out
 
     side = x0 + N * c + 16
 
     # ---- 3 divergence
     y = 640
-    stone, dirt = "#64748b", "#a16207"
+    stone, dirt = "stone", "dirt"
     kinds = [stone if (i < 10 or i >= 20) else dirt for i in range(N)]
     body.append(text(40, y - 30, "3. Divergence:  if (block == STONE) A(); else B();", 20, GREEN, weight="bold"))
     body += strip(y, kinds)
@@ -466,8 +682,8 @@ def fig_warp_behaviour():
     body.append(text(40, y - 36, "4. Coalescing: neighbouring lanes should touch neighbouring memory", 20, GREEN, weight="bold"))
     for k, (label, good) in enumerate((("good: lane i reads address i", True), ("bad: lane i reads address 5*i % 32", False))):
         yy = y + k * 150
-        body += strip(yy, [GREEN] * N, numbers=False)
-        body += strip(yy + 72, ["#e5e7eb"] * N, numbers=False, stroke="#9ca3af")
+        body += strip(yy, ["lane"] * N, numbers=False)
+        body += strip(yy + 72, ["mem"] * N, numbers=False, stroke="#9ca3af")
         for i in range(N):
             j = i if good else (i * 5) % N
             body.append(line(x0 + i * c + c / 2, yy + c, x0 + j * c + c / 2, yy + 72,
@@ -499,10 +715,11 @@ def fig_world():
     for y in range(GY):
         for x in range(GX):
             for zz in range(GZ):
+                kind = "surface" if y == GY - 1 else "underground"
                 if (x, y, zz) == (HX, HY, HZ):
-                    body += w.cuboid(x, y, zz, 1, 1, 1, hot, "#1e3a8a", 2.5)
+                    body += w.terrain_cube(x, y, zz, kind, 4, tint=BLUE, tint_op=0.18, edge=BLUE, esw=2.5)
                 else:
-                    body += w.cuboid(x, y, zz, 1, 1, 1, grey, "#6b7280", 1)
+                    body += w.terrain_cube(x, y, zz, kind, 4, dim=0.2)
     for i in range(GX):
         px, py = w.p(i + 0.5, 0, GZ)
         body.append(text(px - 10, py + 18, str(i), 14, MUTED, "middle"))
@@ -533,7 +750,9 @@ def fig_world():
         (x1, y1), (x2, y2) = w.p(*a), z.p(*b)
         body.append(line(x1, y1, x2, y2, BLUE, 1.5, "6 5"))
     body += warp_cube(z, N, lane_lines=True)
-    body += z.cuboid(TX, TY, TZ, 1, 1, 1, ("#fdba74", "#fb923c", "#ea580c"), "#9a3412", 1.8)
+    body += z.block(TX, TY, TZ, "grass_top", "grass_side")
+    body.append(z.outline(TX, TY, TZ, 1, ORANGE, 2.2))
+    body += z.creeper(TX + 0.5, TY + 1, TZ + 0.5, 1)
     for i in range(1, N):                # faint 16x16 grid on the top face
         body.append(z.line((i, N, 0), (i, N, N), "#1e40af", 0.7))
         body.append(z.line((0, N, i), (N, N, i), "#1e40af", 0.7))
@@ -565,7 +784,7 @@ def fig_world():
     body.append(text(430, cy + 17, f"blockIdx = ({HX}, {HY}, {HZ})", 14, MUTED, family=MONO, halo=True))
     body.append(text(430, cy + 37, "blockDim = (16, 16, 16)", 14, MUTED, family=MONO, halo=True))
 
-    tx, ty = z.p(TX + 0.5, TY + 1, TZ + 0.5)
+    tx, ty = z.p(TX + 1, TY + 1, TZ + 0.5)
     body.append(line(tx, ty, tx, 128, ORANGE, 2))
     body.append(dot(tx, ty, ORANGE))
     body.append(text(tx + 12, 126, "CUDA thread (MC block)", 19, ORANGE, weight="bold", halo=True))

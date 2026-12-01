@@ -41,3 +41,18 @@ Where the analogy bends: Minecraft's 16 is fixed, `blockDim` is your choice (at 
 CPU worker thread.
 
 Regenerate with `python3 gen.py` (standard library only).
+
+## Regenerating
+
+`python3 gen.py` rewrites all five SVGs (standard library only).
+
+## Textures
+
+Block and creeper textures in `textures/` come from the Minecraft 1.12.2 client jar
+(`assets/minecraft/textures/blocks/*` and `entity/creeper/creeper.png`). The grass top is
+tinted with the plains biome colour (`#91bd59`). These are Mojang assets: check the Minecraft
+usage guidelines before making this repository public or redistributing the SVGs.
+
+## Further reading
+
+Race condition vs. data race (used in figure 5): https://blog.regehr.org/archives/490
