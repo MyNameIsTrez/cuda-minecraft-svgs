@@ -788,13 +788,18 @@ def fig_world():
     t4 = Iso(13, w.ox, w.oy)                       # one tile = 4 blocks = a quarter subchunk
     body += ghost_back(w, HX, HY, HZ, 1, 1, 1, "#dbeafe", 0.22, BLUE)
     body += terrain_voxels(t4, 4 * GX, 4 * GZ, tile_height, 1)
-    for y in range(GY):                            # faint subchunk grid, the sky layer included
+    edges = set()                                  # faint subchunk grid, each shared edge drawn once
+    for y in range(GY):
         for x in range(GX):
             for zz in range(GZ):
                 for f in ([(x, y, zz + 1), (x + 1, y, zz + 1), (x + 1, y + 1, zz + 1), (x, y + 1, zz + 1)],
                           [(x + 1, y, zz), (x + 1, y, zz + 1), (x + 1, y + 1, zz + 1), (x + 1, y + 1, zz)],
                           [(x, y + 1, zz), (x + 1, y + 1, zz), (x + 1, y + 1, zz + 1), (x, y + 1, zz + 1)]):
-                    body.append(w.poly(f, "none", "#ffffff", 0.8).replace("stroke-linejoin", 'stroke-opacity="0.18" stroke-linejoin'))
+                    for a, b in zip(f, f[1:] + f[:1]):
+                        edges.add(tuple(sorted((a, b))))
+    for a, b in sorted(edges):
+        (x1, y1), (x2, y2) = w.p(*a), w.p(*b)
+        body.append(line(x1, y1, x2, y2, "#ffffff", 0.8, cap="butt").replace("/>", ' stroke-opacity="0.2"/>'))
     body += ghost_front(w, HX, HY, HZ, 1, 1, 1, "#bfdbfe", 0.16, BLUE, 2.5)
     for i in range(GX):
         px, py = w.p(i + 0.5, 0, GZ)
