@@ -19,7 +19,7 @@ execution model to people who already know Minecraft's 16x16x16 subchunks.
 | lockstep | one `/fill` applied to a strip |
 | divergence | both branches run, other lanes masked |
 | shuffle (`__shfl_sync`) | a block reads a neighbouring strip's block directly |
-| coalescing | neighbouring lanes touching neighbouring memory |
+| coalescing | the warp's 32 accesses landing in as few 128-byte memory lines as possible, in any order |
 | `__shared__` + `__syncthreads()` | scratchpad and barrier inside one subchunk |
 | no order between blocks | chunk load order near the player |
 | kernel launch boundary | worldgen stage boundary (ChunkStatus) |
