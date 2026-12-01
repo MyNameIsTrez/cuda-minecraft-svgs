@@ -190,9 +190,12 @@ class Iso:
         out = [f'<use href="#tx-{tex}" transform="matrix({a:.4f} {b:.4f} {c:.4f} {d:.4f} {e:.2f} {f:.2f})"{clip}/>']
         corners = [o, tuple(o[i] + u[i] for i in range(3)),
                    tuple(o[i] + u[i] + v[i] for i in range(3)), tuple(o[i] + v[i] for i in range(3))]
-        out.append(self.poly(corners, "#000000", "none", 0, shade) if shade else "")
+        # crispEdges: neighbouring translucent overlays then meet exactly. With antialiasing each covers ~half
+        # of a seam pixel, so the seam comes out lighter than the faces (faint lines between blocks).
+        crisp = lambda m: m.replace("/>", ' shape-rendering="crispEdges"/>')
+        out.append(crisp(self.poly(corners, "#000000", "none", 0, shade)) if shade else "")
         if tint:
-            out.append(self.poly(corners, tint, "none", 0, tint_op))
+            out.append(crisp(self.poly(corners, tint, "none", 0, tint_op)))
         if edge:
             out.append(self.poly(corners, "none", "#000000", 0.6, 0.35).replace('fill-opacity="1"', ""))
         return [x for x in out if x]
