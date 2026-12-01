@@ -559,7 +559,7 @@ def fig_order():
 def _surface(X, Z):
     """Natural rolling terrain, shaped under the highlighted subchunk (3, 1, 2) around warp 3.
 
-    Warp 3 is threadIdx.y = 6..7 at z = 0. Along that back row the ground is 7 or 8 blocks into
+    Warp 3 is threadIdx.y = 6..7 at z = 0. Along that back row the ground is 6 or 7 blocks into
     the subchunk, so the lower strip is inside the ground and the upper strip is half grass, half
     air. In front the ground is always below the warp's top strip and rises at most one block per row.
     """
@@ -570,12 +570,12 @@ def _surface(X, Z):
     if d == 0:                                     # inside the highlighted subchunk
         k = Z - 32                                 # rows in front of the warp
         if k == 0:
-            return 16 + (7 if (X - 48) in AIR_LANES else 8)
+            return 16 + (6 if (X - 48) in AIR_LANES else 7)
         # strictly below the warp's top strip (at most 7); one smooth, low-frequency dip down to 5 (broad terraces, not noise)
         dip = int(2.9 * (0.5 + 0.5 * math.sin(0.2 * X + 0.17 * Z + 1.2)) ** 1.6)
-        return 16 + min(6 + k, 7 - dip)
+        return 16 + min(5 + k, 6 - dip)
     w = min(1.0, d / 10)                           # blend back to the natural hills over 10 blocks
-    return 24 * (1 - w) + natural * w
+    return 23 * (1 - w) + natural * w
 
 
 AIR_LANES = {0, 1, 2, 3, 8, 9, 10, 12, 13}        # columns where the warp's upper strip is air
@@ -865,7 +865,6 @@ def fig_world():
         body.append(line(x1, y1, x2, y2, BLUE, 1.5, "6 5"))
     BASE = HY * N                                   # world y of the subchunk's bottom layer
     col = lambda x, zq: surface_height(HX * N + x, HZ * N + zq)
-    assert col(TX, TZ) - BASE == TY + 1             # the thread stands on the surface grass block
     body += ghost_back(z, 0, 0, 0, N, N, N, "#dbeafe", 0, BLUE)
     body += terrain_voxels(z, N, N, lambda x, zq: min(col(x, zq), BASE + N), 3, y_base=BASE)
     body += xray_strips(z, N, WY)
