@@ -50,6 +50,32 @@ def _tex(name):
     return _TEX[name]
 
 
+def _variant(name, shade, tint, tint_op):
+    """Texture `name` with a black shade and an optional tint baked into its pixels.
+
+    Baking the shading into the image (instead of a translucent polygon per face) means a face is one
+    opaque image, so neighbouring faces leave no lighter antialiasing seams between them.
+    """
+    vid = f"{name}-s{round(shade * 100)}" + (f"-{tint.lstrip('#')}{round(tint_op * 100)}" if tint else "")
+    if vid not in _TEX:
+        from PIL import Image
+        import io
+        im = Image.open(TEXDIR / f"{name}.png").convert("RGBA")
+        px = im.load()
+        tr = tuple(int(tint.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4)) if tint else None
+        for y in range(im.height):
+            for x in range(im.width):
+                r, g, b, a = px[x, y]
+                c = [r * (1 - shade), g * (1 - shade), b * (1 - shade)]
+                if tr:
+                    c = [c[i] * (1 - tint_op) + tr[i] * tint_op for i in range(3)]
+                px[x, y] = (round(c[0]), round(c[1]), round(c[2]), a)
+        buf = io.BytesIO()
+        im.save(buf, "PNG")
+        _TEX[vid] = (im.width, im.height, base64.b64encode(buf.getvalue()).decode())
+    return vid
+
+
 def _defs():
     out = ["<defs>"]
     for name, (w, h, b64) in _TEX.items():
@@ -176,6 +202,9 @@ class Iso:
         region = (sx, sy, sw, sh) picks a sub-rectangle of the texture file (default: all of it).
         """
         w, h, _ = _tex(tex)
+        if shade or tint:
+            tex = _variant(tex, shade, tint, tint_op)
+            shade, tint = 0.0, None
         sx, sy, sw, sh = region or (0, 0, w, h)
         O = self.p(*o)
         U = self.p(*(o[i] + u[i] for i in range(3)))
@@ -187,6 +216,12 @@ class Iso:
         if region and region != (0, 0, w, h):
             cid = _CLIPS.setdefault((tex, region), f"cl{len(_CLIPS)}")
             clip = f' clip-path="url(#{cid})"'
+        # grow the face about its centre by ~0.5 px per side so neighbours overlap, leaving no background seam
+        L = max(math.hypot(U[0] - O[0], U[1] - O[1]), math.hypot(V[0] - O[0], V[1] - O[1]), 1e-6)
+        g = 1 + 1.0 / L
+        cx_, cy_ = (U[0] + V[0]) / 2, (U[1] + V[1]) / 2
+        a, b, c, d = a * g, b * g, c * g, d * g
+        e, f = e * g + (1 - g) * cx_, f * g + (1 - g) * cy_
         out = [f'<use href="#tx-{tex}" transform="matrix({a:.4f} {b:.4f} {c:.4f} {d:.4f} {e:.2f} {f:.2f})"{clip}/>']
         corners = [o, tuple(o[i] + u[i] for i in range(3)),
                    tuple(o[i] + u[i] + v[i] for i in range(3)), tuple(o[i] + v[i] for i in range(3))]
