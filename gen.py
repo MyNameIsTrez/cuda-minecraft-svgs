@@ -473,12 +473,13 @@ def fig_sm():
             body.append(rr(mx, by + 186, 118, 26, BLUE, "none", 0, 4, 0.2))
             body.append(rr(mx, by + 186, 118, 26, "none", BLUE, 1.5, 4))
             body.append(text(mx + 59, by + 204, f"shared mem, b{b}", 13, INK, "middle"))
-        body.append(rr(bx + 16, by + 220, bw - 32, 26, ORANGE, "none", 0, 4, 0.2))      # the register file,
-        for i in range(1, 32):                                                            # one slice per thread
-            sx_ = bx + 16 + i * (bw - 32) / 32
-            body.append(line(sx_, by + 220, sx_, by + 246, ORANGE, 1, cap="butt"))
-        body.append(rr(bx + 16, by + 220, bw - 32, 26, "none", ORANGE, 1.5, 4))
-        body.append(text(bx + bw / 2, by + 238, "register file: a slice per thread", 13, INK, "middle", halo=True))
+        for k, b in enumerate((r1, r2)):               # the SM's register file: one pool, a private part per resident block
+            mx = bx + 16 + k * 134 + 8
+            body.append(rr(mx, by + 220, 118, 26, ORANGE, "none", 0, 4, 0.2))
+            for i in range(1, 16):                                                    # one slice per thread
+                body.append(line(mx + i * 118 / 16, by + 220, mx + i * 118 / 16, by + 246, ORANGE, 1, cap="butt"))
+            body.append(rr(mx, by + 220, 118, 26, "none", ORANGE, 1.5, 4))
+            body.append(text(mx + 59, by + 238, f"registers, b{b}", 13, INK, "middle", halo=True))
         body.append(text(bx + 16, by + 266, "green = running, gray = waiting on memory;", 13, MUTED))
         body.append(text(bx + 16, by + 282, "the SM runs a ready warp", 13, MUTED))
 
