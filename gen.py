@@ -371,6 +371,9 @@ def fig_1d():
 
 
 
+MEM_FILL, WAIT = "#475569", "#6b7280"      # flat fills for abstract things: memory, a stalled warp
+
+
 def rr(x, y, w, h, fill, stroke="none", sw=1.5, rx=10, op=1):
     return (f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{rx}" '
             f'fill="{fill}" stroke="{stroke}" stroke-width="{sw}" opacity="{op}"/>')
@@ -454,17 +457,15 @@ def fig_sm():
             body += chunk_voxels(mc, b % GX, b // GX % GY, b // (GX * GY))
             body += ghost_front(mc, 0, 0, 0, 4, 4, 4, "#bfdbfe", 0, BLUE, 2)
             body.append(text(bx + 16 + k * 134 + 62, by + 104, f"b{b}", 17, BLUE, "start", "bold", MONO))
-        body.append(tile_row("planks_oak", bx + 16, by + 142, bw - 32, 26))
-        body.append(rect(bx + 16, by + 142, bw - 32, 26, "none", ORANGE, 1.5))
-        body.append(text(bx + bw / 2, by + 160, "shared memory (per block)", 14, "#ffffff", "middle", halo=True))
-        body.append(tile_row("cobblestone", bx + 16, by + 176, bw - 32, 26))
-        body.append(rect(bx + 16, by + 176, bw - 32, 26, "none", "#6b7280", 1.5))
-        body.append(text(bx + bw / 2, by + 194, "register file (shared by all warps)", 14, "#ffffff", "middle", halo=True))
+        body.append(rr(bx + 16, by + 142, bw - 32, 26, MEM_FILL, BLUE, 1.5, 4))
+        body.append(text(bx + bw / 2, by + 160, "shared memory (per block)", 14, "#ffffff", "middle"))
+        body.append(rr(bx + 16, by + 176, bw - 32, 26, MEM_FILL, ORANGE, 1.5, 4))
+        body.append(text(bx + bw / 2, by + 194, "registers (per thread)", 14, "#ffffff", "middle"))
         for k in range(8):
-            body.append(tile_row("stone", bx + 16 + k * 34, by + 218, 28, 22, GREEN, 0.6 if k in (0, 1) else 0.15))
-            body.append(rect(bx + 16 + k * 34, by + 218, 28, 22, "none", GREEN, 1.2))
-        body.append(text(bx + 16, by + 262, "green = warps; the SM switches to a ready", 13, MUTED))
-        body.append(text(bx + 16, by + 278, "warp while others wait on memory", 13, MUTED))
+            run = k in (0, 1)
+            body.append(rr(bx + 16 + k * 34, by + 218, 28, 22, GREEN if run else WAIT, "none", 0, 3))
+        body.append(text(bx + 16, by + 262, "green = running, gray = waiting on memory;", 13, MUTED))
+        body.append(text(bx + 16, by + 278, "the SM switches to a ready warp", 13, MUTED))
 
     # legend
     body.append(line(40, 580, 560, 580, "#d1d5db", 1))
@@ -493,7 +494,10 @@ def fig_order():
     c = Iso(18, 135, 245)
     nx, ny, nz = 8, 4, 4
     body += ghost_back(c, 0, 0, 0, nx, ny, nz, "#dbeafe", 0, BLUE)
-    body += c.slab(0, 0, 0, nx, 0.7, nz, "planks_oak")
+    for pts, col in (([(0, 0.7, 0), (nx, 0.7, 0), (nx, 0.7, nz), (0, 0.7, nz)], "#64748b"),
+                     ([(0, 0, nz), (nx, 0, nz), (nx, 0.7, nz), (0, 0.7, nz)], "#475569"),
+                     ([(nx, 0, 0), (nx, 0, nz), (nx, 0.7, nz), (nx, 0.7, 0)], "#334155")):
+        body.append(c.poly(pts, col, "none", 0, 1))
     for i in range(6):
         tx0 = 0.6 + i * 1.05
         body += c.block(tx0, 1.4, 1.7, "grass_top", "grass_side", size=0.8)
@@ -546,8 +550,7 @@ def fig_order():
         body.append(text(gx - 14, yy + 28, name, 15, MUTED, "end", family=MONO))
         xx = gx
         for lab, wd in k1[r]:
-            body.append(tile_row("stone", xx, yy, wd * sc - 4, 44, BLUE, 0.4))
-            body.append(rect(xx, yy, wd * sc - 4, 44, "none", BLUE, 2))
+            body.append(rr(xx, yy, wd * sc - 4, 44, "#1e3a5f", BLUE, 2, 4))
             body.append(text(xx + wd * sc / 2 - 2, yy + 28, lab, 14, "#ffffff", "middle", "bold", MONO, halo=True))
             xx += wd * sc
         if xx < barrier - 14:
@@ -555,8 +558,7 @@ def fig_order():
             body.append(text((xx + barrier - 14) / 2, yy + 27, "idle", 13, MUTED, "middle"))
         xx = barrier + 14
         for lab, wd in k2[r]:
-            body.append(tile_row("grass_top", xx, yy, wd * sc - 4, 44))
-            body.append(rect(xx, yy, wd * sc - 4, 44, "none", "#0f766e", 2))
+            body.append(rr(xx, yy, wd * sc - 4, 44, "#134e4a", "#2dd4bf", 2, 4))
             body.append(text(xx + wd * sc / 2 - 2, yy + 28, lab, 14, "#ffffff", "middle", "bold", MONO, halo=True))
             xx += wd * sc
     body.append(line(barrier, gy - 22, barrier, gy + 3 * rowh, INK, 3, cap="butt"))
@@ -750,7 +752,7 @@ def warp_cube(iso, N=16, lane_lines=True):
                     out += iso.block(xx, yy, 0, "stone", tint=GREEN, tint_op=0.5, show=show)
                 else:
                     show = ("left",) + (("right",) if xx == N - 1 else ())
-                    out += iso.block(xx, yy, 0, "stone", tint=GREEN, tint_op=0.05 if k % 2 else 0.14, show=show)
+                    out += iso.block(xx, yy, 0, "stone", show=show)
     if lane_lines:
         for yy in (2 * WARP, 2 * WARP + 1):
             for i in range(1, N):
@@ -762,7 +764,7 @@ def warp_cube(iso, N=16, lane_lines=True):
 # --------------------------------------------------------------------------
 # 05: warp behaviour: lockstep and shuffle in 3D, divergence and coalescing as strips
 # --------------------------------------------------------------------------
-TEXFILL = {"stone": ("stone", None), "dirt": ("dirt", None), "lane": ("stone", GREEN), "mem": ("planks_oak", None)}
+TEXFILL = {"stone": ("stone", None), "dirt": ("dirt", None)}
 
 
 def fig_warp_behaviour():
@@ -844,8 +846,8 @@ def fig_warp_behaviour():
     body.append(text(40, y - 36, "4. Coalescing: neighbouring lanes should touch neighbouring memory", 20, GREEN, weight="bold"))
     for k, (label, good) in enumerate((("good: lane i reads address i", True), ("bad: lane i reads address 5*i % 32", False))):
         yy = y + k * 150
-        body += strip(yy, ["lane"] * N, numbers=False)
-        body += strip(yy + 72, ["mem"] * N, numbers=False, stroke="#9ca3af")
+        body += strip(yy, [GREEN] * N, numbers=False)
+        body += strip(yy + 72, [MEM_FILL] * N, numbers=False, stroke="#9ca3af")
         for i in range(N):
             j = i if good else (i * 5) % N
             body.append(line(x0 + i * c + c / 2, yy + c, x0 + j * c + c / 2, yy + 72,

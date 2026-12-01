@@ -48,6 +48,10 @@ Regenerate with `python3 gen.py` (standard library only).
 
 ## Textures
 
+A texture always means "this is a block in the world" (terrain, the creeper, the lanes' blocks in the divergence row).
+Abstract things get flat palette colours instead: green for warps and lanes (gray when stalled), blue for blocks,
+orange for threads, slate for memory and registers, and a translucent plane for the `__syncthreads()` barrier.
+
 Block and creeper textures in `textures/` come from Minecraft 1.12.2 (© Mojang). The grass top is
 tinted with the plains biome colour (`#91bd59`).
 

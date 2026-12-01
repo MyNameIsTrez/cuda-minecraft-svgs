@@ -6,7 +6,6 @@
 <image id="tx-grass_top" width="16" height="16" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAC6UExURVRuNG+RRFRtM0xjL1FqMkheLFBoMVp1N1VvNE5mME1kL198OkBTJ1BpMVVuNFt3OFZwNVdxNUlfLUpgLWB9O157Ok9nMV15OUddLEtiLk1lL1JrMlp2N2KAPERYKmeHQENXKUxjLlJrM1NsM0phLlx4OWJ/PGOBPWqKQWF/PEhdLFZxNURZKklgLVhzNlFpMll0Nl56OmeGP1l0N0dcK116OWF+O2aFPmiIQG2OQ0VaKkZbK0VaK1x3OJ8JJisAAAAHdElNRQfqDAEKJC9R6UEJAAAAJXRFWHRkYXRlOmNyZWF0ZQAyMDI2LTEyLTAxVDEwOjM1OjM0KzAwOjAwWdL/lwAAACV0RVh0ZGF0ZTptb2RpZnkAMjAyNi0xMi0wMVQxMDozNTozNCswMDowMCiPRysAAAAodEVYdGRhdGU6dGltZXN0YW1wADIwMjYtMTItMDFUMTA6MzY6NDcrMDA6MDCvgM5zAAAA6UlEQVQY0w3Mi2JDMBQA0CvikRiC1CNqHjFtaai1ZXT9/9/azgccAA3pOjZMyyaUOB8ueKbPgjCIDH5AmkljSNw0IyLP4cgL+hmWUNWENUEqjdZlOHZS+GqLtjuJ7lyFzqUXLgTD9aBsb6SeaK9iAuhvcy5bYmT0u2schgHTe5w/nhkrqMK+wcEZy6VTxW1dIlkjqwcW/bjmsIS0kXxasYLRYnNUTmjbnRaL/yMr9IRlkjBpvlYjJXBmigRN/Usakh7nnYHilUwDpb0RH33BT5C8t9d6AdR7HuX3eIfaFuQ5AJq2B89yYf0BCuAZShkAnVoAAAAASUVORK5CYII="/>
 <image id="tx-creeper" width="64" height="32" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAYAAACinX6EAAAABGdBTUEAALGPC/xhBQAACvBJREFUaN7VmftTU2cax539YaeX6XRmdau2br1VR6kQUS4BuYdAICcXSEJISAgQriqCIkKVuiILqAgm3BQQW+vSWuoqFyGEawS5YxKOxliMZYZ1Zv+M777nZeoP+4v7iwWZOZPknJxwns/7XL7P827Y8Ja/sHu+uOgswT22A23uJnSxnRCZojG8/BC5M2qkTkgxwPYi1cXg+BMtkhpUeOD5CeMrQxhmLdjwvv8FXvVFeG0w/k4gZL5IQIknE+LaOEy/HkdicwKYnjBYl7uQ50zGqTEjxjxWyE0SdDk70em5/f4DiB3zR/xUMOStDE6zRhQOGOHxePDN8xwULOkxvjSKqdc2pA0k4EdPO5IvqVH6axaSJ2PQ5f7x/QeQ/UQF/WMpVA1KpC1IoeuX4PGyDWecmciyqTDg6kav/T5YlsXS0hJ9LXJmQN4tQKP98vsPIGEoCoLeANhco9TVc6waamTp1FEcs+jp+1NzaSiazYDb7YbT/QRpj+QwVBvQ7773/gMIr+ZDZ5Oi1V0HVVMiXr9+DeNNI13tzN4kkuisKFs8irxuHYUhq5FSSJm3SD5Ytr7/ADqffo87zlvY0LEBkkEG88vT0Jg0SDGlwNBkgNqUBPlAFBzL81A0yqE1J9NKkT+XgtMzxvcfgHyYQfpjBQXw8e2P8XLlBQUw4R5Fwk0GBlIGs5YUUA0oIJ4JwzGXBonX5DjjMaJoJGv9AxA7QiEbFKDd2QjDpAyagXik1GiQPZUE/bgMHU++w8afPwXTG4n26Xbq5pWe0/h24QQkpnjkOdQomExD87OrFNJXXV8ipiYKuRMaZAwp8NKzBMOYHCesabR69Lu7cNylxdEFLZi6+LUHlDQiguyKFFfZ8xA1CyGxhqOGvYiYwWAqgPY37CVgNIi0BODEbBYYswiFHj2yhlUURn6fAbFmAQbtgxQAd/S4O3HmcS6W//MShjY9bCtW5I3r6bVd7btQMpdFKkgS6u3Vaw9A3iCFy+XCPSJarrO1VO1FVIUh4hoBYC9C7GQAtis3g5/siwb3VahvJOFL6Rb6mVvRrFtZNPvfnr+Ng90H8fkvW5FSoYW6VQnW5cTZX3NwhhhsWbC8AZQ0LsblxUqcmM5YewAl89l4tfIKamcsUp6JiXq7A4v7PpqJsa1uE5j5UGow+SpyHCrE9gTR95uDN6HUnkO9gQORsaiAho3HC89zev8kEUech5zz5KJ4LBdWdz+2PNiET376GG2zbQhrDIXA5o8/tW34YE0BGHoTV6XsvJauDt/iBz0rhnghBBVsGS6TcMiyqNFIyuA22Sb8jfkME6wNoqtCpDoZKHujqaEVv51E0dCqN3BGn7XnoZmtQQuBmN2TDNa9iPzpFBSNZdE+Qt4sRfZT5dp7QNpEAq6Th4w0h1EAGzv/grQ5CSJ6/NGx1IZ/sq1IuC6lLs+tPHdsV21BjluFMXYIxyZ0VPzIWhiUTOZRnXBqIR2nHhmpoZw8ltYxVDFmP1ZD36xH/ssUKBwCTLnH1x5AWCMft9gGnJg/iuDrfCjrExH+4DAqSAI02ytpV5dzO/uN8b8fhmE5Em5IwLTHUQ+4Y2+FwpQIfasOJ0czsLKygjl2BhOkV9C36BBdE4nCkXR6/hviHWqLiMDQrQMPmJNSAziBc9vVhHaSBBVD0bjvvAtRQwxd6Yu/FdKYb2D/Qc9zYXCkLhC5pAQq5qJwz3kHTSREuATKGX3GlofFZTu0Ji0KHHocd2iRYJaTRHsHNqIO8x+lQtEiR+lCzvrTCYktMrS7zDQJXmBLsVP4BaRyCaKkEeDL/d76wLENkWCXnbRBcrldyB9KxUPSE3R4voOV7cMPzlZIrsfRkOBCwTiqxC1nM4qfGmEgTdeaA+AqgrA2AudJCTTbK7Al4DPslu8EUxqFbcxf3/qAXOkMvHIQja5LNAfozDqI62NRay9H5nMF5I4oqhtanGYE1vrDt3M/wizBKHcVIn4obO0BpFal4qwjF0mT0bScbRVthF/xfuxV7cZ2ZutbH/BIJZkfzPChnxBjkXUii1VA/1QMeRORzG4CYESADncbjOS8n8VrtfJY/ZAyymB25fHaA3CszCL7hQqZw9xo60fslHyBbTGbsclvI3YwW/4vD5DPh0NpEcJOfqvAoUPheAYi64jkXghF6rAUvUudBHAcNv+8EaJRIaoXy3GB3MdVjD/cYK6pybQroLWLYX5WQ1dkR/cXSK5Ww8aO4viYHkx3KKrsxTQkYrsDaW4Q9vMR3cunozLBIz8IJwLodzj5nPwoDvHVQsyyUwg+6wuDRY5z5Dx3Td0rolVHOiyAvldOc0HWYiK9/wK5ziVS79K92JO4g+ahdw6A+6eSJ2GI+lcAri1UrXZ9dz+Etk2DRbcDSdcUKLClo4sMOne170CZvRSShjiaI8LJwFReLgLv/G7sy9+OhIvx2KPahXRbIhIbZXjmfgp/lR9iykJIBfgJAbWHcYtoDklDPBVTeSNa2jcYnyfQ0nvsSi68tPvAO7kHksY4CvedA2BMcTCSdpd7EJ/GA+Dd8EY/WZV0Vo6CmVRML4/Th5e1M9h+fxttjPwue4NfdxhB5OBf8YXQwqer73+JhwMaL5TUnIZmLhax08EUaHC9Pw5ke9Ey2OK8BklTHFTNCuiaUiC7KoFhRI6SqtPgaQ4QbSGjylTvYEh7HfruARTOGPDtq6N4trwI/aIY517lwdBswMnFNJyezIaTdUA7G4dcjwp+Nasj8oDLPGpwiJm4PnF/xh5CGyfllADJrjjwdQE4eGEfjvQchHgoBtt6PsP21s/B03mjib2EaFIquWlR0k0FlHPRCK7kQVepgnJBANXTmNUw7NsK3dgfUBar/12MotFVDZ87nfx7qXvzOr80i9QhKTLGlLRbvE7iUkoMjh0MQhBxacmTIxA8DKTuWki6O25qnF6XhkMlXuCf5L3pAEP7D0FZIYOMhIxfhRd4xXuwW/0lfC7sgTdx+Upyv9ImhMgaQr//wXd/xqFir3cP4MzjHOgadRTA/xrPvXIH1xAl9Ano6nP7BHFTfAgf+qOCrDo3MPWv5tEEJq+XQmsRU7GTaItGFZkxfNj4IT76/iMIe4/Q+wXmcEjmwhBrCVn9zN1/+SD9rUhTKETdYWTUpgOveh8Nl3U/UQoy+1PjuaTISenLpIMMLQ9EIMkPnFHi6SCEVB5CcU0hvSZqjkbGiAL3yU4TFzahDXw6Z+B+w+ruQ1ntNwhWBkPbqsb95Z/XPwDe+a+QVq6G8GIQ4q+E4duKMtrl0QELyfjS+RBkj2hQUHkUQed9oBqMoeU0uj4SkoUIpLtkmFoZh2I6koZDdkUaupd/wQP2Lm3H1z0AdS9DY3a/dRdUJOHlVhgRWO4NNUlm3CzgEgmDFAuDTmcHgsp8wCvci/zKXOxR7wL/ojf8Tnmh9Mpp+JBS6lO8l3qGYYaB3B5JvWrdAzjU8zUFcPAGD0f6falbf31uF/YX7ISJ9ANccgu7trq3qBuQQlrD0AqjmAun/YLwYQDdR4xsIBOivkA6kUqaEyCy6zBVh+sewKc/fEIBZBB94N24n2qD6O4gFF45isKqYxgiO8QpLRpITWLE9wXThKqxi0jl8EeEORiKVikFxYGT1oshaIpABBFFd9gbdB6x/sfqUyFEvppovFaRg1s1bqJ8l2ym8LQ+OPsyhyi9RMiaGFpGuZ0kZV8MAeWPJEc0VHNCjLqtdABTR+D84voBMQN8+jnaFP7OAfwXFltjLMIUKXcAAAAASUVORK5CYII="/>
 <image id="tx-dirt" width="16" height="16" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA0UlEQVR42nWSsQ1CMQxEvQ4rINFR0SOBxAgpaRgA/Q3YhelAF+mi9+/nF1YS2zn7zq7v+/H7tEu31/XYbea7nw6ruM/SRYlM0HtZluEzIO+KycporsI3qzGHeSW01tpwsJukkl0MAAcV0GdyJ6AKpa/cVlZyq9SG9yFicpR4TKDipOmzMjnH525m/g6QTp5uOT8zNt2D5J68SaVyPORsYPtJxVrVjBcraHSkwDH3TUxnguyZu1pRkD1v541wpjHb0MokKkz+WWgDkDtgkfbm7wJ/9oUoq3qXqFkAAAAASUVORK5CYII="/>
-<image id="tx-planks_oak" width="16" height="16" style="image-rendering:optimizeSpeed;image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAvklEQVR42oVTIRLCQAzMa/oBFAJeAA5VgahDY5F9ABLHJ5D8rZ10ZplNbnOInbsmuSS7Se37mpb3fA5wm+PzHMN3hvuMg+/X/XbiYQbsfjYJVDCScpGmg9tltwAeXIHjONZ6GuAOO1NEN9ZzMpVKG2NOiiMXUJOwimPWpKtBhjvyPjC1MAU1b36kaDQaqArVXmRBDfwU13/7UGqg5s+dhCmgFTWmnh5IJv+FnICXqtwDx2M6/vjhnvmfDkPQYAUve2pkexUHTAAAAABJRU5ErkJggg=="/>
 <clipPath id="cl0"><rect x="4" y="20" width="4" height="6"/></clipPath>
 <clipPath id="cl1"><rect x="8" y="20" width="4" height="6"/></clipPath>
 <clipPath id="cl2"><rect x="4" y="16" width="4" height="4"/></clipPath>
@@ -29,310 +28,208 @@
 <line x1="230.0" y1="345.0" x2="56.8" y2="445.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-dasharray="5 4"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 338.75)"/>
 <polygon points="219.2,338.8 230.0,345.0 230.0,357.5 219.2,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,338.8 230.0,345.0 230.0,357.5 219.2,351.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 345.00)"/>
 <polygon points="230.0,345.0 240.8,351.2 240.8,363.8 230.0,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,345.0 240.8,351.2 240.8,363.8 230.0,357.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 351.25)"/>
 <polygon points="240.8,351.2 251.7,357.5 251.7,370.0 240.8,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,351.2 251.7,357.5 251.7,370.0 240.8,363.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 357.50)"/>
 <polygon points="251.7,357.5 262.5,363.8 262.5,376.2 251.7,370.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,357.5 262.5,363.8 262.5,376.2 251.7,370.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 363.75)"/>
 <polygon points="262.5,363.8 273.3,370.0 273.3,382.5 262.5,376.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,363.8 273.3,370.0 273.3,382.5 262.5,376.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 370.00)"/>
 <polygon points="273.3,370.0 284.1,376.2 284.1,388.8 273.3,382.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,370.0 284.1,376.2 284.1,388.8 273.3,382.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 376.25)"/>
 <polygon points="284.1,376.2 295.0,382.5 295.0,395.0 284.1,388.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,376.2 295.0,382.5 295.0,395.0 284.1,388.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 382.50)"/>
 <polygon points="295.0,382.5 305.8,388.8 305.8,401.2 295.0,395.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,382.5 305.8,388.8 305.8,401.2 295.0,395.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 388.75)"/>
 <polygon points="305.8,388.8 316.6,395.0 316.6,407.5 305.8,401.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,388.8 316.6,395.0 316.6,407.5 305.8,401.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 395.00)"/>
 <polygon points="316.6,395.0 327.4,401.2 327.4,413.8 316.6,407.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,395.0 327.4,401.2 327.4,413.8 316.6,407.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 401.25)"/>
 <polygon points="327.4,401.2 338.3,407.5 338.3,420.0 327.4,413.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,401.2 338.3,407.5 338.3,420.0 327.4,413.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 407.50)"/>
 <polygon points="338.3,407.5 349.1,413.8 349.1,426.2 338.3,420.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,407.5 349.1,413.8 349.1,426.2 338.3,420.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 413.75)"/>
 <polygon points="349.1,413.8 359.9,420.0 359.9,432.5 349.1,426.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,413.8 359.9,420.0 359.9,432.5 349.1,426.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 420.00)"/>
 <polygon points="359.9,420.0 370.7,426.2 370.7,438.8 359.9,432.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,420.0 370.7,426.2 370.7,438.8 359.9,432.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 426.25)"/>
 <polygon points="370.7,426.2 381.6,432.5 381.6,445.0 370.7,438.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,426.2 381.6,432.5 381.6,445.0 370.7,438.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 432.50)"/>
 <polygon points="381.6,432.5 392.4,438.8 392.4,451.2 381.6,445.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,432.5 392.4,438.8 392.4,451.2 381.6,445.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 438.75)"/>
 <polygon points="392.4,438.8 403.2,432.5 403.2,445.0 392.4,451.2" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,438.8 403.2,432.5 403.2,445.0 392.4,451.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 326.25)"/>
 <polygon points="219.2,326.2 230.0,332.5 230.0,345.0 219.2,338.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,326.2 230.0,332.5 230.0,345.0 219.2,338.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 332.50)"/>
 <polygon points="230.0,332.5 240.8,338.8 240.8,351.2 230.0,345.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,332.5 240.8,338.8 240.8,351.2 230.0,345.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 338.75)"/>
 <polygon points="240.8,338.8 251.7,345.0 251.7,357.5 240.8,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,338.8 251.7,345.0 251.7,357.5 240.8,351.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 345.00)"/>
 <polygon points="251.7,345.0 262.5,351.2 262.5,363.8 251.7,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,345.0 262.5,351.2 262.5,363.8 251.7,357.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 351.25)"/>
 <polygon points="262.5,351.2 273.3,357.5 273.3,370.0 262.5,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,351.2 273.3,357.5 273.3,370.0 262.5,363.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 357.50)"/>
 <polygon points="273.3,357.5 284.1,363.8 284.1,376.2 273.3,370.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,357.5 284.1,363.8 284.1,376.2 273.3,370.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 363.75)"/>
 <polygon points="284.1,363.8 295.0,370.0 295.0,382.5 284.1,376.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,363.8 295.0,370.0 295.0,382.5 284.1,376.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 370.00)"/>
 <polygon points="295.0,370.0 305.8,376.2 305.8,388.8 295.0,382.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,370.0 305.8,376.2 305.8,388.8 295.0,382.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 376.25)"/>
 <polygon points="305.8,376.2 316.6,382.5 316.6,395.0 305.8,388.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,376.2 316.6,382.5 316.6,395.0 305.8,388.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 382.50)"/>
 <polygon points="316.6,382.5 327.4,388.8 327.4,401.2 316.6,395.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,382.5 327.4,388.8 327.4,401.2 316.6,395.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 388.75)"/>
 <polygon points="327.4,388.8 338.3,395.0 338.3,407.5 327.4,401.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,388.8 338.3,395.0 338.3,407.5 327.4,401.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 395.00)"/>
 <polygon points="338.3,395.0 349.1,401.2 349.1,413.8 338.3,407.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,395.0 349.1,401.2 349.1,413.8 338.3,407.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 401.25)"/>
 <polygon points="349.1,401.2 359.9,407.5 359.9,420.0 349.1,413.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,401.2 359.9,407.5 359.9,420.0 349.1,413.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 407.50)"/>
 <polygon points="359.9,407.5 370.7,413.8 370.7,426.2 359.9,420.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,407.5 370.7,413.8 370.7,426.2 359.9,420.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 413.75)"/>
 <polygon points="370.7,413.8 381.6,420.0 381.6,432.5 370.7,426.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,413.8 381.6,420.0 381.6,432.5 370.7,426.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 420.00)"/>
 <polygon points="381.6,420.0 392.4,426.2 392.4,438.8 381.6,432.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,420.0 392.4,426.2 392.4,438.8 381.6,432.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 426.25)"/>
 <polygon points="392.4,426.2 403.2,420.0 403.2,432.5 392.4,438.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,426.2 403.2,420.0 403.2,432.5 392.4,438.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 313.75)"/>
 <polygon points="219.2,313.8 230.0,320.0 230.0,332.5 219.2,326.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,313.8 230.0,320.0 230.0,332.5 219.2,326.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 320.00)"/>
 <polygon points="230.0,320.0 240.8,326.2 240.8,338.8 230.0,332.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,320.0 240.8,326.2 240.8,338.8 230.0,332.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 326.25)"/>
 <polygon points="240.8,326.2 251.7,332.5 251.7,345.0 240.8,338.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,326.2 251.7,332.5 251.7,345.0 240.8,338.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 332.50)"/>
 <polygon points="251.7,332.5 262.5,338.8 262.5,351.2 251.7,345.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,332.5 262.5,338.8 262.5,351.2 251.7,345.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 338.75)"/>
 <polygon points="262.5,338.8 273.3,345.0 273.3,357.5 262.5,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,338.8 273.3,345.0 273.3,357.5 262.5,351.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 345.00)"/>
 <polygon points="273.3,345.0 284.1,351.2 284.1,363.8 273.3,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,345.0 284.1,351.2 284.1,363.8 273.3,357.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 351.25)"/>
 <polygon points="284.1,351.2 295.0,357.5 295.0,370.0 284.1,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,351.2 295.0,357.5 295.0,370.0 284.1,363.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 357.50)"/>
 <polygon points="295.0,357.5 305.8,363.8 305.8,376.2 295.0,370.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,357.5 305.8,363.8 305.8,376.2 295.0,370.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 363.75)"/>
 <polygon points="305.8,363.8 316.6,370.0 316.6,382.5 305.8,376.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,363.8 316.6,370.0 316.6,382.5 305.8,376.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 370.00)"/>
 <polygon points="316.6,370.0 327.4,376.2 327.4,388.8 316.6,382.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,370.0 327.4,376.2 327.4,388.8 316.6,382.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 376.25)"/>
 <polygon points="327.4,376.2 338.3,382.5 338.3,395.0 327.4,388.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,376.2 338.3,382.5 338.3,395.0 327.4,388.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 382.50)"/>
 <polygon points="338.3,382.5 349.1,388.8 349.1,401.2 338.3,395.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,382.5 349.1,388.8 349.1,401.2 338.3,395.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 388.75)"/>
 <polygon points="349.1,388.8 359.9,395.0 359.9,407.5 349.1,401.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,388.8 359.9,395.0 359.9,407.5 349.1,401.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 395.00)"/>
 <polygon points="359.9,395.0 370.7,401.2 370.7,413.8 359.9,407.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,395.0 370.7,401.2 370.7,413.8 359.9,407.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 401.25)"/>
 <polygon points="370.7,401.2 381.6,407.5 381.6,420.0 370.7,413.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,401.2 381.6,407.5 381.6,420.0 370.7,413.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 407.50)"/>
 <polygon points="381.6,407.5 392.4,413.8 392.4,426.2 381.6,420.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,407.5 392.4,413.8 392.4,426.2 381.6,420.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 413.75)"/>
 <polygon points="392.4,413.8 403.2,407.5 403.2,420.0 392.4,426.2" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,413.8 403.2,407.5 403.2,420.0 392.4,426.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 301.25)"/>
 <polygon points="219.2,301.2 230.0,307.5 230.0,320.0 219.2,313.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,301.2 230.0,307.5 230.0,320.0 219.2,313.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 307.50)"/>
 <polygon points="230.0,307.5 240.8,313.8 240.8,326.2 230.0,320.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,307.5 240.8,313.8 240.8,326.2 230.0,320.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 313.75)"/>
 <polygon points="240.8,313.8 251.7,320.0 251.7,332.5 240.8,326.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,313.8 251.7,320.0 251.7,332.5 240.8,326.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 320.00)"/>
 <polygon points="251.7,320.0 262.5,326.2 262.5,338.8 251.7,332.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,320.0 262.5,326.2 262.5,338.8 251.7,332.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 326.25)"/>
 <polygon points="262.5,326.2 273.3,332.5 273.3,345.0 262.5,338.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,326.2 273.3,332.5 273.3,345.0 262.5,338.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 332.50)"/>
 <polygon points="273.3,332.5 284.1,338.8 284.1,351.2 273.3,345.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,332.5 284.1,338.8 284.1,351.2 273.3,345.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 338.75)"/>
 <polygon points="284.1,338.8 295.0,345.0 295.0,357.5 284.1,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,338.8 295.0,345.0 295.0,357.5 284.1,351.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 345.00)"/>
 <polygon points="295.0,345.0 305.8,351.2 305.8,363.8 295.0,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,345.0 305.8,351.2 305.8,363.8 295.0,357.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 351.25)"/>
 <polygon points="305.8,351.2 316.6,357.5 316.6,370.0 305.8,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,351.2 316.6,357.5 316.6,370.0 305.8,363.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 357.50)"/>
 <polygon points="316.6,357.5 327.4,363.8 327.4,376.2 316.6,370.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,357.5 327.4,363.8 327.4,376.2 316.6,370.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 363.75)"/>
 <polygon points="327.4,363.8 338.3,370.0 338.3,382.5 327.4,376.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,363.8 338.3,370.0 338.3,382.5 327.4,376.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 370.00)"/>
 <polygon points="338.3,370.0 349.1,376.2 349.1,388.8 338.3,382.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,370.0 349.1,376.2 349.1,388.8 338.3,382.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 376.25)"/>
 <polygon points="349.1,376.2 359.9,382.5 359.9,395.0 349.1,388.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,376.2 359.9,382.5 359.9,395.0 349.1,388.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 382.50)"/>
 <polygon points="359.9,382.5 370.7,388.8 370.7,401.2 359.9,395.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,382.5 370.7,388.8 370.7,401.2 359.9,395.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 388.75)"/>
 <polygon points="370.7,388.8 381.6,395.0 381.6,407.5 370.7,401.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,388.8 381.6,395.0 381.6,407.5 370.7,401.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 395.00)"/>
 <polygon points="381.6,395.0 392.4,401.2 392.4,413.8 381.6,407.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,395.0 392.4,401.2 392.4,413.8 381.6,407.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 401.25)"/>
 <polygon points="392.4,401.2 403.2,395.0 403.2,407.5 392.4,413.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,401.2 403.2,395.0 403.2,407.5 392.4,413.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 288.75)"/>
 <polygon points="219.2,288.8 230.0,295.0 230.0,307.5 219.2,301.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,288.8 230.0,295.0 230.0,307.5 219.2,301.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 295.00)"/>
 <polygon points="230.0,295.0 240.8,301.2 240.8,313.8 230.0,307.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,295.0 240.8,301.2 240.8,313.8 230.0,307.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 301.25)"/>
 <polygon points="240.8,301.2 251.7,307.5 251.7,320.0 240.8,313.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,301.2 251.7,307.5 251.7,320.0 240.8,313.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 307.50)"/>
 <polygon points="251.7,307.5 262.5,313.8 262.5,326.2 251.7,320.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,307.5 262.5,313.8 262.5,326.2 251.7,320.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 313.75)"/>
 <polygon points="262.5,313.8 273.3,320.0 273.3,332.5 262.5,326.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,313.8 273.3,320.0 273.3,332.5 262.5,326.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 320.00)"/>
 <polygon points="273.3,320.0 284.1,326.2 284.1,338.8 273.3,332.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,320.0 284.1,326.2 284.1,338.8 273.3,332.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 326.25)"/>
 <polygon points="284.1,326.2 295.0,332.5 295.0,345.0 284.1,338.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,326.2 295.0,332.5 295.0,345.0 284.1,338.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 332.50)"/>
 <polygon points="295.0,332.5 305.8,338.8 305.8,351.2 295.0,345.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,332.5 305.8,338.8 305.8,351.2 295.0,345.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 338.75)"/>
 <polygon points="305.8,338.8 316.6,345.0 316.6,357.5 305.8,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,338.8 316.6,345.0 316.6,357.5 305.8,351.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 345.00)"/>
 <polygon points="316.6,345.0 327.4,351.2 327.4,363.8 316.6,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,345.0 327.4,351.2 327.4,363.8 316.6,357.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 351.25)"/>
 <polygon points="327.4,351.2 338.3,357.5 338.3,370.0 327.4,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,351.2 338.3,357.5 338.3,370.0 327.4,363.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 357.50)"/>
 <polygon points="338.3,357.5 349.1,363.8 349.1,376.2 338.3,370.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,357.5 349.1,363.8 349.1,376.2 338.3,370.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 363.75)"/>
 <polygon points="349.1,363.8 359.9,370.0 359.9,382.5 349.1,376.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,363.8 359.9,370.0 359.9,382.5 349.1,376.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 370.00)"/>
 <polygon points="359.9,370.0 370.7,376.2 370.7,388.8 359.9,382.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,370.0 370.7,376.2 370.7,388.8 359.9,382.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 376.25)"/>
 <polygon points="370.7,376.2 381.6,382.5 381.6,395.0 370.7,388.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,376.2 381.6,382.5 381.6,395.0 370.7,388.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 382.50)"/>
 <polygon points="381.6,382.5 392.4,388.8 392.4,401.2 381.6,395.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,382.5 392.4,388.8 392.4,401.2 381.6,395.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 388.75)"/>
 <polygon points="392.4,388.8 403.2,382.5 403.2,395.0 392.4,401.2" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,388.8 403.2,382.5 403.2,395.0 392.4,401.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 276.25)"/>
 <polygon points="219.2,276.2 230.0,282.5 230.0,295.0 219.2,288.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,276.2 230.0,282.5 230.0,295.0 219.2,288.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 282.50)"/>
 <polygon points="230.0,282.5 240.8,288.8 240.8,301.2 230.0,295.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,282.5 240.8,288.8 240.8,301.2 230.0,295.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 288.75)"/>
 <polygon points="240.8,288.8 251.7,295.0 251.7,307.5 240.8,301.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,288.8 251.7,295.0 251.7,307.5 240.8,301.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 295.00)"/>
 <polygon points="251.7,295.0 262.5,301.2 262.5,313.8 251.7,307.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,295.0 262.5,301.2 262.5,313.8 251.7,307.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 301.25)"/>
 <polygon points="262.5,301.2 273.3,307.5 273.3,320.0 262.5,313.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,301.2 273.3,307.5 273.3,320.0 262.5,313.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 307.50)"/>
 <polygon points="273.3,307.5 284.1,313.8 284.1,326.2 273.3,320.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,307.5 284.1,313.8 284.1,326.2 273.3,320.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 313.75)"/>
 <polygon points="284.1,313.8 295.0,320.0 295.0,332.5 284.1,326.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,313.8 295.0,320.0 295.0,332.5 284.1,326.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 320.00)"/>
 <polygon points="295.0,320.0 305.8,326.2 305.8,338.8 295.0,332.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,320.0 305.8,326.2 305.8,338.8 295.0,332.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 326.25)"/>
 <polygon points="305.8,326.2 316.6,332.5 316.6,345.0 305.8,338.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,326.2 316.6,332.5 316.6,345.0 305.8,338.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 332.50)"/>
 <polygon points="316.6,332.5 327.4,338.8 327.4,351.2 316.6,345.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,332.5 327.4,338.8 327.4,351.2 316.6,345.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 338.75)"/>
 <polygon points="327.4,338.8 338.3,345.0 338.3,357.5 327.4,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,338.8 338.3,345.0 338.3,357.5 327.4,351.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 345.00)"/>
 <polygon points="338.3,345.0 349.1,351.2 349.1,363.8 338.3,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,345.0 349.1,351.2 349.1,363.8 338.3,357.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 351.25)"/>
 <polygon points="349.1,351.2 359.9,357.5 359.9,370.0 349.1,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,351.2 359.9,357.5 359.9,370.0 349.1,363.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 357.50)"/>
 <polygon points="359.9,357.5 370.7,363.8 370.7,376.2 359.9,370.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,357.5 370.7,363.8 370.7,376.2 359.9,370.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 363.75)"/>
 <polygon points="370.7,363.8 381.6,370.0 381.6,382.5 370.7,376.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,363.8 381.6,370.0 381.6,382.5 370.7,376.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 370.00)"/>
 <polygon points="381.6,370.0 392.4,376.2 392.4,388.8 381.6,382.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,370.0 392.4,376.2 392.4,388.8 381.6,382.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 376.25)"/>
 <polygon points="392.4,376.2 403.2,370.0 403.2,382.5 392.4,388.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,376.2 403.2,370.0 403.2,382.5 392.4,388.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 263.75)"/>
 <polygon points="219.2,263.8 230.0,270.0 230.0,282.5 219.2,276.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,263.8 230.0,270.0 230.0,282.5 219.2,276.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
@@ -786,166 +683,70 @@
 <text x="844.0" y="737.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#e5e7eb" text-anchor="start">pass 2: run B, stone lanes masked off</text>
 <text x="60.0" y="770.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">The warp pays for both passes. A strip of all stone (or all dirt) pays for one.</text>
 <text x="40.0" y="844.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#16a34a" text-anchor="start">4. Coalescing: neighbouring lanes should touch neighbouring memory</text>
-<use href="#tx-stone" transform="translate(60.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="60.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="60.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(84.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="84.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="84.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(108.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="108.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="108.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(132.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="132.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="132.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(156.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="156.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="156.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(180.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="180.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="180.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(204.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="204.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="204.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(228.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="228.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="228.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(252.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="252.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="252.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(276.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="276.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="276.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(300.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="300.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="300.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(324.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="324.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="324.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(348.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="348.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="348.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(372.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="372.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="372.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(396.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="396.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="396.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(420.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="420.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="420.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(444.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="444.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="444.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(468.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="468.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="468.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(492.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="492.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="492.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(516.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="516.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="516.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(540.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="540.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="540.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(564.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="564.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="564.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(588.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="588.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="588.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(612.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="612.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="612.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(636.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="636.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="636.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(660.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="660.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="660.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(684.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="684.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="684.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(708.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="708.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="708.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(732.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="732.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="732.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(756.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="756.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="756.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(780.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="780.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="780.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(804.0 880.0) scale(1.5)" opacity="1"/>
-<rect x="804.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="804.0" y="880.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(60.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="60.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(84.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="84.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(108.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="108.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(132.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="132.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(156.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="156.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(180.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="180.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(204.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="204.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(228.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="228.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(252.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="252.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(276.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="276.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(300.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="300.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(324.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="324.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(348.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="348.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(372.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="372.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(396.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="396.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(420.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="420.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(444.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="444.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(468.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="468.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(492.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="492.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(516.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="516.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(540.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="540.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(564.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="564.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(588.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="588.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(612.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="612.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(636.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="636.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(660.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="660.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(684.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="684.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(708.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="708.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(732.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="732.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(756.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="756.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(780.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="780.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(804.0 952.0) scale(1.5)" opacity="1"/>
-<rect x="804.0" y="952.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="60.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="84.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="108.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="132.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="156.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="180.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="204.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="228.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="252.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="276.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="300.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="324.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="348.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="372.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="396.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="420.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="444.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="468.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="492.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="516.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="540.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="564.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="588.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="612.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="636.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="660.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="684.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="708.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="732.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="756.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="780.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="804.0" y="880.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="60.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="84.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="108.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="132.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="156.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="180.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="204.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="228.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="252.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="276.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="300.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="324.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="348.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="372.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="396.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="420.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="444.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="468.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="492.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="516.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="540.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="564.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="588.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="612.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="636.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="660.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="684.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="708.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="732.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="756.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="780.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="804.0" y="952.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
 <line x1="72.0" y1="904.0" x2="72.0" y2="952.0" stroke="#16a34a" stroke-width="1.4" stroke-linecap="round"/>
 <line x1="96.0" y1="904.0" x2="96.0" y2="952.0" stroke="#16a34a" stroke-width="1.4" stroke-linecap="round"/>
 <line x1="120.0" y1="904.0" x2="120.0" y2="952.0" stroke="#16a34a" stroke-width="1.4" stroke-linecap="round"/>
@@ -982,166 +783,70 @@
 <text x="844.0" y="969.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">memory</text>
 <text x="60.0" y="872.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#16a34a" text-anchor="start">good: lane i reads address i</text>
 <text x="844.0" y="926.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="bold" fill="#16a34a" text-anchor="start">1 wide transaction</text>
-<use href="#tx-stone" transform="translate(60.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="60.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="60.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(84.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="84.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="84.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(108.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="108.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="108.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(132.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="132.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="132.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(156.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="156.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="156.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(180.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="180.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="180.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(204.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="204.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="204.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(228.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="228.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="228.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(252.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="252.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="252.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(276.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="276.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="276.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(300.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="300.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="300.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(324.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="324.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="324.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(348.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="348.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="348.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(372.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="372.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="372.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(396.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="396.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="396.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(420.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="420.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="420.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(444.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="444.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="444.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(468.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="468.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="468.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(492.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="492.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="492.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(516.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="516.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="516.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(540.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="540.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="540.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(564.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="564.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="564.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(588.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="588.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="588.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(612.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="612.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="612.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(636.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="636.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="636.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(660.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="660.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="660.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(684.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="684.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="684.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(708.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="708.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="708.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(732.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="732.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="732.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(756.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="756.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="756.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(780.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="780.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="780.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-stone" transform="translate(804.0 1030.0) scale(1.5)" opacity="1"/>
-<rect x="804.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<rect x="804.0" y="1030.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(60.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="60.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(84.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="84.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(108.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="108.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(132.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="132.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(156.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="156.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(180.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="180.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(204.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="204.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(228.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="228.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(252.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="252.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(276.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="276.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(300.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="300.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(324.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="324.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(348.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="348.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(372.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="372.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(396.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="396.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(420.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="420.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(444.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="444.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(468.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="468.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(492.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="492.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(516.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="516.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(540.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="540.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(564.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="564.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(588.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="588.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(612.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="612.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(636.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="636.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(660.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="660.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(684.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="684.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(708.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="708.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(732.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="732.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(756.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="756.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(780.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="780.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
-<use href="#tx-planks_oak" transform="translate(804.0 1102.0) scale(1.5)" opacity="1"/>
-<rect x="804.0" y="1102.0" width="24.0" height="24.0" fill="none" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="60.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="84.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="108.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="132.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="156.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="180.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="204.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="228.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="252.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="276.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="300.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="324.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="348.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="372.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="396.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="420.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="444.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="468.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="492.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="516.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="540.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="564.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="588.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="612.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="636.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="660.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="684.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="708.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="732.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="756.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="780.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="804.0" y="1030.0" width="24.0" height="24.0" fill="#16a34a" stroke="#ffffff" stroke-width="1" opacity="1"/>
+<rect x="60.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="84.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="108.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="132.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="156.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="180.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="204.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="228.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="252.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="276.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="300.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="324.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="348.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="372.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="396.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="420.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="444.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="468.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="492.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="516.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="540.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="564.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="588.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="612.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="636.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="660.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="684.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="708.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="732.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="756.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="780.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
+<rect x="804.0" y="1102.0" width="24.0" height="24.0" fill="#475569" stroke="#64748b" stroke-width="1" opacity="1"/>
 <line x1="72.0" y1="1054.0" x2="72.0" y2="1102.0" stroke="#f87171" stroke-width="1.4" stroke-linecap="round"/>
 <line x1="96.0" y1="1054.0" x2="192.0" y2="1102.0" stroke="#f87171" stroke-width="1.4" stroke-linecap="round"/>
 <line x1="120.0" y1="1054.0" x2="312.0" y2="1102.0" stroke="#f87171" stroke-width="1.4" stroke-linecap="round"/>
