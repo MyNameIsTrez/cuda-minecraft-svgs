@@ -453,29 +453,29 @@ def fig_sm():
         body.append(text(bx + bw - 16, by + 30, "MC: one worker", 14, MUTED, "end"))
         body.append(text(bx + 16, by + 62, "resident blocks (occupancy)", 14, MUTED))
         for k, b in enumerate((r1, r2)):
-            mc = Iso(6, bx + 16 + k * 134 + 67, by + 98)
+            mc = Iso(12, bx + 16 + k * 134 + 67, by + 125)
             body += ghost_back(mc, 0, 0, 0, 4, 4, 4, "#dbeafe", 0, BLUE)
             body += chunk_voxels(mc, b % GX, b // GX % GY, b // (GX * GY))
+            for pw in range(4):                         # this block's 4 warps: figure 1's two strips each, on the front face
+                col = GREEN if (k * 4 + pw) in RUNNING[n] else WAIT
+                for st in (0, 1):
+                    y0 = 0.3 + pw * 0.9 + st * 0.27
+                    body.append(mc.poly([(0, y0, 4), (4, y0, 4), (4, y0 + 0.22, 4), (0, y0 + 0.22, 4)], col, "none", 0, 1))
             body += ghost_front(mc, 0, 0, 0, 4, 4, 4, "#bfdbfe", 0, BLUE, 2)
-            body.append(text(bx + 16 + k * 134 + 93, by + 104, f"b{b}", 17, BLUE, "start", "bold", MONO))
+            body.append(text(bx + 16 + k * 134 + 67 + 46, by + 130, f"b{b}", 17, BLUE, "start", "bold", MONO))
         for k, b in enumerate((r1, r2)):               # the SM's shared memory, one slice per resident block
             mx = bx + 16 + k * 134 + 8                  # centred under the block's cube; the pair is centred in the SM box
-            body.append(rr(mx, by + 142, 118, 26, BLUE, "none", 0, 4, 0.2))
-            body.append(rr(mx, by + 142, 118, 26, "none", BLUE, 1.5, 4))
-            body.append(text(mx + 59, by + 160, f"shared mem, b{b}", 13, INK, "middle"))
-        body.append(rr(bx + 16, by + 176, bw - 32, 26, ORANGE, "none", 0, 4, 0.2))      # the register file,
+            body.append(rr(mx, by + 186, 118, 26, BLUE, "none", 0, 4, 0.2))
+            body.append(rr(mx, by + 186, 118, 26, "none", BLUE, 1.5, 4))
+            body.append(text(mx + 59, by + 204, f"shared mem, b{b}", 13, INK, "middle"))
+        body.append(rr(bx + 16, by + 220, bw - 32, 26, ORANGE, "none", 0, 4, 0.2))      # the register file,
         for i in range(1, 32):                                                            # one slice per thread
             sx_ = bx + 16 + i * (bw - 32) / 32
-            body.append(line(sx_, by + 176, sx_, by + 202, ORANGE, 1, cap="butt"))
-        body.append(rr(bx + 16, by + 176, bw - 32, 26, "none", ORANGE, 1.5, 4))
-        body.append(text(bx + bw / 2, by + 194, "register file: a slice per thread", 13, INK, "middle", halo=True))
-        for k in range(8):                              # 8 warps, 4 per resident block, each as figure 1's two strips
-            col = GREEN if k in RUNNING[n] else WAIT
-            wx_ = bx + 16 + (k // 4) * 134 + 8 + 3 + (k % 4) * 29
-            body.append(rr(wx_, by + 218, 25, 9, col, "none", 0, 2))
-            body.append(rr(wx_, by + 229, 25, 9, col, "none", 0, 2))
-        body.append(text(bx + 16, by + 262, "green = running, gray = waiting on memory;", 13, MUTED))
-        body.append(text(bx + 16, by + 278, "the SM runs a ready warp", 13, MUTED))
+            body.append(line(sx_, by + 220, sx_, by + 246, ORANGE, 1, cap="butt"))
+        body.append(rr(bx + 16, by + 220, bw - 32, 26, "none", ORANGE, 1.5, 4))
+        body.append(text(bx + bw / 2, by + 238, "register file: a slice per thread", 13, INK, "middle", halo=True))
+        body.append(text(bx + 16, by + 266, "green = running, gray = waiting on memory;", 13, MUTED))
+        body.append(text(bx + 16, by + 282, "the SM runs a ready warp", 13, MUTED))
 
     # legend
     body.append(line(40, 580, 560, 580, "#d1d5db", 1))
