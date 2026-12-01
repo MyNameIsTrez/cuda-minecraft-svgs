@@ -809,7 +809,6 @@ def fig_warp_behaviour():
         for i in range(N16):
             lx, ly = z.p(i + 0.5, yy + 0.5, 1)
             body.append(text(lx, ly + 4, str(i + 16 * (yy - Y0)), 10, "#ffffff", "middle", "bold", MONO))
-    body += ghost_front(z, 0, 0, 0, N16, N16, N16, "#bfdbfe", 0, BLUE, 2)
     src = z.p(4.5, Y0 + 0.5, 1)                        # lane 4 supplies its v; lanes 11 and 18 receive it
     for dst_lane in (11, 18):
         dx_, dy_ = lanes[dst_lane]
@@ -827,6 +826,7 @@ def fig_warp_behaviour():
         body.append(f'<path d="M {src[0]:.1f} {src[1]:.1f} Q {cx_:.1f} {cy_:.1f} {p1[0]:.1f} {p1[1]:.1f}" '
                     f'fill="none" stroke="{ORANGE}" stroke-width="2.5"/>')
         body += arrow(qx_, qy_, p1[0], p1[1], ORANGE, 2.5)
+    body += ghost_front(z, 0, 0, 0, N16, N16, N16, "#bfdbfe", 0, BLUE, 2)
 
     tx = 640
     body.append(text(tx, 150, "Lockstep", 18, GREEN, weight="bold"))
