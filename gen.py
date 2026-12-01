@@ -444,6 +444,7 @@ def fig_sm():
 
     # SMs
     boxes = [(640, 110), (980, 110), (640, 440), (980, 440)]
+    RUNNING = [{0, 1}, {3}, {1, 4, 6}, {2, 5}]          # which of each SM's 8 warps run now: 1 to 3, varies
     res = [(2, 5), (0, 7), (3, 4), (1, 6)]              # the two resident blocks per SM: any assignment is valid
     for n, ((bx, by), (r1, r2)) in enumerate(zip(boxes, res)):
         bw, bh = 300, 290
@@ -469,7 +470,7 @@ def fig_sm():
         body.append(rr(bx + 16, by + 176, bw - 32, 26, "none", ORANGE, 1.5, 4))
         body.append(text(bx + bw / 2, by + 194, "register file: a slice per thread", 13, INK, "middle", halo=True))
         for k in range(8):
-            run = k in (0, 1)
+            run = k in RUNNING[n]
             body.append(rr(bx + 16 + k * 34, by + 218, 28, 22, GREEN if run else WAIT, "none", 0, 3))
         body.append(text(bx + 16, by + 262, "squares = warps: green = running, gray =", 13, MUTED))
         body.append(text(bx + 16, by + 278, "waiting on memory; SM runs a ready one", 13, MUTED))
