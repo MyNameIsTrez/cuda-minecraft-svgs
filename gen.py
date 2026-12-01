@@ -990,7 +990,8 @@ def fig_world():
     grey = ("#e5e7eb", "#d1d5db", "#bfc3c9")
     hot = ("#93c5fd", "#60a5fa", "#3b82f6")
     t4 = Iso(13, w.ox, w.oy)                       # one tile = 4 blocks = a quarter subchunk
-    grid = grid_overlay(t4, GX, GY, GZ)
+    grid = grid_overlay(t4, GX, GY, GZ,
+                        solid=lambda x, y, z: 0 <= x < 4 * GX and 0 <= z < 4 * GZ and 0 <= y < tile_height(x, z))
     body += ghost_back(w, HX, HY, HZ, 1, 1, 1, "#dbeafe", 0.22, BLUE)
     body += terrain_voxels(t4, 4 * GX, 4 * GZ, tile_height, 1, overlay=grid)
     body += ghost_front(w, HX, HY, HZ, 1, 1, 1, "#bfdbfe", 0.16, BLUE, 2.5)
