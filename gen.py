@@ -392,7 +392,7 @@ def arrow(x1, y1, x2, y2, stroke, sw=2):
 # 04: the GPU as a thread pool: grid queue, block scheduler, SMs
 # --------------------------------------------------------------------------
 def fig_sm():
-    W, H = 1320, 800
+    W, H = 1320, 815
     body = [text(40, 48, "Streaming multiprocessors: the worker pool", 28, INK, weight="bold"),
             text(40, 76, "A GPU is many SMs. The grid is a queue of blocks, and a scheduler hands them out.", 17, MUTED)]
 
@@ -403,7 +403,7 @@ def fig_sm():
     GX, GY, GZ = 4, 2, 3                   # the same gridDim as figure 1, with the same terrain
     ids = lambda x, y, z: x + y * GX + z * GX * GY      # linear block id: x fastest, then y, then z
     DONE = 8                               # blocks 0..7 (the z = 0 slab) are already on SMs
-    q = Iso(11, 162, 230)
+    q = Iso(14, 186, 250)
     dim = lambda x, y, z: ("#000000", 0.55) if ids(x // 4, y // 4, z // 4) < DONE else None
     body += terrain_voxels(q, 4 * GX, 4 * GZ, tile_height, 1, tint_of=dim,
                            overlay=grid_overlay(q, GX, GY, GZ, hot=lambda c: ids(*c) >= DONE))
@@ -418,42 +418,42 @@ def fig_sm():
                     px, py = q.p(4 * GX, 4 * (y_ + 0.5), 4 * (z_ + 0.5))
                 else:
                     continue                # inside the grid, hidden behind other blocks
-                body.append(text(px, py + 4, f"b{ids(x_, y_, z_)}", 11, "#ffffff", "middle", "bold", MONO, halo=True))
-    body.append(text(qx, qy + 262, "gridDim = (4, 2, 3), the same grid as figure 1", 14, MUTED))
-    body.append(text(qx, qy + 282, "dark = already handed to an SM (b0..b7)", 14, MUTED))
-    body.append(text(qx, qy + 302, "blue edges = still waiting (b8..b23)", 14, MUTED))
-    body.append(text(qx, qy + 322, "which SM gets which block is not specified", 14, MUTED))
+                body.append(text(px, py + 4, f"b{ids(x_, y_, z_)}", 13, "#ffffff", "middle", "bold", MONO, halo=True))
+    body.append(text(qx, qy + 330, "gridDim = (4, 2, 3), the same grid as figure 1", 14, MUTED))
+    body.append(text(qx, qy + 350, "dark = already handed to an SM (b0..b7)", 14, MUTED))
+    body.append(text(qx, qy + 370, "blue edges = still waiting (b8..b23)", 14, MUTED))
+    body.append(text(qx, qy + 390, "which SM gets which block is not specified", 14, MUTED))
 
     # scheduler
-    sx, sy, sw_, sh = 380, 215, 170, 150
+    sx, sy, sw_, sh = 430, 225, 170, 150
     body.append(rr(sx, sy, sw_, sh, "#f3f4f6", INK, 2, 12))
     body.append(text(sx + sw_ / 2, sy + 40, "Block scheduler", 18, INK, "middle", "bold"))
     body.append(text(sx + sw_ / 2, sy + 64, "MC: the pool's", 15, MUTED, "middle"))
     body.append(text(sx + sw_ / 2, sy + 83, "dispatcher", 15, MUTED, "middle"))
     body.append(text(sx + sw_ / 2, sy + 112, "next block goes to", 14, INK, "middle"))
     body.append(text(sx + sw_ / 2, sy + 130, "any SM with room", 14, INK, "middle"))
-    body += arrow(328, 285, sx - 4, 285, INK)
+    body += arrow(390, 300, sx - 4, 300, INK)
     # bus from the scheduler through the gap between the SM rows
-    bus_y, bus_x = 420, 600
+    bus_y, bus_x = 450, 625
     body.append(line(sx + sw_, sy + sh / 2, bus_x, sy + sh / 2, "#9ca3af", 1.5))
     body.append(line(bus_x, sy + sh / 2, bus_x, bus_y, "#9ca3af", 1.5))
-    body.append(line(bus_x, bus_y, 1130, bus_y, "#9ca3af", 1.5))
-    for cx_ in (790, 1130):
-        body += arrow(cx_, bus_y, cx_, 400 + 2, "#9ca3af", 1.5)
-        body += arrow(cx_, bus_y, cx_, 440 - 2, "#9ca3af", 1.5)
+    body.append(line(bus_x, bus_y, 1140, bus_y, "#9ca3af", 1.5))
+    for cx_ in (805, 1140):
+        body += arrow(cx_, bus_y, cx_, 425 + 2, "#9ca3af", 1.5)
+        body += arrow(cx_, bus_y, cx_, 475 - 2, "#9ca3af", 1.5)
 
     # SMs
-    boxes = [(640, 110), (980, 110), (640, 440), (980, 440)]
+    boxes = [(650, 110), (985, 110), (650, 475), (985, 475)]
     RUNNING = [{1}, {2}, {0, 3}, {1, 2}]               # running warps per SM (index = block * 2 + layer pair): never a whole block
     res = [(2, 5), (0, 7), (3, 4), (1, 6)]              # the two resident blocks per SM: any assignment is valid
     for n, ((bx, by), (r1, r2)) in enumerate(zip(boxes, res)):
-        bw, bh = 300, 290
+        bw, bh = 310, 315
         body.append(rr(bx, by, bw, bh, "#111a2e", INK, 2, 14))
         body.append(text(bx + 16, by + 30, f"SM {n}", 19, INK, weight="bold"))
         body.append(text(bx + bw - 16, by + 30, "MC: one worker", 14, MUTED, "end"))
         body.append(text(bx + 16, by + 62, "resident blocks (occupancy)", 14, MUTED))
         for k, b in enumerate((r1, r2)):
-            mc = Iso(12, bx + 16 + k * 134 + 67, by + 125)
+            mc = Iso(13, bx + 16 + k * 139 + 69, by + 128)
             body += ghost_back(mc, 0, 0, 0, 4, 4, 4, "#dbeafe", 0, BLUE)
             body += chunk_voxels(mc, b % GX, b // GX % GY, b // (GX * GY))
             # a mini-block stands for 4 blocks, so a 4 x 1 x 4 layer is a 16-block strip and two layers are one warp:
@@ -467,21 +467,21 @@ def fig_sm():
                 for j in range(4):
                     body.append(mc.poly([(i, 4, j), (i + 1, 4, j), (i + 1, 4, j + 1), (i, 4, j + 1)], wcol(3), wcol(3), 1.3, 0.4))
             body += ghost_front(mc, 0, 0, 0, 4, 4, 4, "#bfdbfe", 0, BLUE, 2)
-            body.append(text(bx + 16 + k * 134 + 67 + 46, by + 130, f"b{b}", 17, BLUE, "start", "bold", MONO))
+            body.append(text(bx + 16 + k * 139 + 69 + 48, by + 133, f"b{b}", 17, BLUE, "start", "bold", MONO))
         for k, b in enumerate((r1, r2)):               # the SM's shared memory, one slice per resident block
-            mx = bx + 16 + k * 134 + 8                  # centred under the block's cube; the pair is centred in the SM box
-            body.append(rr(mx, by + 186, 118, 26, BLUE, "none", 0, 4, 0.2))
-            body.append(rr(mx, by + 186, 118, 26, "none", BLUE, 1.5, 4))
-            body.append(text(mx + 59, by + 204, f"shared mem, b{b}", 13, INK, "middle"))
+            mx = bx + 16 + k * 139 + 5                  # centred under the block's cube; the pair is centred in the SM box
+            body.append(rr(mx, by + 198, 129, 26, BLUE, "none", 0, 4, 0.2))
+            body.append(rr(mx, by + 198, 129, 26, "none", BLUE, 1.5, 4))
+            body.append(text(mx + 64.5, by + 216, f"shared mem, b{b}", 13, INK, "middle"))
         for k, b in enumerate((r1, r2)):               # the SM's register file: one pool, a private part per resident block
-            mx = bx + 16 + k * 134 + 8
-            body.append(rr(mx, by + 220, 118, 26, ORANGE, "none", 0, 4, 0.2))
+            mx = bx + 16 + k * 139 + 5
+            body.append(rr(mx, by + 232, 129, 26, ORANGE, "none", 0, 4, 0.2))
             for i in range(1, 16):                                                    # one slice per thread
-                body.append(line(mx + i * 118 / 16, by + 220, mx + i * 118 / 16, by + 246, ORANGE, 1, cap="butt"))
-            body.append(rr(mx, by + 220, 118, 26, "none", ORANGE, 1.5, 4))
-            body.append(text(mx + 59, by + 238, f"registers, b{b}", 13, INK, "middle", halo=True))
-        body.append(text(bx + 16, by + 266, "green = running, gray = waiting on memory;", 13, MUTED))
-        body.append(text(bx + 16, by + 282, "the SM runs a ready warp", 13, MUTED))
+                body.append(line(mx + i * 129 / 16, by + 232, mx + i * 129 / 16, by + 258, ORANGE, 1, cap="butt"))
+            body.append(rr(mx, by + 232, 129, 26, "none", ORANGE, 1.5, 4))
+            body.append(text(mx + 64.5, by + 250, f"registers, b{b}", 13, INK, "middle", halo=True))
+        body.append(text(bx + 16, by + 284, "green = running, gray = waiting on memory;", 13, MUTED))
+        body.append(text(bx + 16, by + 300, "the SM runs a ready warp", 13, MUTED))
 
     # legend
     body.append(line(40, 580, 560, 580, "#d1d5db", 1))
