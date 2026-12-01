@@ -821,7 +821,6 @@ def fig_warp_behaviour():
     body.append(text(tx, 378, "__shfl_sync(mask, v, 20): lane 5 reads lane 20's v", 15, INK, family=MONO))
     body.append(text(tx, 402, "straight from its register, no memory involved.", 15, INK))
     body.append(text(tx, 422, "MC: a block reading its neighbour in the next strip.", 15, INK))
-    body.append(line(cx_ - 20, cy_ + 8, tx - 12, 372, ORANGE, 1.3, "5 4"))
 
     def strip(y, fills, numbers=True, stroke="#ffffff", op=None):
         out = []

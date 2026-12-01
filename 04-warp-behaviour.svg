@@ -452,7 +452,6 @@
 <text x="470.0" y="378.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">__shfl_sync(mask, v, 20): lane 5 reads lane 20's v</text>
 <text x="470.0" y="402.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">straight from its register, no memory involved.</text>
 <text x="470.0" y="422.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">MC: a block reading its neighbour in the next strip.</text>
-<line x1="207.3" y1="297.0" x2="458.0" y2="372.0" stroke="#ea580c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
 <text x="40.0" y="610.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#16a34a" text-anchor="start">3. Divergence:  if (block == STONE) A(); else B();</text>
 <use href="#tx-stone" transform="translate(60.0 640.0) scale(1.5)" opacity="1"/>
 <rect x="60.0" y="640.0" width="24.0" height="24.0" fill="none" stroke="#ffffff" stroke-width="1" opacity="1"/>
