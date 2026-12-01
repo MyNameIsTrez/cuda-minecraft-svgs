@@ -887,19 +887,19 @@ def fig_warp_behaviour():
 
     # ---- 4 coalescing
     y = 880 + SH
-    body.append(text(40, y - 36, "Coalescing: neighbouring lanes should touch neighbouring memory", 20, GREEN, weight="bold"))
-    for k, (label, good) in enumerate((("good: lane i reads address i", True), ("bad: lane i reads address 5*i % 32", False))):
+    body.append(text(40, y - 36, "Coalescing: a warp should touch as few memory lines as possible", 20, GREEN, weight="bold"))
+    for k, (label, good) in enumerate((("good: lane i reads address (i + 1) % 32", True), ("bad: lane i reads address 32 * i", False))):
         yy = y + k * 150
         body += strip(yy, [GREEN] * N, numbers=False)
         body += strip(yy + 72, [MEM_FILL] * N, numbers=False, stroke="#9ca3af")
         for i in range(N):
-            j = i if good else (i * 5) % N
+            j = (i + 1) % N if good else i              # good: a shuffle of one line; bad: lane i in its own line
             body.append(line(x0 + i * c + c / 2, yy + c, x0 + j * c + c / 2, yy + 72,
                              "#16a34a" if good else "#dc2626", 1.4))
         body.append(text(side, yy + 17, "lanes", 14, MUTED))
-        body.append(text(side, yy + 72 + 17, "memory", 14, MUTED))
+        body.append(text(side, yy + 72 + 17, "one 128-byte line, 32 words" if good else "32 cells = 32 different 128-byte lines", 14, MUTED))
         body.append(text(x0, yy - 8, label, 15, GREEN if good else "#dc2626", weight="bold", family=MONO))
-        body.append(text(side, yy + 46, "1 wide transaction" if good else "many transactions", 14,
+        body.append(text(side, yy + 46, "1 transaction: the order does not matter" if good else "32 transactions: one per line", 14,
                          GREEN if good else "#dc2626", weight="bold"))
     return svg(W, H, body, "Warp lockstep and shuffle in a translucent subchunk, plus divergence and coalescing")
 
