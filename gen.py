@@ -499,7 +499,10 @@ def fig_order():
         body += c.block(tx0, 1.4, 1.7, "grass_top", "grass_side", size=0.8)
         body.append(c.outline(tx0, 1.4, 1.7, 0.8, ORANGE, 1.6))
     body += c.creeper(0.6 + 3 * 1.05 + 0.4, 2.2, 2.1, 0.8)
-    body.append(c.poly([(7, 0.7, 0), (7, ny, 0), (7, ny, nz), (7, 0.7, nz)], "#9ca3af", INK, 2, 0.35, "7 5"))   # starts at the floor: below it the plane is inside the planks
+    # the sync plane stands on the planks: fill above the floor, dashed outline without its bottom edge
+    body.append(c.poly([(7, 0.7, 0), (7, ny, 0), (7, ny, nz), (7, 0.7, nz)], "#9ca3af", "none", 0, 0.35))
+    for a_, b_ in (((7, 0.7, 0), (7, ny, 0)), ((7, ny, 0), (7, ny, nz)), ((7, ny, nz), (7, 0.7, nz))):
+        body.append(c.line(a_, b_, INK, 2, "7 5"))
     body += ghost_front(c, 0, 0, 0, nx, ny, nz, "#bfdbfe", 0, BLUE)
     for (px_, py_), (lx, ly), lab, sub in (
             (c.p(3.5, 2.2, 1.7), (330, 170), "threads t0, t1, ...", "MC: workers inside the subchunk"),
