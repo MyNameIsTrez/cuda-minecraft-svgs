@@ -642,7 +642,7 @@ def xray_strips(iso, N, y0):
                                     GREEN, "#4ade80", 0.8, 0.42))
         out.append(iso.poly([(N, yy, 0), (N, yy, 1), (N, yy + 1, 1), (N, yy + 1, 0)],
                             GREEN, "#4ade80", 0.8, 0.42))
-    out.append(iso.poly([(0, y0, 1), (N, y0, 1), (N, y0 + 2, 1), (0, y0 + 2, 1)], "none", "#4ade80", 1.8))
+    out.append(iso.poly([(0, y0, 1), (N, y0, 1), (N, y0 + 2, 1), (0, y0 + 2, 1)], "none", "#4ade80", 0.8))
     return out
 
 
