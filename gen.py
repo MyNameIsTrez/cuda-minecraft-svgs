@@ -40,6 +40,7 @@ def darken(markup):
 TEXDIR = OUT / "textures"
 _TEX = {}      # name -> (w, h, base64 png), filled as figures use textures
 _CLIPS = {}    # (name, region) -> clipPath id
+_MEAN = {}     # texture id -> mean colour, for the seam underlay
 
 
 def _tex(name):
@@ -47,7 +48,14 @@ def _tex(name):
         data = (TEXDIR / f"{name}.png").read_bytes()
         w, h = struct.unpack(">II", data[16:24])
         _TEX[name] = (w, h, base64.b64encode(data).decode())
+        from PIL import Image
+        _MEAN_set(name, Image.open(TEXDIR / f"{name}.png"))
     return _TEX[name]
+
+
+def _MEAN_set(vid, im):
+    px = [q for q in im.convert("RGBA").getdata() if q[3] > 0]
+    _MEAN[vid] = "#%02x%02x%02x" % tuple(round(sum(q[i] for q in px) / len(px)) for i in range(3))
 
 
 def _variant(name, shade, tint, tint_op):
@@ -73,6 +81,7 @@ def _variant(name, shade, tint, tint_op):
         buf = io.BytesIO()
         im.save(buf, "PNG")
         _TEX[vid] = (im.width, im.height, base64.b64encode(buf.getvalue()).decode())
+        _MEAN_set(vid, im)
     return vid
 
 
@@ -216,13 +225,14 @@ class Iso:
         if region and region != (0, 0, w, h):
             cid = _CLIPS.setdefault((tex, region), f"cl{len(_CLIPS)}")
             clip = f' clip-path="url(#{cid})"'
-        # grow the face about its centre by ~0.5 px per side so neighbours overlap, leaving no background seam
-        L = max(math.hypot(U[0] - O[0], U[1] - O[1]), math.hypot(V[0] - O[0], V[1] - O[1]), 1e-6)
-        g = 1 + 1.0 / L
-        cx_, cy_ = (U[0] + V[0]) / 2, (U[1] + V[1]) / 2
-        a, b, c, d = a * g, b * g, c * g, d * g
-        e, f = e * g + (1 - g) * cx_, f * g + (1 - g) * cy_
-        out = [f'<use href="#tx-{tex}" transform="matrix({a:.4f} {b:.4f} {c:.4f} {d:.4f} {e:.2f} {f:.2f})"{clip}/>']
+        # a flat underlay in the face's mean colour, stroked 1 px, fills any antialiasing seam between
+        # neighbouring faces without changing the face's own shape
+        mc = _MEAN[tex]
+        corners0 = [o, tuple(o[i] + u[i] for i in range(3)),
+                    tuple(o[i] + u[i] + v[i] for i in range(3)), tuple(o[i] + v[i] for i in range(3))]
+        pts = " ".join("%.2f,%.2f" % self.p(*q) for q in corners0)
+        out = [f'<polygon points="{pts}" fill="{mc}" stroke="{mc}" stroke-width="1" stroke-linejoin="round"/>',
+               f'<use href="#tx-{tex}" transform="matrix({a:.4f} {b:.4f} {c:.4f} {d:.4f} {e:.2f} {f:.2f})"{clip}/>']
         corners = [o, tuple(o[i] + u[i] for i in range(3)),
                    tuple(o[i] + u[i] + v[i] for i in range(3)), tuple(o[i] + v[i] for i in range(3))]
         # crispEdges: neighbouring translucent overlays then meet exactly. With antialiasing each covers ~half
