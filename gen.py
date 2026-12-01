@@ -492,7 +492,7 @@ def fig_order():
     body.append(text(40, 130, "Inside one block (MC subchunk)", 20, BLUE, weight="bold"))
     c = Iso(18, 135, 245)
     nx, ny, nz = 8, 4, 4
-    body += ghost_back(c, 0, 0, 0, nx, ny, nz, "#dbeafe", 0.3, BLUE)
+    body += ghost_back(c, 0, 0, 0, nx, ny, nz, "#dbeafe", 0, BLUE)
     body += c.slab(0, 0, 0, nx, 0.7, nz, "planks_oak")
     for i in range(6):
         tx0 = 0.6 + i * 1.05
@@ -500,7 +500,7 @@ def fig_order():
         body.append(c.outline(tx0, 1.4, 1.7, 0.8, ORANGE, 1.6))
     body += c.creeper(0.6 + 3 * 1.05 + 0.4, 2.2, 2.1, 0.8)
     body.append(c.poly([(7, 0, 0), (7, ny, 0), (7, ny, nz), (7, 0, nz)], "#9ca3af", INK, 2, 0.35, "7 5"))
-    body += ghost_front(c, 0, 0, 0, nx, ny, nz, "#bfdbfe", 0.18, BLUE)
+    body += ghost_front(c, 0, 0, 0, nx, ny, nz, "#bfdbfe", 0, BLUE)
     for (px_, py_), (lx, ly), lab, sub in (
             (c.p(3.5, 2.2, 1.7), (330, 170), "threads t0, t1, ...", "MC: workers inside the subchunk"),
             (c.p(7, 3.2, 2), (330, 232), "__syncthreads()", "a barrier: everyone waits at this plane"),
