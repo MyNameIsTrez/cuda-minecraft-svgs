@@ -285,7 +285,8 @@ class Iso:
 # --------------------------------------------------------------------------
 def fig_1d():
     W, H = 1000, 470
-    cw, x0, y0, ch = 14, 52, 196, 28
+    cw, x0, y0, ch = 14, 52, 196, 42
+    DIPS = set(range(8, 14)) | set(range(21, 24)) | set(range(41, 45)) | set(range(55, 60))   # columns one lower
     nchunks, per = 4, 16
     BI, TI = 2, 5
     tid = BI * per + TI
@@ -309,19 +310,26 @@ def fig_1d():
         if hot:
             body.append(text(cx, y0 - 34, "(MC subchunk)", 13, BLUE, "middle"))
 
-    # cells
+    # cells: three rows of ground, with a few stretches where the grass sits one block lower
+    def column(i):
+        rows = (("grass_side", "dirt", "dirt") if i not in DIPS else (None, "grass_side", "dirt"))
+        for r, tex in enumerate(rows):
+            if tex:
+                yield r, tex
+
     for i in range(nchunks * per):
         c = i // per
-        body.append(tile("grass_side", x0 + i * cw, y0, cw))
-        body.append(tile("dirt", x0 + i * cw, y0 + cw, cw))
-        body.append(rect(x0 + i * cw, y0, cw, ch, "#000000", "none", 0).replace("/>", ' fill-opacity="0.3"/>')
-                    if c != BI else rect(x0 + i * cw, y0, cw, ch, BLUE, "none", 0).replace("/>", ' fill-opacity="0.22"/>'))
-        body.append(rect(x0 + i * cw, y0, cw, ch, "none", "#000000", 0.5).replace("/>", ' stroke-opacity="0.35"/>'))
+        for r, tex in column(i):
+            body.append(tile(tex, x0 + i * cw, y0 + r * cw, cw))
+            body.append(rect(x0 + i * cw, y0 + r * cw, cw, cw, "#000000", "none", 0).replace("/>", ' fill-opacity="0.3"/>')
+                        if c != BI else rect(x0 + i * cw, y0 + r * cw, cw, cw, BLUE, "none", 0).replace("/>", ' fill-opacity="0.22"/>'))
+            body.append(rect(x0 + i * cw, y0 + r * cw, cw, cw, "none", "#000000", 0.5).replace("/>", ' stroke-opacity="0.35"/>'))
     for c in range(nchunks + 1):
         body.append(line(x0 + c * per * cw, y0 - 6, x0 + c * per * cw, y0 + ch + 6, BLUE, 2.5, cap="butt"))
-    body.append(tile("grass_side", x0 + tid * cw, y0, cw))
-    body.append(tile("dirt", x0 + tid * cw, y0 + cw, cw))
-    body.append(rect(x0 + tid * cw, y0, cw, ch, "none", ORANGE, 3))
+    assert tid not in DIPS
+    for r, tex in column(tid):
+        body.append(tile(tex, x0 + tid * cw, y0 + r * cw, cw))
+    body.append(rect(x0 + tid * cw, y0, cw, cw, "none", ORANGE, 3))
     body += creeper_front(x0 + (tid + 0.5) * cw, y0, cw / 16)
 
     # global index ruler (every 8)
@@ -729,7 +737,7 @@ STRIP1 = ("#86efac", "#22c55e", "#16a34a")     # warp 0, lanes 16..31 (threadIdx
 
 def warp_cube(iso, N=16, lane_lines=True):
     """Translucent subchunk with the z = 0 slice split into warps; warp 0 as two strips."""
-    out = ghost_back(iso, 0, 0, 0, N, N, N, "#dbeafe", 0.3, BLUE)
+    out = ghost_back(iso, 0, 0, 0, N, N, N, "#dbeafe", 0, BLUE)
     for k in range(N // 2):
         if k == 0:
             for yy in (0, 1):
@@ -770,7 +778,7 @@ def fig_warp_behaviour():
     body.append(z.outline(4, 1, 0, 1, ORANGE, 2))
     body.append(z.outline(5, 0, 0, 1, ORANGE, 2))
     body += z.creeper(4.5, 2, 0.5, 1)
-    body += ghost_front(z, 0, 0, 0, 16, 16, 16, "#bfdbfe", 0.16, BLUE, 2)
+    body += ghost_front(z, 0, 0, 0, 16, 16, 16, "#bfdbfe", 0, BLUE, 2)
     p0, p1 = z.p(4.5, 1.5, 1), z.p(5.5, 0.5, 1)
     cx_, cy_ = (p0[0] + p1[0]) / 2 - 46, (p0[1] + p1[1]) / 2 - 6
     t = 0.88
