@@ -814,7 +814,19 @@ def fig_warp_behaviour():
     for dst_lane in (11, 18):
         dx_, dy_ = lanes[dst_lane]
         p1 = z.p(dx_ + 0.5, dy_ + 0.5, 1)
-        body += arrow(src[0], src[1], p1[0], p1[1], ORANGE, 2)
+        mx_, my_ = (src[0] + p1[0]) / 2, (src[1] + p1[1]) / 2
+        ex_, ey_ = p1[0] - src[0], p1[1] - src[1]
+        nx_, ny_ = -ey_, ex_                                   # perpendicular; bow it upward on screen
+        if ny_ > 0:
+            nx_, ny_ = -nx_, -ny_
+        k_ = 0.45
+        cx_, cy_ = mx_ + nx_ * k_, my_ + ny_ * k_
+        t = 0.9
+        qx_ = (1 - t) ** 2 * src[0] + 2 * (1 - t) * t * cx_ + t * t * p1[0]
+        qy_ = (1 - t) ** 2 * src[1] + 2 * (1 - t) * t * cy_ + t * t * p1[1]
+        body.append(f'<path d="M {src[0]:.1f} {src[1]:.1f} Q {cx_:.1f} {cy_:.1f} {p1[0]:.1f} {p1[1]:.1f}" '
+                    f'fill="none" stroke="{ORANGE}" stroke-width="2.5"/>')
+        body += arrow(qx_, qy_, p1[0], p1[1], ORANGE, 2.5)
 
     tx = 640
     body.append(text(tx, 150, "Lockstep", 18, GREEN, weight="bold"))
