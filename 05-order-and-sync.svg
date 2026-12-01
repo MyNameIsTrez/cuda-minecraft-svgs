@@ -152,7 +152,7 @@
 <polygon points="244.1,295.4 244.1,236.0 181.8,272.0 181.8,331.4" fill="#64748b" fill-opacity="0.35" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <line x1="244.1" y1="295.4" x2="244.1" y2="236.0" stroke="#e5e7eb" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 5"/>
 <line x1="244.1" y1="236.0" x2="181.8" y2="272.0" stroke="#e5e7eb" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 5"/>
-<line x1="181.8" y1="272.0" x2="181.8" y2="331.4" stroke="#e5e7eb" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 5"/>
+<line x1="181.8" y1="272.0" x2="181.8" y2="344.0" stroke="#e5e7eb" stroke-width="2" stroke-linecap="butt" stroke-dasharray="7 5"/>
 <polygon points="72.6,281.0 197.4,353.0 197.4,281.0 72.6,209.0" fill="#bfdbfe" fill-opacity="0" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
 <polygon points="259.7,317.0 197.4,353.0 197.4,281.0 259.7,245.0" fill="#bfdbfe" fill-opacity="0" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
 <polygon points="135.0,173.0 259.7,245.0 197.4,281.0 72.6,209.0" fill="#bfdbfe" fill-opacity="0" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
