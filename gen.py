@@ -452,16 +452,16 @@ def fig_sm():
         body.append(text(bx + bw - 16, by + 30, "MC: one worker", 14, MUTED, "end"))
         body.append(text(bx + 16, by + 62, "resident blocks (occupancy)", 14, MUTED))
         for k, b in enumerate((r1, r2)):
-            mc = Iso(6, bx + 16 + k * 134 + 30, by + 98)
+            mc = Iso(6, bx + 16 + k * 134 + 60, by + 98)
             body += ghost_back(mc, 0, 0, 0, 4, 4, 4, "#dbeafe", 0, BLUE)
             body += chunk_voxels(mc, b % GX, b // GX % GY, b // (GX * GY))
             body += ghost_front(mc, 0, 0, 0, 4, 4, 4, "#bfdbfe", 0, BLUE, 2)
-            body.append(text(bx + 16 + k * 134 + 62, by + 104, f"b{b}", 17, BLUE, "start", "bold", MONO))
+            body.append(text(bx + 16 + k * 134 + 86, by + 104, f"b{b}", 17, BLUE, "start", "bold", MONO))
         for k, b in enumerate((r1, r2)):               # the SM's shared memory, one slice per resident block
-            mx = bx + 16 + k * 134
-            body.append(rr(mx, by + 142, 126, 26, BLUE, "none", 0, 4, 0.2))
-            body.append(rr(mx, by + 142, 126, 26, "none", BLUE, 1.5, 4))
-            body.append(text(mx + 63, by + 160, f"shared mem, b{b}", 13, INK, "middle"))
+            mx = bx + 16 + k * 134 + 1                  # centred under the block's cube (cube centre = mx + 59)
+            body.append(rr(mx, by + 142, 118, 26, BLUE, "none", 0, 4, 0.2))
+            body.append(rr(mx, by + 142, 118, 26, "none", BLUE, 1.5, 4))
+            body.append(text(mx + 59, by + 160, f"shared mem, b{b}", 13, INK, "middle"))
         body.append(rr(bx + 16, by + 176, bw - 32, 26, ORANGE, "none", 0, 4, 0.2))      # the register file,
         for i in range(1, 32):                                                            # one slice per thread
             sx_ = bx + 16 + i * (bw - 32) / 32
