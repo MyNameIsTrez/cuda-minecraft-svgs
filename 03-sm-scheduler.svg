@@ -11,26 +11,26 @@
 <text x="40.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="normal" fill="#9ca3af" text-anchor="start">A GPU is many SMs. The grid is a queue of blocks, and a scheduler hands them out.</text>
 <text x="40.0" y="120.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#60a5fa" text-anchor="start">CUDA grid</text>
 <text x="40.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="start">MC: the queue of chunk tasks</text>
-<line x1="137.5" y1="278.0" x2="137.5" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="137.5" y1="278.0" x2="149.6" y2="285.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="186.0" y1="194.0" x2="173.9" y2="201.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="186.0" y1="194.0" x2="198.1" y2="201.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="234.5" y1="278.0" x2="222.4" y2="285.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="234.5" y1="278.0" x2="234.5" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="137.5" y1="264.0" x2="137.5" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="149.6" y1="285.0" x2="161.8" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="173.9" y1="201.0" x2="161.8" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="198.1" y1="201.0" x2="210.2" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="222.4" y1="285.0" x2="210.2" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="234.5" y1="264.0" x2="234.5" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="137.5" y1="278.0" x2="137.5" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="137.5" y1="278.0" x2="149.6" y2="285.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="186.0" y1="194.0" x2="173.9" y2="201.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="186.0" y1="194.0" x2="198.1" y2="201.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="234.5" y1="278.0" x2="222.4" y2="285.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="234.5" y1="278.0" x2="234.5" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="137.5" y1="264.0" x2="137.5" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="149.6" y1="285.0" x2="161.8" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="173.9" y1="201.0" x2="161.8" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="198.1" y1="201.0" x2="210.2" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="222.4" y1="285.0" x2="210.2" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="234.5" y1="264.0" x2="234.5" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 186.00 166.00)"/>
 <polygon points="186.0,166.0 198.1,173.0 186.0,180.0 173.9,173.0" fill="#000000" fill-opacity="0.55" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<line x1="137.5" y1="250.0" x2="137.5" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="161.8" y1="292.0" x2="173.9" y2="299.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="161.8" y1="208.0" x2="149.6" y2="215.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="210.2" y1="208.0" x2="222.4" y2="215.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="210.2" y1="292.0" x2="198.1" y2="299.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="234.5" y1="250.0" x2="234.5" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="137.5" y1="250.0" x2="137.5" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="161.8" y1="292.0" x2="173.9" y2="299.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="161.8" y1="208.0" x2="149.6" y2="215.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="210.2" y1="208.0" x2="222.4" y2="215.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="210.2" y1="292.0" x2="198.1" y2="299.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="234.5" y1="250.0" x2="234.5" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 161.75 180.00)"/>
 <polygon points="161.8,180.0 173.9,187.0 173.9,201.0 161.8,194.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="161.8,180.0 173.9,187.0 173.9,201.0 161.8,194.0" fill="#000000" fill-opacity="0.55" stroke="none" stroke-width="0" stroke-linejoin="round"/>
@@ -45,12 +45,12 @@
 <polygon points="149.6,215.0 161.8,222.0 149.6,229.0 137.5,222.0" fill="#000000" fill-opacity="0.55" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 198.12 173.00)"/>
 <polygon points="198.1,173.0 210.2,180.0 198.1,187.0 186.0,180.0" fill="#000000" fill-opacity="0.55" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<line x1="137.5" y1="236.0" x2="137.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="173.9" y1="299.0" x2="186.0" y2="306.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="149.6" y1="215.0" x2="137.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="222.4" y1="215.0" x2="234.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="198.1" y1="299.0" x2="186.0" y2="306.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="234.5" y1="236.0" x2="234.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="137.5" y1="236.0" x2="137.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="173.9" y1="299.0" x2="186.0" y2="306.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="149.6" y1="215.0" x2="137.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="222.4" y1="215.0" x2="234.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="198.1" y1="299.0" x2="186.0" y2="306.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="234.5" y1="236.0" x2="234.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 125.38 229.00)"/>
 <polygon points="125.4,229.0 137.5,236.0 137.5,250.0 125.4,243.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 137.50 222.00)"/>
@@ -85,18 +85,18 @@
 <line x1="89.0" y1="306.0" x2="89.0" y2="292.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="89.0" y1="306.0" x2="101.1" y2="313.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="137.5" y1="222.0" x2="125.4" y2="229.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="137.5" y1="222.0" x2="137.5" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="137.5" y1="222.0" x2="137.5" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="137.5" y1="222.0" x2="149.6" y2="229.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="186.0" y1="138.0" x2="173.9" y2="145.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="186.0" y1="138.0" x2="198.1" y2="145.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="186.0" y1="138.0" x2="173.9" y2="145.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="186.0" y1="138.0" x2="198.1" y2="145.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="186.0" y1="306.0" x2="173.9" y2="313.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="186.0" y1="306.0" x2="186.0" y2="292.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="186.0" y1="306.0" x2="198.1" y2="313.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="234.5" y1="222.0" x2="222.4" y2="229.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="234.5" y1="222.0" x2="234.5" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="234.5" y1="222.0" x2="246.6" y2="229.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="283.0" y1="306.0" x2="270.9" y2="313.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="283.0" y1="306.0" x2="283.0" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="186.0" y1="306.0" x2="198.1" y2="313.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="234.5" y1="222.0" x2="222.4" y2="229.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="234.5" y1="222.0" x2="234.5" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="234.5" y1="222.0" x2="246.6" y2="229.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="283.0" y1="306.0" x2="270.9" y2="313.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="283.0" y1="306.0" x2="283.0" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 113.25 250.00)"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 149.63 229.00)"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 173.88 215.00)"/>
@@ -113,18 +113,18 @@
 <line x1="89.0" y1="292.0" x2="89.0" y2="278.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="101.1" y1="313.0" x2="113.3" y2="320.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="125.4" y1="229.0" x2="113.3" y2="236.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="137.5" y1="208.0" x2="137.5" y2="194.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="137.5" y1="208.0" x2="137.5" y2="194.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="149.6" y1="229.0" x2="161.8" y2="236.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="173.9" y1="145.0" x2="161.8" y2="152.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="198.1" y1="145.0" x2="210.2" y2="152.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="173.9" y1="145.0" x2="161.8" y2="152.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="198.1" y1="145.0" x2="210.2" y2="152.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="173.9" y1="313.0" x2="161.8" y2="320.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="186.0" y1="292.0" x2="186.0" y2="278.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="198.1" y1="313.0" x2="210.2" y2="320.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="222.4" y1="229.0" x2="210.2" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="234.5" y1="208.0" x2="234.5" y2="194.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="246.6" y1="229.0" x2="258.7" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="270.9" y1="313.0" x2="258.7" y2="320.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="283.0" y1="292.0" x2="283.0" y2="278.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="198.1" y1="313.0" x2="210.2" y2="320.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="222.4" y1="229.0" x2="210.2" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="234.5" y1="208.0" x2="234.5" y2="194.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="246.6" y1="229.0" x2="258.7" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="270.9" y1="313.0" x2="258.7" y2="320.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="283.0" y1="292.0" x2="283.0" y2="278.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 137.50 236.00)"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 161.75 236.00)"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 186.00 222.00)"/>
@@ -159,18 +159,18 @@
 <line x1="89.0" y1="278.0" x2="89.0" y2="264.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="113.3" y1="320.0" x2="125.4" y2="327.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="113.3" y1="236.0" x2="101.1" y2="243.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="137.5" y1="194.0" x2="137.5" y2="180.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="137.5" y1="194.0" x2="137.5" y2="180.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="161.8" y1="236.0" x2="173.9" y2="243.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="161.8" y1="152.0" x2="149.6" y2="159.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="210.2" y1="152.0" x2="222.4" y2="159.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="161.8" y1="152.0" x2="149.6" y2="159.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="210.2" y1="152.0" x2="222.4" y2="159.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="161.8" y1="320.0" x2="149.6" y2="327.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="186.0" y1="278.0" x2="186.0" y2="264.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="210.2" y1="320.0" x2="222.4" y2="327.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="210.2" y1="236.0" x2="198.1" y2="243.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="234.5" y1="194.0" x2="234.5" y2="180.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="258.7" y1="236.0" x2="270.9" y2="243.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="258.7" y1="320.0" x2="246.6" y2="327.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="283.0" y1="278.0" x2="283.0" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="210.2" y1="320.0" x2="222.4" y2="327.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="210.2" y1="236.0" x2="198.1" y2="243.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="234.5" y1="194.0" x2="234.5" y2="180.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="258.7" y1="236.0" x2="270.9" y2="243.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="258.7" y1="320.0" x2="246.6" y2="327.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="283.0" y1="278.0" x2="283.0" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 101.13 243.00)"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 125.38 243.00)"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 149.63 243.00)"/>
@@ -221,18 +221,18 @@
 <line x1="89.0" y1="264.0" x2="89.0" y2="250.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="125.4" y1="327.0" x2="137.5" y2="334.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="101.1" y1="243.0" x2="89.0" y2="250.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="137.5" y1="180.0" x2="137.5" y2="166.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="137.5" y1="180.0" x2="137.5" y2="166.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="173.9" y1="243.0" x2="186.0" y2="250.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="149.6" y1="159.0" x2="137.5" y2="166.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="222.4" y1="159.0" x2="234.5" y2="166.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="149.6" y1="159.0" x2="137.5" y2="166.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="222.4" y1="159.0" x2="234.5" y2="166.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="149.6" y1="327.0" x2="137.5" y2="334.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="186.0" y1="264.0" x2="186.0" y2="250.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="222.4" y1="327.0" x2="234.5" y2="334.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="198.1" y1="243.0" x2="186.0" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="234.5" y1="180.0" x2="234.5" y2="166.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="270.9" y1="243.0" x2="283.0" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="246.6" y1="327.0" x2="234.5" y2="334.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="283.0" y1="264.0" x2="283.0" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="222.4" y1="327.0" x2="234.5" y2="334.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="198.1" y1="243.0" x2="186.0" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="234.5" y1="180.0" x2="234.5" y2="166.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="270.9" y1="243.0" x2="283.0" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="246.6" y1="327.0" x2="234.5" y2="334.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="283.0" y1="264.0" x2="283.0" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 89.01 250.00)"/>
 <use href="#tx-stone" transform="matrix(0.7578 0.4375 0.0000 0.8750 40.51 320.00)"/>
 <polygon points="40.5,320.0 52.6,327.0 52.6,341.0 40.5,334.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
@@ -264,16 +264,16 @@
 <line x1="186.0" y1="250.0" x2="173.9" y2="257.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="186.0" y1="250.0" x2="186.0" y2="236.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="186.0" y1="250.0" x2="198.1" y2="257.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="234.5" y1="166.0" x2="222.4" y2="173.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="234.5" y1="166.0" x2="246.6" y2="173.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="234.5" y1="166.0" x2="222.4" y2="173.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="234.5" y1="166.0" x2="246.6" y2="173.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="234.5" y1="334.0" x2="222.4" y2="341.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="234.5" y1="334.0" x2="234.5" y2="320.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="234.5" y1="334.0" x2="246.6" y2="341.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="283.0" y1="250.0" x2="270.9" y2="257.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="283.0" y1="250.0" x2="283.0" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="283.0" y1="250.0" x2="295.1" y2="257.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="331.5" y1="334.0" x2="319.4" y2="341.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="331.5" y1="334.0" x2="331.5" y2="320.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="234.5" y1="334.0" x2="246.6" y2="341.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="283.0" y1="250.0" x2="270.9" y2="257.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="283.0" y1="250.0" x2="283.0" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="283.0" y1="250.0" x2="295.1" y2="257.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="331.5" y1="334.0" x2="319.4" y2="341.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="331.5" y1="334.0" x2="331.5" y2="320.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-stone" transform="matrix(0.7578 0.4375 0.0000 0.8750 40.51 306.00)"/>
 <polygon points="40.5,306.0 52.6,313.0 52.6,327.0 40.5,320.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.7578 0.4375 0.0000 0.8750 52.63 327.00)"/>
@@ -302,16 +302,16 @@
 <line x1="173.9" y1="257.0" x2="161.8" y2="264.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="186.0" y1="236.0" x2="186.0" y2="222.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="198.1" y1="257.0" x2="210.2" y2="264.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="222.4" y1="173.0" x2="210.2" y2="180.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="246.6" y1="173.0" x2="258.7" y2="180.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="222.4" y1="173.0" x2="210.2" y2="180.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="246.6" y1="173.0" x2="258.7" y2="180.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="222.4" y1="341.0" x2="210.2" y2="348.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="234.5" y1="320.0" x2="234.5" y2="306.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="246.6" y1="341.0" x2="258.7" y2="348.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="270.9" y1="257.0" x2="258.7" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="283.0" y1="236.0" x2="283.0" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="295.1" y1="257.0" x2="307.2" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="319.4" y1="341.0" x2="307.2" y2="348.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="331.5" y1="320.0" x2="331.5" y2="306.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="246.6" y1="341.0" x2="258.7" y2="348.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="270.9" y1="257.0" x2="258.7" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="283.0" y1="236.0" x2="283.0" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="295.1" y1="257.0" x2="307.2" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="319.4" y1="341.0" x2="307.2" y2="348.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="331.5" y1="320.0" x2="331.5" y2="306.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 76.88 243.00)"/>
 <use href="#tx-stone" transform="matrix(0.7578 0.4375 0.0000 0.8750 40.51 292.00)"/>
 <polygon points="40.5,292.0 52.6,299.0 52.6,313.0 40.5,306.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
@@ -348,16 +348,16 @@
 <line x1="161.8" y1="264.0" x2="149.6" y2="271.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="186.0" y1="222.0" x2="186.0" y2="208.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="210.2" y1="264.0" x2="222.4" y2="271.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="210.2" y1="180.0" x2="198.1" y2="187.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="258.7" y1="180.0" x2="270.9" y2="187.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="210.2" y1="180.0" x2="198.1" y2="187.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="258.7" y1="180.0" x2="270.9" y2="187.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="210.2" y1="348.0" x2="198.1" y2="355.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="234.5" y1="306.0" x2="234.5" y2="292.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="258.7" y1="348.0" x2="270.9" y2="355.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="258.7" y1="264.0" x2="246.6" y2="271.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="283.0" y1="222.0" x2="283.0" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="307.2" y1="264.0" x2="319.4" y2="271.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="307.2" y1="348.0" x2="295.1" y2="355.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="331.5" y1="306.0" x2="331.5" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="258.7" y1="348.0" x2="270.9" y2="355.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="258.7" y1="264.0" x2="246.6" y2="271.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="283.0" y1="222.0" x2="283.0" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="307.2" y1="264.0" x2="319.4" y2="271.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="307.2" y1="348.0" x2="295.1" y2="355.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="331.5" y1="306.0" x2="331.5" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 64.76 250.00)"/>
 <use href="#tx-dirt" transform="matrix(0.7578 0.4375 0.0000 0.8750 40.51 278.00)"/>
 <polygon points="40.5,278.0 52.6,285.0 52.6,299.0 40.5,292.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
@@ -408,16 +408,16 @@
 <line x1="149.6" y1="271.0" x2="137.5" y2="278.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="186.0" y1="208.0" x2="186.0" y2="194.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="222.4" y1="271.0" x2="234.5" y2="278.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="198.1" y1="187.0" x2="186.0" y2="194.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="270.9" y1="187.0" x2="283.0" y2="194.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="198.1" y1="187.0" x2="186.0" y2="194.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="270.9" y1="187.0" x2="283.0" y2="194.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="198.1" y1="355.0" x2="186.0" y2="362.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="234.5" y1="292.0" x2="234.5" y2="278.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="270.9" y1="355.0" x2="283.0" y2="362.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="246.6" y1="271.0" x2="234.5" y2="278.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="283.0" y1="208.0" x2="283.0" y2="194.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="319.4" y1="271.0" x2="331.5" y2="278.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="295.1" y1="355.0" x2="283.0" y2="362.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="331.5" y1="292.0" x2="331.5" y2="278.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="270.9" y1="355.0" x2="283.0" y2="362.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="246.6" y1="271.0" x2="234.5" y2="278.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="283.0" y1="208.0" x2="283.0" y2="194.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="319.4" y1="271.0" x2="331.5" y2="278.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="295.1" y1="355.0" x2="283.0" y2="362.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="331.5" y1="292.0" x2="331.5" y2="278.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 40.51 264.00)"/>
 <polygon points="40.5,264.0 52.6,271.0 52.6,285.0 40.5,278.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 52.63 257.00)"/>
@@ -463,16 +463,16 @@
 <line x1="234.5" y1="278.0" x2="222.4" y2="285.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="234.5" y1="278.0" x2="234.5" y2="264.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="234.5" y1="278.0" x2="246.6" y2="285.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="283.0" y1="194.0" x2="270.9" y2="201.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="283.0" y1="194.0" x2="295.1" y2="201.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="283.0" y1="194.0" x2="270.9" y2="201.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="283.0" y1="194.0" x2="295.1" y2="201.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="283.0" y1="362.0" x2="270.9" y2="369.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="283.0" y1="362.0" x2="283.0" y2="348.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="283.0" y1="362.0" x2="295.1" y2="369.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="331.5" y1="278.0" x2="319.4" y2="285.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="331.5" y1="278.0" x2="331.5" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="331.5" y1="278.0" x2="343.6" y2="285.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="380.0" y1="362.0" x2="367.9" y2="369.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="380.0" y1="362.0" x2="380.0" y2="348.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="283.0" y1="362.0" x2="295.1" y2="369.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="331.5" y1="278.0" x2="319.4" y2="285.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="331.5" y1="278.0" x2="331.5" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="331.5" y1="278.0" x2="343.6" y2="285.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="380.0" y1="362.0" x2="367.9" y2="369.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="380.0" y1="362.0" x2="380.0" y2="348.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 76.88 243.00)"/>
 <use href="#tx-dirt" transform="matrix(0.7578 0.4375 0.0000 0.8750 52.63 271.00)"/>
 <polygon points="52.6,271.0 64.8,278.0 64.8,292.0 52.6,285.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
@@ -515,16 +515,16 @@
 <line x1="222.4" y1="285.0" x2="210.2" y2="292.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="234.5" y1="264.0" x2="234.5" y2="250.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="246.6" y1="285.0" x2="258.7" y2="292.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="270.9" y1="201.0" x2="258.7" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="295.1" y1="201.0" x2="307.2" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="270.9" y1="201.0" x2="258.7" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="295.1" y1="201.0" x2="307.2" y2="208.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="270.9" y1="369.0" x2="258.7" y2="376.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="283.0" y1="348.0" x2="283.0" y2="334.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="295.1" y1="369.0" x2="307.2" y2="376.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="319.4" y1="285.0" x2="307.2" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="331.5" y1="264.0" x2="331.5" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="343.6" y1="285.0" x2="355.7" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="367.9" y1="369.0" x2="355.7" y2="376.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="380.0" y1="348.0" x2="380.0" y2="334.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="295.1" y1="369.0" x2="307.2" y2="376.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="319.4" y1="285.0" x2="307.2" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="331.5" y1="264.0" x2="331.5" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="343.6" y1="285.0" x2="355.7" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="367.9" y1="369.0" x2="355.7" y2="376.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="380.0" y1="348.0" x2="380.0" y2="334.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 52.63 257.00)"/>
 <polygon points="52.6,257.0 64.8,264.0 64.8,278.0 52.6,271.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 64.76 250.00)"/>
@@ -583,16 +583,16 @@
 <line x1="210.2" y1="292.0" x2="198.1" y2="299.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="234.5" y1="250.0" x2="234.5" y2="236.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="258.7" y1="292.0" x2="270.9" y2="299.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="258.7" y1="208.0" x2="246.6" y2="215.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="307.2" y1="208.0" x2="319.4" y2="215.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="258.7" y1="208.0" x2="246.6" y2="215.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="307.2" y1="208.0" x2="319.4" y2="215.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="258.7" y1="376.0" x2="246.6" y2="383.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="283.0" y1="334.0" x2="283.0" y2="320.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="307.2" y1="376.0" x2="319.4" y2="383.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="307.2" y1="292.0" x2="295.1" y2="299.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="331.5" y1="250.0" x2="331.5" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="355.7" y1="292.0" x2="367.9" y2="299.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="355.7" y1="376.0" x2="343.6" y2="383.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="380.0" y1="334.0" x2="380.0" y2="320.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="307.2" y1="376.0" x2="319.4" y2="383.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="307.2" y1="292.0" x2="295.1" y2="299.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="331.5" y1="250.0" x2="331.5" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="355.7" y1="292.0" x2="367.9" y2="299.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="355.7" y1="376.0" x2="343.6" y2="383.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="380.0" y1="334.0" x2="380.0" y2="320.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 64.76 264.00)"/>
 <polygon points="64.8,264.0 76.9,271.0 76.9,285.0 64.8,278.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 76.88 257.00)"/>
@@ -651,16 +651,16 @@
 <line x1="198.1" y1="299.0" x2="186.0" y2="306.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="234.5" y1="236.0" x2="234.5" y2="222.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="270.9" y1="299.0" x2="283.0" y2="306.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="246.6" y1="215.0" x2="234.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="319.4" y1="215.0" x2="331.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="246.6" y1="215.0" x2="234.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="319.4" y1="215.0" x2="331.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="246.6" y1="383.0" x2="234.5" y2="390.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="283.0" y1="320.0" x2="283.0" y2="306.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="319.4" y1="383.0" x2="331.5" y2="390.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="295.1" y1="299.0" x2="283.0" y2="306.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="331.5" y1="236.0" x2="331.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="367.9" y1="299.0" x2="380.0" y2="306.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="343.6" y1="383.0" x2="331.5" y2="390.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="380.0" y1="320.0" x2="380.0" y2="306.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="319.4" y1="383.0" x2="331.5" y2="390.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="295.1" y1="299.0" x2="283.0" y2="306.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="331.5" y1="236.0" x2="331.5" y2="222.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="367.9" y1="299.0" x2="380.0" y2="306.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="343.6" y1="383.0" x2="331.5" y2="390.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="380.0" y1="320.0" x2="380.0" y2="306.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 76.88 271.00)"/>
 <polygon points="76.9,271.0 89.0,278.0 89.0,292.0 76.9,285.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 89.01 264.00)"/>
@@ -722,12 +722,12 @@
 <line x1="283.0" y1="306.0" x2="270.9" y2="313.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="283.0" y1="306.0" x2="283.0" y2="292.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="283.0" y1="306.0" x2="295.1" y2="313.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="331.5" y1="222.0" x2="319.4" y2="229.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="331.5" y1="222.0" x2="343.6" y2="229.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="331.5" y1="222.0" x2="319.4" y2="229.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="331.5" y1="222.0" x2="343.6" y2="229.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="331.5" y1="390.0" x2="319.4" y2="397.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="331.5" y1="390.0" x2="331.5" y2="376.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="380.0" y1="306.0" x2="367.9" y2="313.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="380.0" y1="306.0" x2="380.0" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="380.0" y1="306.0" x2="367.9" y2="313.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="380.0" y1="306.0" x2="380.0" y2="292.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 89.01 278.00)"/>
 <polygon points="89.0,278.0 101.1,285.0 101.1,299.0 89.0,292.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 -0.4375 0.0000 0.8750 101.13 285.00)"/>
@@ -799,12 +799,12 @@
 <line x1="270.9" y1="313.0" x2="258.7" y2="320.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="283.0" y1="292.0" x2="283.0" y2="278.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="295.1" y1="313.0" x2="307.2" y2="320.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="319.4" y1="229.0" x2="307.2" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="343.6" y1="229.0" x2="355.7" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="319.4" y1="229.0" x2="307.2" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="343.6" y1="229.0" x2="355.7" y2="236.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="319.4" y1="397.0" x2="307.2" y2="404.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="331.5" y1="376.0" x2="331.5" y2="362.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="367.9" y1="313.0" x2="355.7" y2="320.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="380.0" y1="292.0" x2="380.0" y2="278.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="367.9" y1="313.0" x2="355.7" y2="320.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="380.0" y1="292.0" x2="380.0" y2="278.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 113.25 306.00)"/>
 <polygon points="113.3,306.0 125.4,313.0 125.4,327.0 113.3,320.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 125.38 299.00)"/>
@@ -866,12 +866,12 @@
 <line x1="258.7" y1="320.0" x2="246.6" y2="327.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="283.0" y1="278.0" x2="283.0" y2="264.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="307.2" y1="320.0" x2="319.4" y2="327.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="307.2" y1="236.0" x2="295.1" y2="243.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="355.7" y1="236.0" x2="367.9" y2="243.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="307.2" y1="236.0" x2="295.1" y2="243.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="355.7" y1="236.0" x2="367.9" y2="243.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="307.2" y1="404.0" x2="295.1" y2="411.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="331.5" y1="362.0" x2="331.5" y2="348.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="355.7" y1="320.0" x2="343.6" y2="327.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="380.0" y1="278.0" x2="380.0" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="355.7" y1="320.0" x2="343.6" y2="327.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="380.0" y1="278.0" x2="380.0" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 125.38 313.00)"/>
 <polygon points="125.4,313.0 137.5,320.0 137.5,334.0 125.4,327.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 -0.4375 0.0000 0.8750 137.50 320.00)"/>
@@ -935,12 +935,12 @@
 <line x1="246.6" y1="327.0" x2="234.5" y2="334.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="283.0" y1="264.0" x2="283.0" y2="250.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="319.4" y1="327.0" x2="331.5" y2="334.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="295.1" y1="243.0" x2="283.0" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="367.9" y1="243.0" x2="380.0" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="295.1" y1="243.0" x2="283.0" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="367.9" y1="243.0" x2="380.0" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <line x1="295.1" y1="411.0" x2="283.0" y2="418.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="331.5" y1="348.0" x2="331.5" y2="334.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="343.6" y1="327.0" x2="331.5" y2="334.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
-<line x1="380.0" y1="264.0" x2="380.0" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="343.6" y1="327.0" x2="331.5" y2="334.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
+<line x1="380.0" y1="264.0" x2="380.0" y2="250.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 149.63 341.00)"/>
 <polygon points="149.6,341.0 161.8,348.0 161.8,362.0 149.6,355.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 161.75 334.00)"/>
@@ -983,7 +983,7 @@
 <line x1="283.0" y1="418.0" x2="283.0" y2="404.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="331.5" y1="334.0" x2="319.4" y2="341.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="331.5" y1="334.0" x2="331.5" y2="320.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="380.0" y1="250.0" x2="367.9" y2="257.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="380.0" y1="250.0" x2="367.9" y2="257.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 173.88 327.00)"/>
 <polygon points="173.9,327.0 186.0,334.0 186.0,348.0 173.9,341.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 186.00 320.00)"/>
@@ -1023,7 +1023,7 @@
 <line x1="283.0" y1="404.0" x2="283.0" y2="390.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="319.4" y1="341.0" x2="307.2" y2="348.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="331.5" y1="320.0" x2="331.5" y2="306.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="367.9" y1="257.0" x2="355.7" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="367.9" y1="257.0" x2="355.7" y2="264.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 198.12 327.00)"/>
 <use href="#tx-dirt" transform="matrix(0.7578 0.4375 0.0000 0.8750 173.88 355.00)"/>
 <polygon points="173.9,355.0 186.0,362.0 186.0,376.0 173.9,369.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
@@ -1062,7 +1062,7 @@
 <line x1="283.0" y1="390.0" x2="283.0" y2="376.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="307.2" y1="348.0" x2="295.1" y2="355.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="331.5" y1="306.0" x2="331.5" y2="292.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="355.7" y1="264.0" x2="343.6" y2="271.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="355.7" y1="264.0" x2="343.6" y2="271.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 173.88 341.00)"/>
 <polygon points="173.9,341.0 186.0,348.0 186.0,362.0 173.9,355.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(0.7578 0.4375 -0.7578 0.4375 186.00 334.00)"/>
@@ -1102,7 +1102,7 @@
 <line x1="283.0" y1="376.0" x2="283.0" y2="362.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="295.1" y1="355.0" x2="283.0" y2="362.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
 <line x1="331.5" y1="292.0" x2="331.5" y2="278.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-opacity="0.95"/>
-<line x1="343.6" y1="271.0" x2="331.5" y2="278.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0.2"/>
+<line x1="343.6" y1="271.0" x2="331.5" y2="278.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt" stroke-opacity="0"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 0.4375 0.0000 0.8750 198.12 327.00)"/>
 <polygon points="198.1,327.0 210.2,334.0 210.2,348.0 198.1,341.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <use href="#tx-grass_side" transform="matrix(0.7578 -0.4375 0.0000 0.8750 210.25 334.00)"/>

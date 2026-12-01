@@ -410,7 +410,7 @@ def fig_sm():
     q = Iso(14, 186, 250)
     dim = lambda x, y, z: ("#000000", 0.55) if ids(x // 4, y // 4, z // 4) < DONE else None
     body += terrain_voxels(q, 4 * GX, 4 * GZ, tile_height, 1, tint_of=dim,
-                           overlay=grid_overlay(q, GX, GY, GZ, hot=lambda c: ids(*c) >= DONE))
+                           overlay=grid_overlay(q, GX, GY, GZ, hot=lambda c: ids(*c) >= DONE, cold_op=0))
     for z_ in range(GZ):                   # ids on the faces that can be seen from the front
         for y_ in range(GY):
             for x_ in range(GX):
@@ -684,7 +684,7 @@ def terrain_voxels(iso, nx, nz, height, dirt_depth, y_base=0, edge=False, overla
     return [e for _, _, els in items for e in els]
 
 
-def grid_overlay(t, GX, GY, GZ, hot=lambda c: False):
+def grid_overlay(t, GX, GY, GZ, hot=lambda c: False, cold_op=0.2):
     """The subchunk grid as tile-length segments for terrain_voxels(overlay=...).
 
     Each edge shared by several subchunks is drawn once. Edges of a subchunk for which hot(chunk)
@@ -710,7 +710,7 @@ def grid_overlay(t, GX, GY, GZ, hot=lambda c: False):
             Q = list(P)
             Q[axis] += 1
             (x1, y1), (x2, y2) = t.p(*P), t.p(*Q)
-            col, sw, op = (BLUE, 1.3, 0.95) if is_hot else ("#ffffff", 0.8, 0.2)
+            col, sw, op = (BLUE, 1.3, 0.95) if is_hot else ("#ffffff", 0.8, cold_op)
             out.append((sum(P) + 0.5, [line(x1, y1, x2, y2, col, sw, cap="butt")
                                        .replace("/>", f' stroke-opacity="{op}"/>')]))
     return out
