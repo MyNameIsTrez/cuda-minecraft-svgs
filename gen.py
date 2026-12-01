@@ -871,9 +871,6 @@ def fig_world():
     body += xray_strips(z, N, WY)
     body.append(z.outline(TX, TY, TZ, 1, ORANGE, 2.2))
     body += z.creeper(TX + 0.5, TY + 1, TZ + 0.5, 1)
-    for i in range(1, N):                # faint 16x16 grid on the top face
-        body.append(z.line((i, N, 0), (i, N, N), "#1e40af", 0.7))
-        body.append(z.line((0, N, i), (N, N, i), "#1e40af", 0.7))
     for yy in (WY, WY + 1):
         for i in range(N):
             lx, ly = z.p(i + 0.5, yy + 0.5, 1)
