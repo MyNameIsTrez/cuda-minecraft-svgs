@@ -48,10 +48,8 @@ Regenerate with `python3 gen.py` (standard library only).
 
 ## Textures
 
-Block and creeper textures in `textures/` come from the Minecraft 1.12.2 client jar
-(`assets/minecraft/textures/blocks/*` and `entity/creeper/creeper.png`). The grass top is
-tinted with the plains biome colour (`#91bd59`). These are Mojang assets: check the Minecraft
-usage guidelines before making this repository public or redistributing the SVGs.
+Block and creeper textures in `textures/` come from Minecraft 1.12.2 (© Mojang). The grass top is
+tinted with the plains biome colour (`#91bd59`).
 
 ## Further reading
 
