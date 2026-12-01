@@ -30,187 +30,137 @@
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 338.75)"/>
 <polygon points="219.2,338.8 230.0,345.0 230.0,357.5 219.2,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,338.8 230.0,345.0 230.0,357.5 219.2,351.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,338.8 230.0,345.0 230.0,357.5 219.2,351.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 345.00)"/>
 <polygon points="230.0,345.0 240.8,351.2 240.8,363.8 230.0,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,345.0 240.8,351.2 240.8,363.8 230.0,357.5" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,345.0 240.8,351.2 240.8,363.8 230.0,357.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 351.25)"/>
 <polygon points="240.8,351.2 251.7,357.5 251.7,370.0 240.8,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,351.2 251.7,357.5 251.7,370.0 240.8,363.8" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,351.2 251.7,357.5 251.7,370.0 240.8,363.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 357.50)"/>
 <polygon points="251.7,357.5 262.5,363.8 262.5,376.2 251.7,370.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,357.5 262.5,363.8 262.5,376.2 251.7,370.0" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,357.5 262.5,363.8 262.5,376.2 251.7,370.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 363.75)"/>
 <polygon points="262.5,363.8 273.3,370.0 273.3,382.5 262.5,376.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,363.8 273.3,370.0 273.3,382.5 262.5,376.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,363.8 273.3,370.0 273.3,382.5 262.5,376.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 370.00)"/>
 <polygon points="273.3,370.0 284.1,376.2 284.1,388.8 273.3,382.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,370.0 284.1,376.2 284.1,388.8 273.3,382.5" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,370.0 284.1,376.2 284.1,388.8 273.3,382.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 376.25)"/>
 <polygon points="284.1,376.2 295.0,382.5 295.0,395.0 284.1,388.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,376.2 295.0,382.5 295.0,395.0 284.1,388.8" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,376.2 295.0,382.5 295.0,395.0 284.1,388.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 382.50)"/>
 <polygon points="295.0,382.5 305.8,388.8 305.8,401.2 295.0,395.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,382.5 305.8,388.8 305.8,401.2 295.0,395.0" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,382.5 305.8,388.8 305.8,401.2 295.0,395.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 388.75)"/>
 <polygon points="305.8,388.8 316.6,395.0 316.6,407.5 305.8,401.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,388.8 316.6,395.0 316.6,407.5 305.8,401.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,388.8 316.6,395.0 316.6,407.5 305.8,401.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 395.00)"/>
 <polygon points="316.6,395.0 327.4,401.2 327.4,413.8 316.6,407.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,395.0 327.4,401.2 327.4,413.8 316.6,407.5" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,395.0 327.4,401.2 327.4,413.8 316.6,407.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 401.25)"/>
 <polygon points="327.4,401.2 338.3,407.5 338.3,420.0 327.4,413.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,401.2 338.3,407.5 338.3,420.0 327.4,413.8" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,401.2 338.3,407.5 338.3,420.0 327.4,413.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 407.50)"/>
 <polygon points="338.3,407.5 349.1,413.8 349.1,426.2 338.3,420.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,407.5 349.1,413.8 349.1,426.2 338.3,420.0" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,407.5 349.1,413.8 349.1,426.2 338.3,420.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 413.75)"/>
 <polygon points="349.1,413.8 359.9,420.0 359.9,432.5 349.1,426.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,413.8 359.9,420.0 359.9,432.5 349.1,426.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,413.8 359.9,420.0 359.9,432.5 349.1,426.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 420.00)"/>
 <polygon points="359.9,420.0 370.7,426.2 370.7,438.8 359.9,432.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,420.0 370.7,426.2 370.7,438.8 359.9,432.5" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,420.0 370.7,426.2 370.7,438.8 359.9,432.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 426.25)"/>
 <polygon points="370.7,426.2 381.6,432.5 381.6,445.0 370.7,438.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,426.2 381.6,432.5 381.6,445.0 370.7,438.8" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,426.2 381.6,432.5 381.6,445.0 370.7,438.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 432.50)"/>
 <polygon points="381.6,432.5 392.4,438.8 392.4,451.2 381.6,445.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,432.5 392.4,438.8 392.4,451.2 381.6,445.0" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,432.5 392.4,438.8 392.4,451.2 381.6,445.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 438.75)"/>
 <polygon points="392.4,438.8 403.2,432.5 403.2,445.0 392.4,451.2" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,438.8 403.2,432.5 403.2,445.0 392.4,451.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,438.8 403.2,432.5 403.2,445.0 392.4,451.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 326.25)"/>
 <polygon points="219.2,326.2 230.0,332.5 230.0,345.0 219.2,338.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,326.2 230.0,332.5 230.0,345.0 219.2,338.8" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,326.2 230.0,332.5 230.0,345.0 219.2,338.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 230.00 320.00)"/>
 <polygon points="230.0,320.0 240.8,326.2 230.0,332.5 219.2,326.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,320.0 240.8,326.2 230.0,332.5 219.2,326.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 332.50)"/>
 <polygon points="230.0,332.5 240.8,338.8 240.8,351.2 230.0,345.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,332.5 240.8,338.8 240.8,351.2 230.0,345.0" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,332.5 240.8,338.8 240.8,351.2 230.0,345.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 240.83 326.25)"/>
 <polygon points="240.8,326.2 251.7,332.5 240.8,338.8 230.0,332.5" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,326.2 251.7,332.5 240.8,338.8 230.0,332.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 338.75)"/>
 <polygon points="240.8,338.8 251.7,345.0 251.7,357.5 240.8,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,338.8 251.7,345.0 251.7,357.5 240.8,351.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,338.8 251.7,345.0 251.7,357.5 240.8,351.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 251.65 332.50)"/>
 <polygon points="251.7,332.5 262.5,338.8 251.7,345.0 240.8,338.8" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,332.5 262.5,338.8 251.7,345.0 240.8,338.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 345.00)"/>
 <polygon points="251.7,345.0 262.5,351.2 262.5,363.8 251.7,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,345.0 262.5,351.2 262.5,363.8 251.7,357.5" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,345.0 262.5,351.2 262.5,363.8 251.7,357.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 262.48 338.75)"/>
 <polygon points="262.5,338.8 273.3,345.0 262.5,351.2 251.7,345.0" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,338.8 273.3,345.0 262.5,351.2 251.7,345.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 351.25)"/>
 <polygon points="262.5,351.2 273.3,357.5 273.3,370.0 262.5,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,351.2 273.3,357.5 273.3,370.0 262.5,363.8" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,351.2 273.3,357.5 273.3,370.0 262.5,363.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 273.30 345.00)"/>
 <polygon points="273.3,345.0 284.1,351.2 273.3,357.5 262.5,351.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,345.0 284.1,351.2 273.3,357.5 262.5,351.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 357.50)"/>
 <polygon points="273.3,357.5 284.1,363.8 284.1,376.2 273.3,370.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,357.5 284.1,363.8 284.1,376.2 273.3,370.0" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,357.5 284.1,363.8 284.1,376.2 273.3,370.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 284.13 351.25)"/>
 <polygon points="284.1,351.2 295.0,357.5 284.1,363.8 273.3,357.5" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,351.2 295.0,357.5 284.1,363.8 273.3,357.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 363.75)"/>
 <polygon points="284.1,363.8 295.0,370.0 295.0,382.5 284.1,376.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,363.8 295.0,370.0 295.0,382.5 284.1,376.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,363.8 295.0,370.0 295.0,382.5 284.1,376.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 294.95 357.50)"/>
 <polygon points="295.0,357.5 305.8,363.8 295.0,370.0 284.1,363.8" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,357.5 305.8,363.8 295.0,370.0 284.1,363.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 370.00)"/>
 <polygon points="295.0,370.0 305.8,376.2 305.8,388.8 295.0,382.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,370.0 305.8,376.2 305.8,388.8 295.0,382.5" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,370.0 305.8,376.2 305.8,388.8 295.0,382.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 305.78 363.75)"/>
 <polygon points="305.8,363.8 316.6,370.0 305.8,376.2 295.0,370.0" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,363.8 316.6,370.0 305.8,376.2 295.0,370.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 376.25)"/>
 <polygon points="305.8,376.2 316.6,382.5 316.6,395.0 305.8,388.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,376.2 316.6,382.5 316.6,395.0 305.8,388.8" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,376.2 316.6,382.5 316.6,395.0 305.8,388.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 316.60 370.00)"/>
 <polygon points="316.6,370.0 327.4,376.2 316.6,382.5 305.8,376.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,370.0 327.4,376.2 316.6,382.5 305.8,376.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 382.50)"/>
 <polygon points="316.6,382.5 327.4,388.8 327.4,401.2 316.6,395.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,382.5 327.4,388.8 327.4,401.2 316.6,395.0" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,382.5 327.4,388.8 327.4,401.2 316.6,395.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 327.43 376.25)"/>
 <polygon points="327.4,376.2 338.3,382.5 327.4,388.8 316.6,382.5" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,376.2 338.3,382.5 327.4,388.8 316.6,382.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 388.75)"/>
 <polygon points="327.4,388.8 338.3,395.0 338.3,407.5 327.4,401.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,388.8 338.3,395.0 338.3,407.5 327.4,401.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,388.8 338.3,395.0 338.3,407.5 327.4,401.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 338.25 382.50)"/>
 <polygon points="338.3,382.5 349.1,388.8 338.3,395.0 327.4,388.8" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,382.5 349.1,388.8 338.3,395.0 327.4,388.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 395.00)"/>
 <polygon points="338.3,395.0 349.1,401.2 349.1,413.8 338.3,407.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,395.0 349.1,401.2 349.1,413.8 338.3,407.5" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,395.0 349.1,401.2 349.1,413.8 338.3,407.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 349.08 388.75)"/>
 <polygon points="349.1,388.8 359.9,395.0 349.1,401.2 338.3,395.0" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,388.8 359.9,395.0 349.1,401.2 338.3,395.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 401.25)"/>
 <polygon points="349.1,401.2 359.9,407.5 359.9,420.0 349.1,413.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,401.2 359.9,407.5 359.9,420.0 349.1,413.8" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,401.2 359.9,407.5 359.9,420.0 349.1,413.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 359.90 395.00)"/>
 <polygon points="359.9,395.0 370.7,401.2 359.9,407.5 349.1,401.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,395.0 370.7,401.2 359.9,407.5 349.1,401.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 407.50)"/>
 <polygon points="359.9,407.5 370.7,413.8 370.7,426.2 359.9,420.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,407.5 370.7,413.8 370.7,426.2 359.9,420.0" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,407.5 370.7,413.8 370.7,426.2 359.9,420.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 370.73 401.25)"/>
 <polygon points="370.7,401.2 381.6,407.5 370.7,413.8 359.9,407.5" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,401.2 381.6,407.5 370.7,413.8 359.9,407.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 413.75)"/>
 <polygon points="370.7,413.8 381.6,420.0 381.6,432.5 370.7,426.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,413.8 381.6,420.0 381.6,432.5 370.7,426.2" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,413.8 381.6,420.0 381.6,432.5 370.7,426.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 381.55 407.50)"/>
 <polygon points="381.6,407.5 392.4,413.8 381.6,420.0 370.7,413.8" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,407.5 392.4,413.8 381.6,420.0 370.7,413.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 420.00)"/>
 <polygon points="381.6,420.0 392.4,426.2 392.4,438.8 381.6,432.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,420.0 392.4,426.2 392.4,438.8 381.6,432.5" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,420.0 392.4,426.2 392.4,438.8 381.6,432.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 392.38 413.75)"/>
 <polygon points="392.4,413.8 403.2,420.0 392.4,426.2 381.6,420.0" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,413.8 403.2,420.0 392.4,426.2 381.6,420.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 426.25)"/>
 <polygon points="392.4,426.2 403.2,420.0 403.2,432.5 392.4,438.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,426.2 403.2,420.0 403.2,432.5 392.4,438.8" fill="#16a34a" fill-opacity="0.5" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,426.2 403.2,420.0 403.2,432.5 392.4,438.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <line x1="230.0" y1="357.5" x2="230.0" y2="345.0" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt"/>
 <line x1="240.8" y1="363.8" x2="240.8" y2="351.2" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt"/>
 <line x1="251.7" y1="370.0" x2="251.7" y2="357.5" stroke="#ffffff" stroke-width="0.8" stroke-linecap="butt"/>
@@ -244,1017 +194,758 @@
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 313.75)"/>
 <polygon points="219.2,313.8 230.0,320.0 230.0,332.5 219.2,326.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,313.8 230.0,320.0 230.0,332.5 219.2,326.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,313.8 230.0,320.0 230.0,332.5 219.2,326.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 320.00)"/>
 <polygon points="230.0,320.0 240.8,326.2 240.8,338.8 230.0,332.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,320.0 240.8,326.2 240.8,338.8 230.0,332.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,320.0 240.8,326.2 240.8,338.8 230.0,332.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 326.25)"/>
 <polygon points="240.8,326.2 251.7,332.5 251.7,345.0 240.8,338.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,326.2 251.7,332.5 251.7,345.0 240.8,338.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,326.2 251.7,332.5 251.7,345.0 240.8,338.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 332.50)"/>
 <polygon points="251.7,332.5 262.5,338.8 262.5,351.2 251.7,345.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,332.5 262.5,338.8 262.5,351.2 251.7,345.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,332.5 262.5,338.8 262.5,351.2 251.7,345.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 338.75)"/>
 <polygon points="262.5,338.8 273.3,345.0 273.3,357.5 262.5,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,338.8 273.3,345.0 273.3,357.5 262.5,351.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,338.8 273.3,345.0 273.3,357.5 262.5,351.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 345.00)"/>
 <polygon points="273.3,345.0 284.1,351.2 284.1,363.8 273.3,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,345.0 284.1,351.2 284.1,363.8 273.3,357.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,345.0 284.1,351.2 284.1,363.8 273.3,357.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 351.25)"/>
 <polygon points="284.1,351.2 295.0,357.5 295.0,370.0 284.1,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,351.2 295.0,357.5 295.0,370.0 284.1,363.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,351.2 295.0,357.5 295.0,370.0 284.1,363.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 357.50)"/>
 <polygon points="295.0,357.5 305.8,363.8 305.8,376.2 295.0,370.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,357.5 305.8,363.8 305.8,376.2 295.0,370.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,357.5 305.8,363.8 305.8,376.2 295.0,370.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 363.75)"/>
 <polygon points="305.8,363.8 316.6,370.0 316.6,382.5 305.8,376.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,363.8 316.6,370.0 316.6,382.5 305.8,376.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,363.8 316.6,370.0 316.6,382.5 305.8,376.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 370.00)"/>
 <polygon points="316.6,370.0 327.4,376.2 327.4,388.8 316.6,382.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,370.0 327.4,376.2 327.4,388.8 316.6,382.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,370.0 327.4,376.2 327.4,388.8 316.6,382.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 376.25)"/>
 <polygon points="327.4,376.2 338.3,382.5 338.3,395.0 327.4,388.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,376.2 338.3,382.5 338.3,395.0 327.4,388.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,376.2 338.3,382.5 338.3,395.0 327.4,388.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 382.50)"/>
 <polygon points="338.3,382.5 349.1,388.8 349.1,401.2 338.3,395.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,382.5 349.1,388.8 349.1,401.2 338.3,395.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,382.5 349.1,388.8 349.1,401.2 338.3,395.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 388.75)"/>
 <polygon points="349.1,388.8 359.9,395.0 359.9,407.5 349.1,401.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,388.8 359.9,395.0 359.9,407.5 349.1,401.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,388.8 359.9,395.0 359.9,407.5 349.1,401.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 395.00)"/>
 <polygon points="359.9,395.0 370.7,401.2 370.7,413.8 359.9,407.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,395.0 370.7,401.2 370.7,413.8 359.9,407.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,395.0 370.7,401.2 370.7,413.8 359.9,407.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 401.25)"/>
 <polygon points="370.7,401.2 381.6,407.5 381.6,420.0 370.7,413.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,401.2 381.6,407.5 381.6,420.0 370.7,413.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,401.2 381.6,407.5 381.6,420.0 370.7,413.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 407.50)"/>
 <polygon points="381.6,407.5 392.4,413.8 392.4,426.2 381.6,420.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,407.5 392.4,413.8 392.4,426.2 381.6,420.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,407.5 392.4,413.8 392.4,426.2 381.6,420.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 413.75)"/>
 <polygon points="392.4,413.8 403.2,407.5 403.2,420.0 392.4,426.2" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,413.8 403.2,407.5 403.2,420.0 392.4,426.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,413.8 403.2,407.5 403.2,420.0 392.4,426.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 301.25)"/>
 <polygon points="219.2,301.2 230.0,307.5 230.0,320.0 219.2,313.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,301.2 230.0,307.5 230.0,320.0 219.2,313.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,301.2 230.0,307.5 230.0,320.0 219.2,313.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 307.50)"/>
 <polygon points="230.0,307.5 240.8,313.8 240.8,326.2 230.0,320.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,307.5 240.8,313.8 240.8,326.2 230.0,320.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,307.5 240.8,313.8 240.8,326.2 230.0,320.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 313.75)"/>
 <polygon points="240.8,313.8 251.7,320.0 251.7,332.5 240.8,326.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,313.8 251.7,320.0 251.7,332.5 240.8,326.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,313.8 251.7,320.0 251.7,332.5 240.8,326.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 320.00)"/>
 <polygon points="251.7,320.0 262.5,326.2 262.5,338.8 251.7,332.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,320.0 262.5,326.2 262.5,338.8 251.7,332.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,320.0 262.5,326.2 262.5,338.8 251.7,332.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 326.25)"/>
 <polygon points="262.5,326.2 273.3,332.5 273.3,345.0 262.5,338.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,326.2 273.3,332.5 273.3,345.0 262.5,338.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,326.2 273.3,332.5 273.3,345.0 262.5,338.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 332.50)"/>
 <polygon points="273.3,332.5 284.1,338.8 284.1,351.2 273.3,345.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,332.5 284.1,338.8 284.1,351.2 273.3,345.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,332.5 284.1,338.8 284.1,351.2 273.3,345.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 338.75)"/>
 <polygon points="284.1,338.8 295.0,345.0 295.0,357.5 284.1,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,338.8 295.0,345.0 295.0,357.5 284.1,351.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,338.8 295.0,345.0 295.0,357.5 284.1,351.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 345.00)"/>
 <polygon points="295.0,345.0 305.8,351.2 305.8,363.8 295.0,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,345.0 305.8,351.2 305.8,363.8 295.0,357.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,345.0 305.8,351.2 305.8,363.8 295.0,357.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 351.25)"/>
 <polygon points="305.8,351.2 316.6,357.5 316.6,370.0 305.8,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,351.2 316.6,357.5 316.6,370.0 305.8,363.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,351.2 316.6,357.5 316.6,370.0 305.8,363.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 357.50)"/>
 <polygon points="316.6,357.5 327.4,363.8 327.4,376.2 316.6,370.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,357.5 327.4,363.8 327.4,376.2 316.6,370.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,357.5 327.4,363.8 327.4,376.2 316.6,370.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 363.75)"/>
 <polygon points="327.4,363.8 338.3,370.0 338.3,382.5 327.4,376.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,363.8 338.3,370.0 338.3,382.5 327.4,376.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,363.8 338.3,370.0 338.3,382.5 327.4,376.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 370.00)"/>
 <polygon points="338.3,370.0 349.1,376.2 349.1,388.8 338.3,382.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,370.0 349.1,376.2 349.1,388.8 338.3,382.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,370.0 349.1,376.2 349.1,388.8 338.3,382.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 376.25)"/>
 <polygon points="349.1,376.2 359.9,382.5 359.9,395.0 349.1,388.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,376.2 359.9,382.5 359.9,395.0 349.1,388.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,376.2 359.9,382.5 359.9,395.0 349.1,388.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 382.50)"/>
 <polygon points="359.9,382.5 370.7,388.8 370.7,401.2 359.9,395.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,382.5 370.7,388.8 370.7,401.2 359.9,395.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,382.5 370.7,388.8 370.7,401.2 359.9,395.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 388.75)"/>
 <polygon points="370.7,388.8 381.6,395.0 381.6,407.5 370.7,401.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,388.8 381.6,395.0 381.6,407.5 370.7,401.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,388.8 381.6,395.0 381.6,407.5 370.7,401.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 395.00)"/>
 <polygon points="381.6,395.0 392.4,401.2 392.4,413.8 381.6,407.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,395.0 392.4,401.2 392.4,413.8 381.6,407.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,395.0 392.4,401.2 392.4,413.8 381.6,407.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 401.25)"/>
 <polygon points="392.4,401.2 403.2,395.0 403.2,407.5 392.4,413.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,401.2 403.2,395.0 403.2,407.5 392.4,413.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,401.2 403.2,395.0 403.2,407.5 392.4,413.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 288.75)"/>
 <polygon points="219.2,288.8 230.0,295.0 230.0,307.5 219.2,301.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,288.8 230.0,295.0 230.0,307.5 219.2,301.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,288.8 230.0,295.0 230.0,307.5 219.2,301.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 295.00)"/>
 <polygon points="230.0,295.0 240.8,301.2 240.8,313.8 230.0,307.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,295.0 240.8,301.2 240.8,313.8 230.0,307.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,295.0 240.8,301.2 240.8,313.8 230.0,307.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 301.25)"/>
 <polygon points="240.8,301.2 251.7,307.5 251.7,320.0 240.8,313.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,301.2 251.7,307.5 251.7,320.0 240.8,313.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,301.2 251.7,307.5 251.7,320.0 240.8,313.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 307.50)"/>
 <polygon points="251.7,307.5 262.5,313.8 262.5,326.2 251.7,320.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,307.5 262.5,313.8 262.5,326.2 251.7,320.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,307.5 262.5,313.8 262.5,326.2 251.7,320.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 313.75)"/>
 <polygon points="262.5,313.8 273.3,320.0 273.3,332.5 262.5,326.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,313.8 273.3,320.0 273.3,332.5 262.5,326.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,313.8 273.3,320.0 273.3,332.5 262.5,326.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 320.00)"/>
 <polygon points="273.3,320.0 284.1,326.2 284.1,338.8 273.3,332.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,320.0 284.1,326.2 284.1,338.8 273.3,332.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,320.0 284.1,326.2 284.1,338.8 273.3,332.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 326.25)"/>
 <polygon points="284.1,326.2 295.0,332.5 295.0,345.0 284.1,338.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,326.2 295.0,332.5 295.0,345.0 284.1,338.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,326.2 295.0,332.5 295.0,345.0 284.1,338.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 332.50)"/>
 <polygon points="295.0,332.5 305.8,338.8 305.8,351.2 295.0,345.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,332.5 305.8,338.8 305.8,351.2 295.0,345.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,332.5 305.8,338.8 305.8,351.2 295.0,345.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 338.75)"/>
 <polygon points="305.8,338.8 316.6,345.0 316.6,357.5 305.8,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,338.8 316.6,345.0 316.6,357.5 305.8,351.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,338.8 316.6,345.0 316.6,357.5 305.8,351.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 345.00)"/>
 <polygon points="316.6,345.0 327.4,351.2 327.4,363.8 316.6,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,345.0 327.4,351.2 327.4,363.8 316.6,357.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,345.0 327.4,351.2 327.4,363.8 316.6,357.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 351.25)"/>
 <polygon points="327.4,351.2 338.3,357.5 338.3,370.0 327.4,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,351.2 338.3,357.5 338.3,370.0 327.4,363.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,351.2 338.3,357.5 338.3,370.0 327.4,363.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 357.50)"/>
 <polygon points="338.3,357.5 349.1,363.8 349.1,376.2 338.3,370.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,357.5 349.1,363.8 349.1,376.2 338.3,370.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,357.5 349.1,363.8 349.1,376.2 338.3,370.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 363.75)"/>
 <polygon points="349.1,363.8 359.9,370.0 359.9,382.5 349.1,376.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,363.8 359.9,370.0 359.9,382.5 349.1,376.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,363.8 359.9,370.0 359.9,382.5 349.1,376.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 370.00)"/>
 <polygon points="359.9,370.0 370.7,376.2 370.7,388.8 359.9,382.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,370.0 370.7,376.2 370.7,388.8 359.9,382.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,370.0 370.7,376.2 370.7,388.8 359.9,382.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 376.25)"/>
 <polygon points="370.7,376.2 381.6,382.5 381.6,395.0 370.7,388.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,376.2 381.6,382.5 381.6,395.0 370.7,388.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,376.2 381.6,382.5 381.6,395.0 370.7,388.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 382.50)"/>
 <polygon points="381.6,382.5 392.4,388.8 392.4,401.2 381.6,395.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,382.5 392.4,388.8 392.4,401.2 381.6,395.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,382.5 392.4,388.8 392.4,401.2 381.6,395.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 388.75)"/>
 <polygon points="392.4,388.8 403.2,382.5 403.2,395.0 392.4,401.2" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,388.8 403.2,382.5 403.2,395.0 392.4,401.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,388.8 403.2,382.5 403.2,395.0 392.4,401.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 276.25)"/>
 <polygon points="219.2,276.2 230.0,282.5 230.0,295.0 219.2,288.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,276.2 230.0,282.5 230.0,295.0 219.2,288.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,276.2 230.0,282.5 230.0,295.0 219.2,288.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 282.50)"/>
 <polygon points="230.0,282.5 240.8,288.8 240.8,301.2 230.0,295.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,282.5 240.8,288.8 240.8,301.2 230.0,295.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,282.5 240.8,288.8 240.8,301.2 230.0,295.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 288.75)"/>
 <polygon points="240.8,288.8 251.7,295.0 251.7,307.5 240.8,301.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,288.8 251.7,295.0 251.7,307.5 240.8,301.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,288.8 251.7,295.0 251.7,307.5 240.8,301.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 295.00)"/>
 <polygon points="251.7,295.0 262.5,301.2 262.5,313.8 251.7,307.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,295.0 262.5,301.2 262.5,313.8 251.7,307.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,295.0 262.5,301.2 262.5,313.8 251.7,307.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 301.25)"/>
 <polygon points="262.5,301.2 273.3,307.5 273.3,320.0 262.5,313.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,301.2 273.3,307.5 273.3,320.0 262.5,313.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,301.2 273.3,307.5 273.3,320.0 262.5,313.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 307.50)"/>
 <polygon points="273.3,307.5 284.1,313.8 284.1,326.2 273.3,320.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,307.5 284.1,313.8 284.1,326.2 273.3,320.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,307.5 284.1,313.8 284.1,326.2 273.3,320.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 313.75)"/>
 <polygon points="284.1,313.8 295.0,320.0 295.0,332.5 284.1,326.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,313.8 295.0,320.0 295.0,332.5 284.1,326.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,313.8 295.0,320.0 295.0,332.5 284.1,326.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 320.00)"/>
 <polygon points="295.0,320.0 305.8,326.2 305.8,338.8 295.0,332.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,320.0 305.8,326.2 305.8,338.8 295.0,332.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,320.0 305.8,326.2 305.8,338.8 295.0,332.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 326.25)"/>
 <polygon points="305.8,326.2 316.6,332.5 316.6,345.0 305.8,338.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,326.2 316.6,332.5 316.6,345.0 305.8,338.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,326.2 316.6,332.5 316.6,345.0 305.8,338.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 332.50)"/>
 <polygon points="316.6,332.5 327.4,338.8 327.4,351.2 316.6,345.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,332.5 327.4,338.8 327.4,351.2 316.6,345.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,332.5 327.4,338.8 327.4,351.2 316.6,345.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 338.75)"/>
 <polygon points="327.4,338.8 338.3,345.0 338.3,357.5 327.4,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,338.8 338.3,345.0 338.3,357.5 327.4,351.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,338.8 338.3,345.0 338.3,357.5 327.4,351.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 345.00)"/>
 <polygon points="338.3,345.0 349.1,351.2 349.1,363.8 338.3,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,345.0 349.1,351.2 349.1,363.8 338.3,357.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,345.0 349.1,351.2 349.1,363.8 338.3,357.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 351.25)"/>
 <polygon points="349.1,351.2 359.9,357.5 359.9,370.0 349.1,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,351.2 359.9,357.5 359.9,370.0 349.1,363.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,351.2 359.9,357.5 359.9,370.0 349.1,363.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 357.50)"/>
 <polygon points="359.9,357.5 370.7,363.8 370.7,376.2 359.9,370.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,357.5 370.7,363.8 370.7,376.2 359.9,370.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,357.5 370.7,363.8 370.7,376.2 359.9,370.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 363.75)"/>
 <polygon points="370.7,363.8 381.6,370.0 381.6,382.5 370.7,376.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,363.8 381.6,370.0 381.6,382.5 370.7,376.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,363.8 381.6,370.0 381.6,382.5 370.7,376.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 370.00)"/>
 <polygon points="381.6,370.0 392.4,376.2 392.4,388.8 381.6,382.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,370.0 392.4,376.2 392.4,388.8 381.6,382.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,370.0 392.4,376.2 392.4,388.8 381.6,382.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 376.25)"/>
 <polygon points="392.4,376.2 403.2,370.0 403.2,382.5 392.4,388.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,376.2 403.2,370.0 403.2,382.5 392.4,388.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,376.2 403.2,370.0 403.2,382.5 392.4,388.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 263.75)"/>
 <polygon points="219.2,263.8 230.0,270.0 230.0,282.5 219.2,276.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,263.8 230.0,270.0 230.0,282.5 219.2,276.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,263.8 230.0,270.0 230.0,282.5 219.2,276.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 270.00)"/>
 <polygon points="230.0,270.0 240.8,276.2 240.8,288.8 230.0,282.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,270.0 240.8,276.2 240.8,288.8 230.0,282.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,270.0 240.8,276.2 240.8,288.8 230.0,282.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 276.25)"/>
 <polygon points="240.8,276.2 251.7,282.5 251.7,295.0 240.8,288.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,276.2 251.7,282.5 251.7,295.0 240.8,288.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,276.2 251.7,282.5 251.7,295.0 240.8,288.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 282.50)"/>
 <polygon points="251.7,282.5 262.5,288.8 262.5,301.2 251.7,295.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,282.5 262.5,288.8 262.5,301.2 251.7,295.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,282.5 262.5,288.8 262.5,301.2 251.7,295.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 288.75)"/>
 <polygon points="262.5,288.8 273.3,295.0 273.3,307.5 262.5,301.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,288.8 273.3,295.0 273.3,307.5 262.5,301.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,288.8 273.3,295.0 273.3,307.5 262.5,301.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 295.00)"/>
 <polygon points="273.3,295.0 284.1,301.2 284.1,313.8 273.3,307.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,295.0 284.1,301.2 284.1,313.8 273.3,307.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,295.0 284.1,301.2 284.1,313.8 273.3,307.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 301.25)"/>
 <polygon points="284.1,301.2 295.0,307.5 295.0,320.0 284.1,313.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,301.2 295.0,307.5 295.0,320.0 284.1,313.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,301.2 295.0,307.5 295.0,320.0 284.1,313.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 307.50)"/>
 <polygon points="295.0,307.5 305.8,313.8 305.8,326.2 295.0,320.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,307.5 305.8,313.8 305.8,326.2 295.0,320.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,307.5 305.8,313.8 305.8,326.2 295.0,320.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 313.75)"/>
 <polygon points="305.8,313.8 316.6,320.0 316.6,332.5 305.8,326.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,313.8 316.6,320.0 316.6,332.5 305.8,326.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,313.8 316.6,320.0 316.6,332.5 305.8,326.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 320.00)"/>
 <polygon points="316.6,320.0 327.4,326.2 327.4,338.8 316.6,332.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,320.0 327.4,326.2 327.4,338.8 316.6,332.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,320.0 327.4,326.2 327.4,338.8 316.6,332.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 326.25)"/>
 <polygon points="327.4,326.2 338.3,332.5 338.3,345.0 327.4,338.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,326.2 338.3,332.5 338.3,345.0 327.4,338.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,326.2 338.3,332.5 338.3,345.0 327.4,338.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 332.50)"/>
 <polygon points="338.3,332.5 349.1,338.8 349.1,351.2 338.3,345.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,332.5 349.1,338.8 349.1,351.2 338.3,345.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,332.5 349.1,338.8 349.1,351.2 338.3,345.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 338.75)"/>
 <polygon points="349.1,338.8 359.9,345.0 359.9,357.5 349.1,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,338.8 359.9,345.0 359.9,357.5 349.1,351.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,338.8 359.9,345.0 359.9,357.5 349.1,351.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 345.00)"/>
 <polygon points="359.9,345.0 370.7,351.2 370.7,363.8 359.9,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,345.0 370.7,351.2 370.7,363.8 359.9,357.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,345.0 370.7,351.2 370.7,363.8 359.9,357.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 351.25)"/>
 <polygon points="370.7,351.2 381.6,357.5 381.6,370.0 370.7,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,351.2 381.6,357.5 381.6,370.0 370.7,363.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,351.2 381.6,357.5 381.6,370.0 370.7,363.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 357.50)"/>
 <polygon points="381.6,357.5 392.4,363.8 392.4,376.2 381.6,370.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,357.5 392.4,363.8 392.4,376.2 381.6,370.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,357.5 392.4,363.8 392.4,376.2 381.6,370.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 363.75)"/>
 <polygon points="392.4,363.8 403.2,357.5 403.2,370.0 392.4,376.2" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,363.8 403.2,357.5 403.2,370.0 392.4,376.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,363.8 403.2,357.5 403.2,370.0 392.4,376.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 251.25)"/>
 <polygon points="219.2,251.2 230.0,257.5 230.0,270.0 219.2,263.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,251.2 230.0,257.5 230.0,270.0 219.2,263.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,251.2 230.0,257.5 230.0,270.0 219.2,263.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 257.50)"/>
 <polygon points="230.0,257.5 240.8,263.8 240.8,276.2 230.0,270.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,257.5 240.8,263.8 240.8,276.2 230.0,270.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,257.5 240.8,263.8 240.8,276.2 230.0,270.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 263.75)"/>
 <polygon points="240.8,263.8 251.7,270.0 251.7,282.5 240.8,276.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,263.8 251.7,270.0 251.7,282.5 240.8,276.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,263.8 251.7,270.0 251.7,282.5 240.8,276.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 270.00)"/>
 <polygon points="251.7,270.0 262.5,276.2 262.5,288.8 251.7,282.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,270.0 262.5,276.2 262.5,288.8 251.7,282.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,270.0 262.5,276.2 262.5,288.8 251.7,282.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 276.25)"/>
 <polygon points="262.5,276.2 273.3,282.5 273.3,295.0 262.5,288.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,276.2 273.3,282.5 273.3,295.0 262.5,288.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,276.2 273.3,282.5 273.3,295.0 262.5,288.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 282.50)"/>
 <polygon points="273.3,282.5 284.1,288.8 284.1,301.2 273.3,295.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,282.5 284.1,288.8 284.1,301.2 273.3,295.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,282.5 284.1,288.8 284.1,301.2 273.3,295.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 288.75)"/>
 <polygon points="284.1,288.8 295.0,295.0 295.0,307.5 284.1,301.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,288.8 295.0,295.0 295.0,307.5 284.1,301.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,288.8 295.0,295.0 295.0,307.5 284.1,301.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 295.00)"/>
 <polygon points="295.0,295.0 305.8,301.2 305.8,313.8 295.0,307.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,295.0 305.8,301.2 305.8,313.8 295.0,307.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,295.0 305.8,301.2 305.8,313.8 295.0,307.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 301.25)"/>
 <polygon points="305.8,301.2 316.6,307.5 316.6,320.0 305.8,313.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,301.2 316.6,307.5 316.6,320.0 305.8,313.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,301.2 316.6,307.5 316.6,320.0 305.8,313.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 307.50)"/>
 <polygon points="316.6,307.5 327.4,313.8 327.4,326.2 316.6,320.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,307.5 327.4,313.8 327.4,326.2 316.6,320.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,307.5 327.4,313.8 327.4,326.2 316.6,320.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 313.75)"/>
 <polygon points="327.4,313.8 338.3,320.0 338.3,332.5 327.4,326.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,313.8 338.3,320.0 338.3,332.5 327.4,326.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,313.8 338.3,320.0 338.3,332.5 327.4,326.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 320.00)"/>
 <polygon points="338.3,320.0 349.1,326.2 349.1,338.8 338.3,332.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,320.0 349.1,326.2 349.1,338.8 338.3,332.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,320.0 349.1,326.2 349.1,338.8 338.3,332.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 326.25)"/>
 <polygon points="349.1,326.2 359.9,332.5 359.9,345.0 349.1,338.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,326.2 359.9,332.5 359.9,345.0 349.1,338.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,326.2 359.9,332.5 359.9,345.0 349.1,338.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 332.50)"/>
 <polygon points="359.9,332.5 370.7,338.8 370.7,351.2 359.9,345.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,332.5 370.7,338.8 370.7,351.2 359.9,345.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,332.5 370.7,338.8 370.7,351.2 359.9,345.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 338.75)"/>
 <polygon points="370.7,338.8 381.6,345.0 381.6,357.5 370.7,351.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,338.8 381.6,345.0 381.6,357.5 370.7,351.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,338.8 381.6,345.0 381.6,357.5 370.7,351.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 345.00)"/>
 <polygon points="381.6,345.0 392.4,351.2 392.4,363.8 381.6,357.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,345.0 392.4,351.2 392.4,363.8 381.6,357.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,345.0 392.4,351.2 392.4,363.8 381.6,357.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 351.25)"/>
 <polygon points="392.4,351.2 403.2,345.0 403.2,357.5 392.4,363.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,351.2 403.2,345.0 403.2,357.5 392.4,363.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,351.2 403.2,345.0 403.2,357.5 392.4,363.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 238.75)"/>
 <polygon points="219.2,238.8 230.0,245.0 230.0,257.5 219.2,251.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,238.8 230.0,245.0 230.0,257.5 219.2,251.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,238.8 230.0,245.0 230.0,257.5 219.2,251.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 245.00)"/>
 <polygon points="230.0,245.0 240.8,251.2 240.8,263.8 230.0,257.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,245.0 240.8,251.2 240.8,263.8 230.0,257.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,245.0 240.8,251.2 240.8,263.8 230.0,257.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 251.25)"/>
 <polygon points="240.8,251.2 251.7,257.5 251.7,270.0 240.8,263.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,251.2 251.7,257.5 251.7,270.0 240.8,263.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,251.2 251.7,257.5 251.7,270.0 240.8,263.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 257.50)"/>
 <polygon points="251.7,257.5 262.5,263.8 262.5,276.2 251.7,270.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,257.5 262.5,263.8 262.5,276.2 251.7,270.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,257.5 262.5,263.8 262.5,276.2 251.7,270.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 263.75)"/>
 <polygon points="262.5,263.8 273.3,270.0 273.3,282.5 262.5,276.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,263.8 273.3,270.0 273.3,282.5 262.5,276.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,263.8 273.3,270.0 273.3,282.5 262.5,276.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 270.00)"/>
 <polygon points="273.3,270.0 284.1,276.2 284.1,288.8 273.3,282.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,270.0 284.1,276.2 284.1,288.8 273.3,282.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,270.0 284.1,276.2 284.1,288.8 273.3,282.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 276.25)"/>
 <polygon points="284.1,276.2 295.0,282.5 295.0,295.0 284.1,288.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,276.2 295.0,282.5 295.0,295.0 284.1,288.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,276.2 295.0,282.5 295.0,295.0 284.1,288.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 282.50)"/>
 <polygon points="295.0,282.5 305.8,288.8 305.8,301.2 295.0,295.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,282.5 305.8,288.8 305.8,301.2 295.0,295.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,282.5 305.8,288.8 305.8,301.2 295.0,295.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 288.75)"/>
 <polygon points="305.8,288.8 316.6,295.0 316.6,307.5 305.8,301.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,288.8 316.6,295.0 316.6,307.5 305.8,301.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,288.8 316.6,295.0 316.6,307.5 305.8,301.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 295.00)"/>
 <polygon points="316.6,295.0 327.4,301.2 327.4,313.8 316.6,307.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,295.0 327.4,301.2 327.4,313.8 316.6,307.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,295.0 327.4,301.2 327.4,313.8 316.6,307.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 301.25)"/>
 <polygon points="327.4,301.2 338.3,307.5 338.3,320.0 327.4,313.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,301.2 338.3,307.5 338.3,320.0 327.4,313.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,301.2 338.3,307.5 338.3,320.0 327.4,313.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 307.50)"/>
 <polygon points="338.3,307.5 349.1,313.8 349.1,326.2 338.3,320.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,307.5 349.1,313.8 349.1,326.2 338.3,320.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,307.5 349.1,313.8 349.1,326.2 338.3,320.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 313.75)"/>
 <polygon points="349.1,313.8 359.9,320.0 359.9,332.5 349.1,326.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,313.8 359.9,320.0 359.9,332.5 349.1,326.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,313.8 359.9,320.0 359.9,332.5 349.1,326.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 320.00)"/>
 <polygon points="359.9,320.0 370.7,326.2 370.7,338.8 359.9,332.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,320.0 370.7,326.2 370.7,338.8 359.9,332.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,320.0 370.7,326.2 370.7,338.8 359.9,332.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 326.25)"/>
 <polygon points="370.7,326.2 381.6,332.5 381.6,345.0 370.7,338.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,326.2 381.6,332.5 381.6,345.0 370.7,338.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,326.2 381.6,332.5 381.6,345.0 370.7,338.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 332.50)"/>
 <polygon points="381.6,332.5 392.4,338.8 392.4,351.2 381.6,345.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,332.5 392.4,338.8 392.4,351.2 381.6,345.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,332.5 392.4,338.8 392.4,351.2 381.6,345.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 338.75)"/>
 <polygon points="392.4,338.8 403.2,332.5 403.2,345.0 392.4,351.2" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,338.8 403.2,332.5 403.2,345.0 392.4,351.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,338.8 403.2,332.5 403.2,345.0 392.4,351.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 226.25)"/>
 <polygon points="219.2,226.2 230.0,232.5 230.0,245.0 219.2,238.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,226.2 230.0,232.5 230.0,245.0 219.2,238.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,226.2 230.0,232.5 230.0,245.0 219.2,238.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 232.50)"/>
 <polygon points="230.0,232.5 240.8,238.8 240.8,251.2 230.0,245.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,232.5 240.8,238.8 240.8,251.2 230.0,245.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,232.5 240.8,238.8 240.8,251.2 230.0,245.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 238.75)"/>
 <polygon points="240.8,238.8 251.7,245.0 251.7,257.5 240.8,251.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,238.8 251.7,245.0 251.7,257.5 240.8,251.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,238.8 251.7,245.0 251.7,257.5 240.8,251.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 245.00)"/>
 <polygon points="251.7,245.0 262.5,251.2 262.5,263.8 251.7,257.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,245.0 262.5,251.2 262.5,263.8 251.7,257.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,245.0 262.5,251.2 262.5,263.8 251.7,257.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 251.25)"/>
 <polygon points="262.5,251.2 273.3,257.5 273.3,270.0 262.5,263.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,251.2 273.3,257.5 273.3,270.0 262.5,263.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,251.2 273.3,257.5 273.3,270.0 262.5,263.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 257.50)"/>
 <polygon points="273.3,257.5 284.1,263.8 284.1,276.2 273.3,270.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,257.5 284.1,263.8 284.1,276.2 273.3,270.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,257.5 284.1,263.8 284.1,276.2 273.3,270.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 263.75)"/>
 <polygon points="284.1,263.8 295.0,270.0 295.0,282.5 284.1,276.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,263.8 295.0,270.0 295.0,282.5 284.1,276.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,263.8 295.0,270.0 295.0,282.5 284.1,276.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 270.00)"/>
 <polygon points="295.0,270.0 305.8,276.2 305.8,288.8 295.0,282.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,270.0 305.8,276.2 305.8,288.8 295.0,282.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,270.0 305.8,276.2 305.8,288.8 295.0,282.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 276.25)"/>
 <polygon points="305.8,276.2 316.6,282.5 316.6,295.0 305.8,288.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,276.2 316.6,282.5 316.6,295.0 305.8,288.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,276.2 316.6,282.5 316.6,295.0 305.8,288.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 282.50)"/>
 <polygon points="316.6,282.5 327.4,288.8 327.4,301.2 316.6,295.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,282.5 327.4,288.8 327.4,301.2 316.6,295.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,282.5 327.4,288.8 327.4,301.2 316.6,295.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 288.75)"/>
 <polygon points="327.4,288.8 338.3,295.0 338.3,307.5 327.4,301.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,288.8 338.3,295.0 338.3,307.5 327.4,301.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,288.8 338.3,295.0 338.3,307.5 327.4,301.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 295.00)"/>
 <polygon points="338.3,295.0 349.1,301.2 349.1,313.8 338.3,307.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,295.0 349.1,301.2 349.1,313.8 338.3,307.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,295.0 349.1,301.2 349.1,313.8 338.3,307.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 301.25)"/>
 <polygon points="349.1,301.2 359.9,307.5 359.9,320.0 349.1,313.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,301.2 359.9,307.5 359.9,320.0 349.1,313.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,301.2 359.9,307.5 359.9,320.0 349.1,313.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 307.50)"/>
 <polygon points="359.9,307.5 370.7,313.8 370.7,326.2 359.9,320.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,307.5 370.7,313.8 370.7,326.2 359.9,320.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,307.5 370.7,313.8 370.7,326.2 359.9,320.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 313.75)"/>
 <polygon points="370.7,313.8 381.6,320.0 381.6,332.5 370.7,326.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,313.8 381.6,320.0 381.6,332.5 370.7,326.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,313.8 381.6,320.0 381.6,332.5 370.7,326.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 320.00)"/>
 <polygon points="381.6,320.0 392.4,326.2 392.4,338.8 381.6,332.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,320.0 392.4,326.2 392.4,338.8 381.6,332.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,320.0 392.4,326.2 392.4,338.8 381.6,332.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 326.25)"/>
 <polygon points="392.4,326.2 403.2,320.0 403.2,332.5 392.4,338.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,326.2 403.2,320.0 403.2,332.5 392.4,338.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,326.2 403.2,320.0 403.2,332.5 392.4,338.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 213.75)"/>
 <polygon points="219.2,213.8 230.0,220.0 230.0,232.5 219.2,226.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,213.8 230.0,220.0 230.0,232.5 219.2,226.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,213.8 230.0,220.0 230.0,232.5 219.2,226.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 220.00)"/>
 <polygon points="230.0,220.0 240.8,226.2 240.8,238.8 230.0,232.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,220.0 240.8,226.2 240.8,238.8 230.0,232.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,220.0 240.8,226.2 240.8,238.8 230.0,232.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 226.25)"/>
 <polygon points="240.8,226.2 251.7,232.5 251.7,245.0 240.8,238.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,226.2 251.7,232.5 251.7,245.0 240.8,238.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,226.2 251.7,232.5 251.7,245.0 240.8,238.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 232.50)"/>
 <polygon points="251.7,232.5 262.5,238.8 262.5,251.2 251.7,245.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,232.5 262.5,238.8 262.5,251.2 251.7,245.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,232.5 262.5,238.8 262.5,251.2 251.7,245.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 238.75)"/>
 <polygon points="262.5,238.8 273.3,245.0 273.3,257.5 262.5,251.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,238.8 273.3,245.0 273.3,257.5 262.5,251.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,238.8 273.3,245.0 273.3,257.5 262.5,251.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 245.00)"/>
 <polygon points="273.3,245.0 284.1,251.2 284.1,263.8 273.3,257.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,245.0 284.1,251.2 284.1,263.8 273.3,257.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,245.0 284.1,251.2 284.1,263.8 273.3,257.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 251.25)"/>
 <polygon points="284.1,251.2 295.0,257.5 295.0,270.0 284.1,263.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,251.2 295.0,257.5 295.0,270.0 284.1,263.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,251.2 295.0,257.5 295.0,270.0 284.1,263.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 257.50)"/>
 <polygon points="295.0,257.5 305.8,263.8 305.8,276.2 295.0,270.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,257.5 305.8,263.8 305.8,276.2 295.0,270.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,257.5 305.8,263.8 305.8,276.2 295.0,270.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 263.75)"/>
 <polygon points="305.8,263.8 316.6,270.0 316.6,282.5 305.8,276.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,263.8 316.6,270.0 316.6,282.5 305.8,276.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,263.8 316.6,270.0 316.6,282.5 305.8,276.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 270.00)"/>
 <polygon points="316.6,270.0 327.4,276.2 327.4,288.8 316.6,282.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,270.0 327.4,276.2 327.4,288.8 316.6,282.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,270.0 327.4,276.2 327.4,288.8 316.6,282.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 276.25)"/>
 <polygon points="327.4,276.2 338.3,282.5 338.3,295.0 327.4,288.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,276.2 338.3,282.5 338.3,295.0 327.4,288.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,276.2 338.3,282.5 338.3,295.0 327.4,288.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 282.50)"/>
 <polygon points="338.3,282.5 349.1,288.8 349.1,301.2 338.3,295.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,282.5 349.1,288.8 349.1,301.2 338.3,295.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,282.5 349.1,288.8 349.1,301.2 338.3,295.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 288.75)"/>
 <polygon points="349.1,288.8 359.9,295.0 359.9,307.5 349.1,301.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,288.8 359.9,295.0 359.9,307.5 349.1,301.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,288.8 359.9,295.0 359.9,307.5 349.1,301.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 295.00)"/>
 <polygon points="359.9,295.0 370.7,301.2 370.7,313.8 359.9,307.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,295.0 370.7,301.2 370.7,313.8 359.9,307.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,295.0 370.7,301.2 370.7,313.8 359.9,307.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 301.25)"/>
 <polygon points="370.7,301.2 381.6,307.5 381.6,320.0 370.7,313.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,301.2 381.6,307.5 381.6,320.0 370.7,313.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,301.2 381.6,307.5 381.6,320.0 370.7,313.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 307.50)"/>
 <polygon points="381.6,307.5 392.4,313.8 392.4,326.2 381.6,320.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,307.5 392.4,313.8 392.4,326.2 381.6,320.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,307.5 392.4,313.8 392.4,326.2 381.6,320.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 313.75)"/>
 <polygon points="392.4,313.8 403.2,307.5 403.2,320.0 392.4,326.2" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,313.8 403.2,307.5 403.2,320.0 392.4,326.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,313.8 403.2,307.5 403.2,320.0 392.4,326.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 201.25)"/>
 <polygon points="219.2,201.2 230.0,207.5 230.0,220.0 219.2,213.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,201.2 230.0,207.5 230.0,220.0 219.2,213.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,201.2 230.0,207.5 230.0,220.0 219.2,213.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 207.50)"/>
 <polygon points="230.0,207.5 240.8,213.8 240.8,226.2 230.0,220.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,207.5 240.8,213.8 240.8,226.2 230.0,220.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,207.5 240.8,213.8 240.8,226.2 230.0,220.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 213.75)"/>
 <polygon points="240.8,213.8 251.7,220.0 251.7,232.5 240.8,226.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,213.8 251.7,220.0 251.7,232.5 240.8,226.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,213.8 251.7,220.0 251.7,232.5 240.8,226.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 220.00)"/>
 <polygon points="251.7,220.0 262.5,226.2 262.5,238.8 251.7,232.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,220.0 262.5,226.2 262.5,238.8 251.7,232.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,220.0 262.5,226.2 262.5,238.8 251.7,232.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 226.25)"/>
 <polygon points="262.5,226.2 273.3,232.5 273.3,245.0 262.5,238.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,226.2 273.3,232.5 273.3,245.0 262.5,238.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,226.2 273.3,232.5 273.3,245.0 262.5,238.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 232.50)"/>
 <polygon points="273.3,232.5 284.1,238.8 284.1,251.2 273.3,245.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,232.5 284.1,238.8 284.1,251.2 273.3,245.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,232.5 284.1,238.8 284.1,251.2 273.3,245.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 238.75)"/>
 <polygon points="284.1,238.8 295.0,245.0 295.0,257.5 284.1,251.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,238.8 295.0,245.0 295.0,257.5 284.1,251.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,238.8 295.0,245.0 295.0,257.5 284.1,251.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 245.00)"/>
 <polygon points="295.0,245.0 305.8,251.2 305.8,263.8 295.0,257.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,245.0 305.8,251.2 305.8,263.8 295.0,257.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,245.0 305.8,251.2 305.8,263.8 295.0,257.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 251.25)"/>
 <polygon points="305.8,251.2 316.6,257.5 316.6,270.0 305.8,263.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,251.2 316.6,257.5 316.6,270.0 305.8,263.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,251.2 316.6,257.5 316.6,270.0 305.8,263.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 257.50)"/>
 <polygon points="316.6,257.5 327.4,263.8 327.4,276.2 316.6,270.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,257.5 327.4,263.8 327.4,276.2 316.6,270.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,257.5 327.4,263.8 327.4,276.2 316.6,270.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 263.75)"/>
 <polygon points="327.4,263.8 338.3,270.0 338.3,282.5 327.4,276.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,263.8 338.3,270.0 338.3,282.5 327.4,276.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,263.8 338.3,270.0 338.3,282.5 327.4,276.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 270.00)"/>
 <polygon points="338.3,270.0 349.1,276.2 349.1,288.8 338.3,282.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,270.0 349.1,276.2 349.1,288.8 338.3,282.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,270.0 349.1,276.2 349.1,288.8 338.3,282.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 276.25)"/>
 <polygon points="349.1,276.2 359.9,282.5 359.9,295.0 349.1,288.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,276.2 359.9,282.5 359.9,295.0 349.1,288.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,276.2 359.9,282.5 359.9,295.0 349.1,288.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 282.50)"/>
 <polygon points="359.9,282.5 370.7,288.8 370.7,301.2 359.9,295.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,282.5 370.7,288.8 370.7,301.2 359.9,295.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,282.5 370.7,288.8 370.7,301.2 359.9,295.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 288.75)"/>
 <polygon points="370.7,288.8 381.6,295.0 381.6,307.5 370.7,301.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,288.8 381.6,295.0 381.6,307.5 370.7,301.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,288.8 381.6,295.0 381.6,307.5 370.7,301.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 295.00)"/>
 <polygon points="381.6,295.0 392.4,301.2 392.4,313.8 381.6,307.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,295.0 392.4,301.2 392.4,313.8 381.6,307.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,295.0 392.4,301.2 392.4,313.8 381.6,307.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 301.25)"/>
 <polygon points="392.4,301.2 403.2,295.0 403.2,307.5 392.4,313.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,301.2 403.2,295.0 403.2,307.5 392.4,313.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,301.2 403.2,295.0 403.2,307.5 392.4,313.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 188.75)"/>
 <polygon points="219.2,188.8 230.0,195.0 230.0,207.5 219.2,201.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,188.8 230.0,195.0 230.0,207.5 219.2,201.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,188.8 230.0,195.0 230.0,207.5 219.2,201.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 195.00)"/>
 <polygon points="230.0,195.0 240.8,201.2 240.8,213.8 230.0,207.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,195.0 240.8,201.2 240.8,213.8 230.0,207.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,195.0 240.8,201.2 240.8,213.8 230.0,207.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 201.25)"/>
 <polygon points="240.8,201.2 251.7,207.5 251.7,220.0 240.8,213.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,201.2 251.7,207.5 251.7,220.0 240.8,213.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,201.2 251.7,207.5 251.7,220.0 240.8,213.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 207.50)"/>
 <polygon points="251.7,207.5 262.5,213.8 262.5,226.2 251.7,220.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,207.5 262.5,213.8 262.5,226.2 251.7,220.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,207.5 262.5,213.8 262.5,226.2 251.7,220.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 213.75)"/>
 <polygon points="262.5,213.8 273.3,220.0 273.3,232.5 262.5,226.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,213.8 273.3,220.0 273.3,232.5 262.5,226.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,213.8 273.3,220.0 273.3,232.5 262.5,226.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 220.00)"/>
 <polygon points="273.3,220.0 284.1,226.2 284.1,238.8 273.3,232.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,220.0 284.1,226.2 284.1,238.8 273.3,232.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,220.0 284.1,226.2 284.1,238.8 273.3,232.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 226.25)"/>
 <polygon points="284.1,226.2 295.0,232.5 295.0,245.0 284.1,238.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,226.2 295.0,232.5 295.0,245.0 284.1,238.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,226.2 295.0,232.5 295.0,245.0 284.1,238.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 232.50)"/>
 <polygon points="295.0,232.5 305.8,238.8 305.8,251.2 295.0,245.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,232.5 305.8,238.8 305.8,251.2 295.0,245.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,232.5 305.8,238.8 305.8,251.2 295.0,245.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 238.75)"/>
 <polygon points="305.8,238.8 316.6,245.0 316.6,257.5 305.8,251.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,238.8 316.6,245.0 316.6,257.5 305.8,251.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,238.8 316.6,245.0 316.6,257.5 305.8,251.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 245.00)"/>
 <polygon points="316.6,245.0 327.4,251.2 327.4,263.8 316.6,257.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,245.0 327.4,251.2 327.4,263.8 316.6,257.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,245.0 327.4,251.2 327.4,263.8 316.6,257.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 251.25)"/>
 <polygon points="327.4,251.2 338.3,257.5 338.3,270.0 327.4,263.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,251.2 338.3,257.5 338.3,270.0 327.4,263.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,251.2 338.3,257.5 338.3,270.0 327.4,263.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 257.50)"/>
 <polygon points="338.3,257.5 349.1,263.8 349.1,276.2 338.3,270.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,257.5 349.1,263.8 349.1,276.2 338.3,270.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,257.5 349.1,263.8 349.1,276.2 338.3,270.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 263.75)"/>
 <polygon points="349.1,263.8 359.9,270.0 359.9,282.5 349.1,276.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,263.8 359.9,270.0 359.9,282.5 349.1,276.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,263.8 359.9,270.0 359.9,282.5 349.1,276.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 270.00)"/>
 <polygon points="359.9,270.0 370.7,276.2 370.7,288.8 359.9,282.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,270.0 370.7,276.2 370.7,288.8 359.9,282.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,270.0 370.7,276.2 370.7,288.8 359.9,282.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 276.25)"/>
 <polygon points="370.7,276.2 381.6,282.5 381.6,295.0 370.7,288.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,276.2 381.6,282.5 381.6,295.0 370.7,288.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,276.2 381.6,282.5 381.6,295.0 370.7,288.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 282.50)"/>
 <polygon points="381.6,282.5 392.4,288.8 392.4,301.2 381.6,295.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,282.5 392.4,288.8 392.4,301.2 381.6,295.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,282.5 392.4,288.8 392.4,301.2 381.6,295.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 288.75)"/>
 <polygon points="392.4,288.8 403.2,282.5 403.2,295.0 392.4,301.2" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,288.8 403.2,282.5 403.2,295.0 392.4,301.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,288.8 403.2,282.5 403.2,295.0 392.4,301.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 176.25)"/>
 <polygon points="219.2,176.2 230.0,182.5 230.0,195.0 219.2,188.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,176.2 230.0,182.5 230.0,195.0 219.2,188.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,176.2 230.0,182.5 230.0,195.0 219.2,188.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 182.50)"/>
 <polygon points="230.0,182.5 240.8,188.8 240.8,201.2 230.0,195.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,182.5 240.8,188.8 240.8,201.2 230.0,195.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,182.5 240.8,188.8 240.8,201.2 230.0,195.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 188.75)"/>
 <polygon points="240.8,188.8 251.7,195.0 251.7,207.5 240.8,201.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,188.8 251.7,195.0 251.7,207.5 240.8,201.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,188.8 251.7,195.0 251.7,207.5 240.8,201.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 195.00)"/>
 <polygon points="251.7,195.0 262.5,201.2 262.5,213.8 251.7,207.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,195.0 262.5,201.2 262.5,213.8 251.7,207.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,195.0 262.5,201.2 262.5,213.8 251.7,207.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 201.25)"/>
 <polygon points="262.5,201.2 273.3,207.5 273.3,220.0 262.5,213.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,201.2 273.3,207.5 273.3,220.0 262.5,213.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,201.2 273.3,207.5 273.3,220.0 262.5,213.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 207.50)"/>
 <polygon points="273.3,207.5 284.1,213.8 284.1,226.2 273.3,220.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,207.5 284.1,213.8 284.1,226.2 273.3,220.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,207.5 284.1,213.8 284.1,226.2 273.3,220.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 213.75)"/>
 <polygon points="284.1,213.8 295.0,220.0 295.0,232.5 284.1,226.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,213.8 295.0,220.0 295.0,232.5 284.1,226.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,213.8 295.0,220.0 295.0,232.5 284.1,226.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 220.00)"/>
 <polygon points="295.0,220.0 305.8,226.2 305.8,238.8 295.0,232.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,220.0 305.8,226.2 305.8,238.8 295.0,232.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,220.0 305.8,226.2 305.8,238.8 295.0,232.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 226.25)"/>
 <polygon points="305.8,226.2 316.6,232.5 316.6,245.0 305.8,238.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,226.2 316.6,232.5 316.6,245.0 305.8,238.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,226.2 316.6,232.5 316.6,245.0 305.8,238.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 232.50)"/>
 <polygon points="316.6,232.5 327.4,238.8 327.4,251.2 316.6,245.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,232.5 327.4,238.8 327.4,251.2 316.6,245.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,232.5 327.4,238.8 327.4,251.2 316.6,245.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 238.75)"/>
 <polygon points="327.4,238.8 338.3,245.0 338.3,257.5 327.4,251.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,238.8 338.3,245.0 338.3,257.5 327.4,251.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,238.8 338.3,245.0 338.3,257.5 327.4,251.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 245.00)"/>
 <polygon points="338.3,245.0 349.1,251.2 349.1,263.8 338.3,257.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,245.0 349.1,251.2 349.1,263.8 338.3,257.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,245.0 349.1,251.2 349.1,263.8 338.3,257.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 251.25)"/>
 <polygon points="349.1,251.2 359.9,257.5 359.9,270.0 349.1,263.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,251.2 359.9,257.5 359.9,270.0 349.1,263.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,251.2 359.9,257.5 359.9,270.0 349.1,263.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 257.50)"/>
 <polygon points="359.9,257.5 370.7,263.8 370.7,276.2 359.9,270.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,257.5 370.7,263.8 370.7,276.2 359.9,270.0" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,257.5 370.7,263.8 370.7,276.2 359.9,270.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 263.75)"/>
 <polygon points="370.7,263.8 381.6,270.0 381.6,282.5 370.7,276.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,263.8 381.6,270.0 381.6,282.5 370.7,276.2" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,263.8 381.6,270.0 381.6,282.5 370.7,276.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 270.00)"/>
 <polygon points="381.6,270.0 392.4,276.2 392.4,288.8 381.6,282.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,270.0 392.4,276.2 392.4,288.8 381.6,282.5" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,270.0 392.4,276.2 392.4,288.8 381.6,282.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 276.25)"/>
 <polygon points="392.4,276.2 403.2,270.0 403.2,282.5 392.4,288.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,276.2 403.2,270.0 403.2,282.5 392.4,288.8" fill="#16a34a" fill-opacity="0.14" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,276.2 403.2,270.0 403.2,282.5 392.4,288.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 163.75)"/>
 <polygon points="219.2,163.8 230.0,170.0 230.0,182.5 219.2,176.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,163.8 230.0,170.0 230.0,182.5 219.2,176.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,163.8 230.0,170.0 230.0,182.5 219.2,176.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 170.00)"/>
 <polygon points="230.0,170.0 240.8,176.2 240.8,188.8 230.0,182.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,170.0 240.8,176.2 240.8,188.8 230.0,182.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,170.0 240.8,176.2 240.8,188.8 230.0,182.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 176.25)"/>
 <polygon points="240.8,176.2 251.7,182.5 251.7,195.0 240.8,188.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,176.2 251.7,182.5 251.7,195.0 240.8,188.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,176.2 251.7,182.5 251.7,195.0 240.8,188.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 182.50)"/>
 <polygon points="251.7,182.5 262.5,188.8 262.5,201.2 251.7,195.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,182.5 262.5,188.8 262.5,201.2 251.7,195.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,182.5 262.5,188.8 262.5,201.2 251.7,195.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 188.75)"/>
 <polygon points="262.5,188.8 273.3,195.0 273.3,207.5 262.5,201.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,188.8 273.3,195.0 273.3,207.5 262.5,201.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,188.8 273.3,195.0 273.3,207.5 262.5,201.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 195.00)"/>
 <polygon points="273.3,195.0 284.1,201.2 284.1,213.8 273.3,207.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,195.0 284.1,201.2 284.1,213.8 273.3,207.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,195.0 284.1,201.2 284.1,213.8 273.3,207.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 201.25)"/>
 <polygon points="284.1,201.2 295.0,207.5 295.0,220.0 284.1,213.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,201.2 295.0,207.5 295.0,220.0 284.1,213.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,201.2 295.0,207.5 295.0,220.0 284.1,213.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 207.50)"/>
 <polygon points="295.0,207.5 305.8,213.8 305.8,226.2 295.0,220.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,207.5 305.8,213.8 305.8,226.2 295.0,220.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,207.5 305.8,213.8 305.8,226.2 295.0,220.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 213.75)"/>
 <polygon points="305.8,213.8 316.6,220.0 316.6,232.5 305.8,226.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,213.8 316.6,220.0 316.6,232.5 305.8,226.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,213.8 316.6,220.0 316.6,232.5 305.8,226.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 220.00)"/>
 <polygon points="316.6,220.0 327.4,226.2 327.4,238.8 316.6,232.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,220.0 327.4,226.2 327.4,238.8 316.6,232.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,220.0 327.4,226.2 327.4,238.8 316.6,232.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 226.25)"/>
 <polygon points="327.4,226.2 338.3,232.5 338.3,245.0 327.4,238.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,226.2 338.3,232.5 338.3,245.0 327.4,238.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,226.2 338.3,232.5 338.3,245.0 327.4,238.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 232.50)"/>
 <polygon points="338.3,232.5 349.1,238.8 349.1,251.2 338.3,245.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,232.5 349.1,238.8 349.1,251.2 338.3,245.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,232.5 349.1,238.8 349.1,251.2 338.3,245.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 238.75)"/>
 <polygon points="349.1,238.8 359.9,245.0 359.9,257.5 349.1,251.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,238.8 359.9,245.0 359.9,257.5 349.1,251.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,238.8 359.9,245.0 359.9,257.5 349.1,251.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 245.00)"/>
 <polygon points="359.9,245.0 370.7,251.2 370.7,263.8 359.9,257.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,245.0 370.7,251.2 370.7,263.8 359.9,257.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,245.0 370.7,251.2 370.7,263.8 359.9,257.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 251.25)"/>
 <polygon points="370.7,251.2 381.6,257.5 381.6,270.0 370.7,263.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,251.2 381.6,257.5 381.6,270.0 370.7,263.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,251.2 381.6,257.5 381.6,270.0 370.7,263.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 257.50)"/>
 <polygon points="381.6,257.5 392.4,263.8 392.4,276.2 381.6,270.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,257.5 392.4,263.8 392.4,276.2 381.6,270.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,257.5 392.4,263.8 392.4,276.2 381.6,270.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 263.75)"/>
 <polygon points="392.4,263.8 403.2,257.5 403.2,270.0 392.4,276.2" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,263.8 403.2,257.5 403.2,270.0 392.4,276.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,263.8 403.2,257.5 403.2,270.0 392.4,276.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 219.17 151.25)"/>
 <polygon points="219.2,151.2 230.0,157.5 230.0,170.0 219.2,163.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="219.2,151.2 230.0,157.5 230.0,170.0 219.2,163.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="219.2,151.2 230.0,157.5 230.0,170.0 219.2,163.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 230.00 145.00)"/>
 <polygon points="230.0,145.0 240.8,151.2 230.0,157.5 219.2,151.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,145.0 240.8,151.2 230.0,157.5 219.2,151.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 230.00 157.50)"/>
 <polygon points="230.0,157.5 240.8,163.8 240.8,176.2 230.0,170.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="230.0,157.5 240.8,163.8 240.8,176.2 230.0,170.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="230.0,157.5 240.8,163.8 240.8,176.2 230.0,170.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 240.83 151.25)"/>
 <polygon points="240.8,151.2 251.7,157.5 240.8,163.8 230.0,157.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,151.2 251.7,157.5 240.8,163.8 230.0,157.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 240.83 163.75)"/>
 <polygon points="240.8,163.8 251.7,170.0 251.7,182.5 240.8,176.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="240.8,163.8 251.7,170.0 251.7,182.5 240.8,176.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="240.8,163.8 251.7,170.0 251.7,182.5 240.8,176.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 251.65 157.50)"/>
 <polygon points="251.7,157.5 262.5,163.8 251.7,170.0 240.8,163.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,157.5 262.5,163.8 251.7,170.0 240.8,163.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 251.65 170.00)"/>
 <polygon points="251.7,170.0 262.5,176.2 262.5,188.8 251.7,182.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="251.7,170.0 262.5,176.2 262.5,188.8 251.7,182.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="251.7,170.0 262.5,176.2 262.5,188.8 251.7,182.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 262.48 163.75)"/>
 <polygon points="262.5,163.8 273.3,170.0 262.5,176.2 251.7,170.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,163.8 273.3,170.0 262.5,176.2 251.7,170.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 176.25)"/>
 <polygon points="262.5,176.2 273.3,182.5 273.3,195.0 262.5,188.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="262.5,176.2 273.3,182.5 273.3,195.0 262.5,188.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,176.2 273.3,182.5 273.3,195.0 262.5,188.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 273.30 170.00)"/>
 <polygon points="273.3,170.0 284.1,176.2 273.3,182.5 262.5,176.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,170.0 284.1,176.2 273.3,182.5 262.5,176.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 182.50)"/>
 <polygon points="273.3,182.5 284.1,188.8 284.1,201.2 273.3,195.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="273.3,182.5 284.1,188.8 284.1,201.2 273.3,195.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,182.5 284.1,188.8 284.1,201.2 273.3,195.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 284.13 176.25)"/>
 <polygon points="284.1,176.2 295.0,182.5 284.1,188.8 273.3,182.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,176.2 295.0,182.5 284.1,188.8 273.3,182.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 284.13 188.75)"/>
 <polygon points="284.1,188.8 295.0,195.0 295.0,207.5 284.1,201.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="284.1,188.8 295.0,195.0 295.0,207.5 284.1,201.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,188.8 295.0,195.0 295.0,207.5 284.1,201.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 294.95 182.50)"/>
 <polygon points="295.0,182.5 305.8,188.8 295.0,195.0 284.1,188.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,182.5 305.8,188.8 295.0,195.0 284.1,188.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 294.95 195.00)"/>
 <polygon points="295.0,195.0 305.8,201.2 305.8,213.8 295.0,207.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="295.0,195.0 305.8,201.2 305.8,213.8 295.0,207.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="295.0,195.0 305.8,201.2 305.8,213.8 295.0,207.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 305.78 188.75)"/>
 <polygon points="305.8,188.8 316.6,195.0 305.8,201.2 295.0,195.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,188.8 316.6,195.0 305.8,201.2 295.0,195.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 305.78 201.25)"/>
 <polygon points="305.8,201.2 316.6,207.5 316.6,220.0 305.8,213.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="305.8,201.2 316.6,207.5 316.6,220.0 305.8,213.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="305.8,201.2 316.6,207.5 316.6,220.0 305.8,213.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 316.60 195.00)"/>
 <polygon points="316.6,195.0 327.4,201.2 316.6,207.5 305.8,201.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,195.0 327.4,201.2 316.6,207.5 305.8,201.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 316.60 207.50)"/>
 <polygon points="316.6,207.5 327.4,213.8 327.4,226.2 316.6,220.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="316.6,207.5 327.4,213.8 327.4,226.2 316.6,220.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="316.6,207.5 327.4,213.8 327.4,226.2 316.6,220.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 327.43 201.25)"/>
 <polygon points="327.4,201.2 338.3,207.5 327.4,213.8 316.6,207.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,201.2 338.3,207.5 327.4,213.8 316.6,207.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 327.43 213.75)"/>
 <polygon points="327.4,213.8 338.3,220.0 338.3,232.5 327.4,226.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="327.4,213.8 338.3,220.0 338.3,232.5 327.4,226.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="327.4,213.8 338.3,220.0 338.3,232.5 327.4,226.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 338.25 207.50)"/>
 <polygon points="338.3,207.5 349.1,213.8 338.3,220.0 327.4,213.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,207.5 349.1,213.8 338.3,220.0 327.4,213.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 338.25 220.00)"/>
 <polygon points="338.3,220.0 349.1,226.2 349.1,238.8 338.3,232.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="338.3,220.0 349.1,226.2 349.1,238.8 338.3,232.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="338.3,220.0 349.1,226.2 349.1,238.8 338.3,232.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 349.08 213.75)"/>
 <polygon points="349.1,213.8 359.9,220.0 349.1,226.2 338.3,220.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,213.8 359.9,220.0 349.1,226.2 338.3,220.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 349.08 226.25)"/>
 <polygon points="349.1,226.2 359.9,232.5 359.9,245.0 349.1,238.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="349.1,226.2 359.9,232.5 359.9,245.0 349.1,238.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="349.1,226.2 359.9,232.5 359.9,245.0 349.1,238.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 359.90 220.00)"/>
 <polygon points="359.9,220.0 370.7,226.2 359.9,232.5 349.1,226.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,220.0 370.7,226.2 359.9,232.5 349.1,226.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 359.90 232.50)"/>
 <polygon points="359.9,232.5 370.7,238.8 370.7,251.2 359.9,245.0" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="359.9,232.5 370.7,238.8 370.7,251.2 359.9,245.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="359.9,232.5 370.7,238.8 370.7,251.2 359.9,245.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 370.73 226.25)"/>
 <polygon points="370.7,226.2 381.6,232.5 370.7,238.8 359.9,232.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,226.2 381.6,232.5 370.7,238.8 359.9,232.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 370.73 238.75)"/>
 <polygon points="370.7,238.8 381.6,245.0 381.6,257.5 370.7,251.2" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="370.7,238.8 381.6,245.0 381.6,257.5 370.7,251.2" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="370.7,238.8 381.6,245.0 381.6,257.5 370.7,251.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 381.55 232.50)"/>
 <polygon points="381.6,232.5 392.4,238.8 381.6,245.0 370.7,238.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,232.5 392.4,238.8 381.6,245.0 370.7,238.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 0.0000 0.7812 381.55 245.00)"/>
 <polygon points="381.6,245.0 392.4,251.2 392.4,263.8 381.6,257.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="381.6,245.0 392.4,251.2 392.4,263.8 381.6,257.5" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="381.6,245.0 392.4,251.2 392.4,263.8 381.6,257.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 0.3906 -0.6766 0.3906 392.38 238.75)"/>
 <polygon points="392.4,238.8 403.2,245.0 392.4,251.2 381.6,245.0" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,238.8 403.2,245.0 392.4,251.2 381.6,245.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-stone" transform="matrix(0.6766 -0.3906 0.0000 0.7812 392.38 251.25)"/>
 <polygon points="392.4,251.2 403.2,245.0 403.2,257.5 392.4,263.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <polygon points="392.4,251.2 403.2,245.0 403.2,257.5 392.4,263.8" fill="#16a34a" fill-opacity="0.05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="392.4,251.2 403.2,245.0 403.2,257.5 392.4,263.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-grass_side" transform="matrix(0.6766 0.3906 0.0000 0.7812 262.48 351.25)"/>
 <polygon points="262.5,351.2 273.3,357.5 273.3,370.0 262.5,363.8" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="262.5,351.2 273.3,357.5 273.3,370.0 262.5,363.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-grass_side" transform="matrix(0.6766 -0.3906 0.0000 0.7812 273.30 357.50)"/>
 <polygon points="273.3,357.5 284.1,351.2 284.1,363.8 273.3,370.0" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,357.5 284.1,351.2 284.1,363.8 273.3,370.0" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-grass_top" transform="matrix(0.6766 0.3906 -0.6766 0.3906 273.30 345.00)"/>
-<polygon points="273.3,345.0 284.1,351.2 273.3,357.5 262.5,351.2" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-grass_side" transform="matrix(0.6766 0.3906 0.0000 0.7812 273.30 370.00)"/>
 <polygon points="273.3,370.0 284.1,376.2 284.1,388.8 273.3,382.5" fill="#000000" fill-opacity="0.2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="273.3,370.0 284.1,376.2 284.1,388.8 273.3,382.5" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <use href="#tx-grass_side" transform="matrix(0.6766 -0.3906 0.0000 0.7812 284.13 376.25)"/>
 <polygon points="284.1,376.2 295.0,370.0 295.0,382.5 284.1,388.8" fill="#000000" fill-opacity="0.4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="284.1,376.2 295.0,370.0 295.0,382.5 284.1,388.8" fill="none" fill-opacity="0.35" stroke="#000000" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="262.5,363.8 273.3,370.0 284.1,363.8 284.1,351.2 273.3,345.0 262.5,351.2" fill="none"  stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="273.3,382.5 284.1,388.8 295.0,382.5 295.0,370.0 284.1,363.8 273.3,370.0" fill="none"  stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
 <use href="#tx-creeper" transform="matrix(0.6766 0.3906 0.0000 0.7812 267.89 327.81)" clip-path="url(#cl0)"/>

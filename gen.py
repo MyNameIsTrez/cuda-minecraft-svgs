@@ -170,7 +170,7 @@ class Iso:
         return line(x1, y1, x2, y2, stroke, sw, dash, cap="butt")
 
     # ---- textured faces ------------------------------------------------
-    def quad(self, o, u, v, tex, region=None, shade=0.0, tint=None, tint_op=0.45, edge=True):
+    def quad(self, o, u, v, tex, region=None, shade=0.0, tint=None, tint_op=0.45, edge=False):
         """One textured parallelogram. o = origin, u/v = full edge vectors in world units.
 
         region = (sx, sy, sw, sh) picks a sub-rectangle of the texture file (default: all of it).
@@ -198,7 +198,7 @@ class Iso:
         return [x for x in out if x]
 
     def tex_box(self, x, y, z, dx, dy, dz, faces, tint=None, tint_op=0.45, show=("left", "right", "top"),
-                edge=True):
+                edge=False):
         """Textured box. faces = {"top"|"left"|"right": (texture, region)}; left = +z, right = +x."""
         out = []
         for name in show:
@@ -212,7 +212,7 @@ class Iso:
         return out
 
     def block(self, x, y, z, top, side=None, size=1.0, tint=None, tint_op=0.45,
-              show=("left", "right", "top"), edge=True):
+              show=("left", "right", "top"), edge=False):
         side = side or top
         return self.tex_box(x, y, z, size, size, size,
                             {"top": (top, None), "left": (side, None), "right": (side, None)},
@@ -227,7 +227,7 @@ class Iso:
         return out
 
     def terrain_cube(self, x, y, z, kind="surface", n=4, size=1.0, dim=0.0, tint=None, tint_op=0.3,
-                     edge="#000000", esw=1.0):
+                     edge=None, esw=1.0):
         """A cube drawn as n*n*n tiny blocks: grass over dirt ("surface") or stone ("underground")."""
         top, rowtop, rest = ("grass_top", "grass_side", "dirt") if kind == "surface" else ("stone", "stone", "stone")
         s_, k = size, size / n
@@ -251,7 +251,8 @@ class Iso:
                 out.append(self.poly(faces[name], "#000000", "none", 0, min(shade[name] + dim, 0.9)))
             if tint:
                 out.append(self.poly(faces[name], tint, "none", 0, tint_op))
-            out.append(self.poly(faces[name], "none", edge, esw))
+            if edge:
+                out.append(self.poly(faces[name], "none", edge, esw))
         return out
 
     def outline(self, x, y, z, size, stroke, sw=2.0):
@@ -395,7 +396,7 @@ def fig_sm():
             i = zq * 4 + x
             done = i < 8
             if done:
-                body += q.terrain_cube(x, 0, zq, "surface", 4, dim=0.45)
+                body += q.terrain_cube(x, 0, zq, "surface", 4, dim=0.3)
             else:
                 body += q.terrain_cube(x, 0, zq, "surface", 4, edge=BLUE, esw=2)
             tx_, ty_ = q.p(x + 0.5, 1, zq + 0.5)
@@ -581,7 +582,7 @@ def _material(y, top, dirt_depth):
     return ("stone", "stone")
 
 
-def terrain_voxels(iso, nx, nz, height, dirt_depth, y_base=0, edge=True):
+def terrain_voxels(iso, nx, nz, height, dirt_depth, y_base=0, edge=False):
     """Draw solid columns far to near, emitting only the faces a viewer can see.
 
     height(x, z) = solid blocks counted from y_base's world origin; y_base shifts the drawing
