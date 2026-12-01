@@ -561,7 +561,7 @@ def _surface(X, Z):
 
     Warp 3 is threadIdx.y = 6..7 at z = 0. Along that back row the ground is 7 or 8 blocks into
     the subchunk, so the lower strip is inside the ground and the upper strip is half grass, half
-    air. In front the ground rises at most one block per row, so no column hides the strips.
+    air. In front the ground is never higher than the warp's top and rises at most one block per row.
     """
     natural = (15 + 4.5 * math.sin(0.11 * X + 0.6) + 3.5 * math.sin(0.15 * Z + 1.3)
                + 2.5 * math.sin(0.09 * (X + Z) + 2) + 1.2 * math.sin(0.35 * X + 0.2 * Z)
@@ -571,8 +571,10 @@ def _surface(X, Z):
         k = Z - 32                                 # rows in front of the warp
         if k == 0:
             return 16 + (7 if (X - 48) in AIR_LANES else 8)
-        cap = 11 + (1 if math.sin(0.5 * X + 0.7 * Z) > 0.2 else 0) - (1 if math.sin(1.3 * X + Z) > 0.8 else 0)
-        return 16 + min(6 + k, cap)
+        # never above the warp's top (8), with gentle dips down to 5 so it still reads as terrain
+        dip = (1 if math.sin(0.5 * X + 0.7 * Z) > 0.1 else 0) + (1 if math.sin(0.9 * X - 0.6 * Z + 1) > 0.3 else 0) \
+            + (1 if math.sin(0.35 * X + 1.1 * Z + 2) > 0.7 else 0)
+        return 16 + min(6 + k, 8 - dip)
     w = min(1.0, d / 10)                           # blend back to the natural hills over 10 blocks
     return 24 * (1 - w) + natural * w
 
