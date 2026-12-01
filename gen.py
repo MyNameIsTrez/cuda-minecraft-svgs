@@ -763,8 +763,8 @@ def grid_overlay(t, GX, GY, GZ, hot=lambda c: False, cold_solid=None):
             # run 0.3 px past the far end so consecutive segments overlap: butt ends meeting exactly leave an
             # antialiased notch at every joint
             ln = math.hypot(x2 - x1, y2 - y1) or 1
-            x2, y2 = x2 + (x2 - x1) / ln * 0.3, y2 + (y2 - y1) / ln * 0.3
-            col, sw, op = (BLUE, 1.3, 0.95) if is_hot else ("#ffffff", 0.8, 0.2)
+            x2, y2 = x2 + (x2 - x1) / ln * 0.5, y2 + (y2 - y1) / ln * 0.5
+            col, sw, op = (BLUE, 1.3, 1) if is_hot else ("#ffffff", 0.8, 0.2)
             if cold_solid and not is_hot:       # opaque, so the overlapping joints cannot show as dots
                 col, op = cold_solid, 1
             out.append((sum(P) + 0.5, [line(x1, y1, x2, y2, col, sw, cap="butt")
