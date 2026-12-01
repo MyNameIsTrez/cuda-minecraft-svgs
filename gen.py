@@ -877,7 +877,7 @@ def fig_world():
     body.append(text(1246, 668, "32 threads in lockstep", 14, MUTED, halo=True))
     body.append(text(1246, 688, "= two strips of 16 blocks", 14, MUTED, halo=True))
     body.append(text(1246, 708, "numbers on the strips = lane IDs", 14, MUTED, halo=True))
-    body.append(text(1246, 728, "(drawn see-through, like a WorldEdit selection)", 14, MUTED, halo=True))
+    body.append(text(1246, 728, "(x-ray, like a WorldEdit selection)", 14, MUTED, halo=True))
 
     # ---- formulas -------------------------------------------------------
     body.append(line(40, 818, W - 40, 818, "#d1d5db", 1))
