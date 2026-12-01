@@ -1,108 +1,108 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img" aria-label="The 1D CUDA thread index tid = blockIdx.x * blockDim.x + threadIdx.x on a row of Minecraft blocks">
 <title>The 1D CUDA thread index tid = blockIdx.x * blockDim.x + threadIdx.x on a row of Minecraft blocks</title>
-<rect width="1000" height="470" fill="#fafafa"/>
-<text x="40.0" y="48.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="bold" fill="#1f2937" text-anchor="start">The 1D index: tid = blockIdx.x * blockDim.x + threadIdx.x</text>
-<text x="40.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="normal" fill="#6b7280" text-anchor="start">One row of the world along X: 4 subchunks of 16 blocks each.</text>
-<line x1="52.0" y1="112.0" x2="948.0" y2="112.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
-<line x1="52.0" y1="107.0" x2="52.0" y2="117.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
-<line x1="948.0" y1="107.0" x2="948.0" y2="117.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
-<text x="500.0" y="102.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#6b7280" text-anchor="middle">gridDim.x = 4 blocks  (MC: world width / 16)</text>
-<text x="164.0" y="146.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#6b7280" text-anchor="middle">blockIdx.x = 0</text>
-<text x="388.0" y="146.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#6b7280" text-anchor="middle">blockIdx.x = 1</text>
-<text x="612.0" y="146.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="middle">blockIdx.x = 2</text>
-<text x="612.0" y="164.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#2563eb" text-anchor="middle">(MC subchunk)</text>
-<text x="836.0" y="146.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#6b7280" text-anchor="middle">blockIdx.x = 3</text>
-<rect x="52.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="66.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="80.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="94.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="108.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="122.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="136.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="150.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="164.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="178.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="192.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="206.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="220.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="234.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="248.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="262.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="276.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="290.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="304.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="318.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="332.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="346.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="360.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="374.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="388.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="402.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="416.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="430.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="444.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="458.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="472.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="486.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="500.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="514.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="528.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="542.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="556.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="570.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="584.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="598.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="612.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="626.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="640.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="654.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="668.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="682.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="696.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="710.0" y="190.0" width="14.0" height="34.0" fill="#dbeafe" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="724.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="738.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="752.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="766.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="780.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="794.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="808.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="822.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="836.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="850.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="864.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="878.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="892.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="906.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="920.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<rect x="934.0" y="190.0" width="14.0" height="34.0" fill="#f3f4f6" stroke="#9ca3af" stroke-width="0.6"/>
-<line x1="52.0" y1="184.0" x2="52.0" y2="230.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="butt"/>
-<line x1="276.0" y1="184.0" x2="276.0" y2="230.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="butt"/>
-<line x1="500.0" y1="184.0" x2="500.0" y2="230.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="butt"/>
-<line x1="724.0" y1="184.0" x2="724.0" y2="230.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="butt"/>
-<line x1="948.0" y1="184.0" x2="948.0" y2="230.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="butt"/>
+<rect width="1000" height="470" fill="#0b1220"/>
+<text x="40.0" y="48.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="bold" fill="#e5e7eb" text-anchor="start">The 1D index: tid = blockIdx.x * blockDim.x + threadIdx.x</text>
+<text x="40.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="normal" fill="#9ca3af" text-anchor="start">One row of the world along X: 4 subchunks of 16 blocks each.</text>
+<line x1="52.0" y1="112.0" x2="948.0" y2="112.0" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="52.0" y1="107.0" x2="52.0" y2="117.0" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="948.0" y1="107.0" x2="948.0" y2="117.0" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+<text x="500.0" y="102.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="middle">gridDim.x = 4 blocks  (MC: world width / 16)</text>
+<text x="164.0" y="146.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#9ca3af" text-anchor="middle">blockIdx.x = 0</text>
+<text x="388.0" y="146.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#9ca3af" text-anchor="middle">blockIdx.x = 1</text>
+<text x="612.0" y="146.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#60a5fa" text-anchor="middle">blockIdx.x = 2</text>
+<text x="612.0" y="164.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#60a5fa" text-anchor="middle">(MC subchunk)</text>
+<text x="836.0" y="146.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#9ca3af" text-anchor="middle">blockIdx.x = 3</text>
+<rect x="52.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="66.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="80.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="94.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="108.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="122.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="136.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="150.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="164.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="178.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="192.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="206.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="220.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="234.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="248.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="262.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="276.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="290.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="304.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="318.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="332.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="346.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="360.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="374.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="388.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="402.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="416.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="430.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="444.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="458.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="472.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="486.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="500.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="514.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="528.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="542.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="556.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="570.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="584.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="598.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="612.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="626.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="640.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="654.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="668.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="682.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="696.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="710.0" y="190.0" width="14.0" height="34.0" fill="#1e40af" stroke="#64748b" stroke-width="0.6"/>
+<rect x="724.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="738.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="752.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="766.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="780.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="794.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="808.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="822.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="836.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="850.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="864.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="878.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="892.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="906.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="920.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<rect x="934.0" y="190.0" width="14.0" height="34.0" fill="#111a2e" stroke="#64748b" stroke-width="0.6"/>
+<line x1="52.0" y1="184.0" x2="52.0" y2="230.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="276.0" y1="184.0" x2="276.0" y2="230.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="500.0" y1="184.0" x2="500.0" y2="230.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="724.0" y1="184.0" x2="724.0" y2="230.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="948.0" y1="184.0" x2="948.0" y2="230.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="butt"/>
 <rect x="570.0" y="190.0" width="14.0" height="34.0" fill="#fdba74" stroke="#ea580c" stroke-width="3"/>
-<text x="52.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#6b7280" text-anchor="middle">0</text>
-<text x="164.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#6b7280" text-anchor="middle">8</text>
-<text x="276.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#6b7280" text-anchor="middle">16</text>
-<text x="388.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#6b7280" text-anchor="middle">24</text>
-<text x="500.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#6b7280" text-anchor="middle">32</text>
-<text x="612.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#6b7280" text-anchor="middle">40</text>
-<text x="724.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#6b7280" text-anchor="middle">48</text>
-<text x="836.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#6b7280" text-anchor="middle">56</text>
-<text x="948.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#6b7280" text-anchor="middle">64</text>
+<text x="52.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">0</text>
+<text x="164.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">8</text>
+<text x="276.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">16</text>
+<text x="388.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">24</text>
+<text x="500.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">32</text>
+<text x="612.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">40</text>
+<text x="724.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">48</text>
+<text x="836.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">56</text>
+<text x="948.0" y="244.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">64</text>
 <text x="577.0" y="182.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#ea580c" text-anchor="middle">tid = 37</text>
-<line x1="52.0" y1="272.0" x2="500.0" y2="272.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
-<line x1="52.0" y1="266.0" x2="52.0" y2="278.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
-<line x1="500.0" y1="266.0" x2="500.0" y2="278.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
-<text x="276.0" y="298.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="normal" fill="#1f2937" text-anchor="middle"><tspan fill="#2563eb" font-weight="bold">blockIdx.x</tspan> * <tspan fill="#2563eb" font-weight="bold">blockDim.x</tspan> = 2 * 16 = 32</text>
-<text x="276.0" y="318.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="middle">MC: the subchunk's first block, in world coordinates</text>
+<line x1="52.0" y1="272.0" x2="500.0" y2="272.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52.0" y1="266.0" x2="52.0" y2="278.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="500.0" y1="266.0" x2="500.0" y2="278.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round"/>
+<text x="276.0" y="298.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="normal" fill="#e5e7eb" text-anchor="middle"><tspan fill="#60a5fa" font-weight="bold">blockIdx.x</tspan> * <tspan fill="#60a5fa" font-weight="bold">blockDim.x</tspan> = 2 * 16 = 32</text>
+<text x="276.0" y="318.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="middle">MC: the subchunk's first block, in world coordinates</text>
 <line x1="500.0" y1="312.0" x2="570.0" y2="312.0" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
 <line x1="500.0" y1="306.0" x2="500.0" y2="318.0" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
 <line x1="570.0" y1="306.0" x2="570.0" y2="318.0" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
-<text x="584.0" y="318.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="normal" fill="#1f2937" text-anchor="start"><tspan fill="#ea580c" font-weight="bold">threadIdx.x</tspan> = 5</text>
-<text x="584.0" y="338.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="start">MC: offset inside the subchunk</text>
-<line x1="40.0" y1="372.0" x2="960.0" y2="372.0" stroke="#d1d5db" stroke-width="1" stroke-linecap="round"/>
-<text x="40.0" y="408.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="normal" fill="#1f2937" text-anchor="start"><tspan fill="#6b7280" font-weight="bold">CUDA</tspan>  tid = <tspan fill="#2563eb" font-weight="bold">blockIdx.x</tspan> * <tspan fill="#2563eb" font-weight="bold">blockDim.x</tspan> + <tspan fill="#ea580c" font-weight="bold">threadIdx.x</tspan>  =  <tspan fill="#2563eb" font-weight="bold">2</tspan> * <tspan fill="#2563eb" font-weight="bold">16</tspan> + <tspan fill="#ea580c" font-weight="bold">5</tspan>  =  37</text>
-<text x="40.0" y="442.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="normal" fill="#1f2937" text-anchor="start"><tspan fill="#6b7280" font-weight="bold">MC</tspan>    block_x = <tspan fill="#2563eb" font-weight="bold">subchunk.x</tspan> * 16 + <tspan fill="#ea580c" font-weight="bold">block_x_offset_inside_subchunk</tspan></text>
+<text x="584.0" y="318.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="normal" fill="#e5e7eb" text-anchor="start"><tspan fill="#ea580c" font-weight="bold">threadIdx.x</tspan> = 5</text>
+<text x="584.0" y="338.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">MC: offset inside the subchunk</text>
+<line x1="40.0" y1="372.0" x2="960.0" y2="372.0" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
+<text x="40.0" y="408.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="normal" fill="#e5e7eb" text-anchor="start"><tspan fill="#9ca3af" font-weight="bold">CUDA</tspan>  tid = <tspan fill="#60a5fa" font-weight="bold">blockIdx.x</tspan> * <tspan fill="#60a5fa" font-weight="bold">blockDim.x</tspan> + <tspan fill="#ea580c" font-weight="bold">threadIdx.x</tspan>  =  <tspan fill="#60a5fa" font-weight="bold">2</tspan> * <tspan fill="#60a5fa" font-weight="bold">16</tspan> + <tspan fill="#ea580c" font-weight="bold">5</tspan>  =  37</text>
+<text x="40.0" y="442.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="normal" fill="#e5e7eb" text-anchor="start"><tspan fill="#9ca3af" font-weight="bold">MC</tspan>    block_x = <tspan fill="#60a5fa" font-weight="bold">subchunk.x</tspan> * 16 + <tspan fill="#ea580c" font-weight="bold">block_x_offset_inside_subchunk</tspan></text>
 </svg>

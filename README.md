@@ -24,14 +24,17 @@ execution model to people who already know Minecraft's 16x16x16 subchunks.
 | no order between blocks | chunk load order near the player |
 | kernel launch boundary | worldgen stage boundary (ChunkStatus) |
 
-Figures:
+Figures (all dark mode; isometric ones use a translucent subchunk so inner structure shows through):
 
-- `01-world.svg`: grid, block and thread as world, subchunk and block; per-axis formulas; flat index.
-- `02-index-1d.svg`: the 1D calculation on a row of 4 subchunks (tid = 2 * 16 + 5 = 37).
-- `03-warp.svg`: warps and lane IDs inside one subchunk slice.
-- `04-sm-scheduler.svg`: grid queue, block scheduler, SMs, occupancy, shared memory, registers.
-- `05-warp-behaviour.svg`: lockstep, divergence, lane shuffles, coalescing.
-- `06-order-and-sync.svg`: `__syncthreads()`, no ordering between blocks, launches as stages.
+- `01-world-and-subchunk.svg`: grid, block, warp and thread as world, subchunk, two strips and block, in one
+  translucent subchunk with lane IDs on the strips; per-axis formulas, `linear`/`warp`/`lane`, flat index.
+- `02-index-1d.svg`: the 1D calculation on a row of 4 subchunks (tid = 2 * 16 + 5 = 37). Flat on purpose:
+  a 64-block row in 3D would slope off the page.
+- `03-sm-scheduler.svg`: grid queue of cubes, block scheduler, SMs, occupancy, shared memory, registers.
+- `04-warp-behaviour.svg`: lockstep and lane shuffle in the translucent subchunk, then divergence and
+  coalescing as strips.
+- `05-order-and-sync.svg`: `__syncthreads()` and `__shared__` in a translucent block, no ordering
+  between blocks, launches as stages.
 
 Where the analogy bends: Minecraft's 16 is fixed, `blockDim` is your choice (at most
 1024 threads per block on current GPUs), and an SM keeps many warps in flight, unlike a

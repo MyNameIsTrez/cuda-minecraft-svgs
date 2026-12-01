@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 890" width="1200" height="890" role="img" aria-label="Shared memory and syncthreads inside a block, no ordering between blocks, kernel launches as stages">
+<title>Shared memory and syncthreads inside a block, no ordering between blocks, kernel launches as stages</title>
+<rect width="1200" height="890" fill="#0b1220"/>
+<text x="40.0" y="48.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="bold" fill="#e5e7eb" text-anchor="start">Inside a block you can sync. Between blocks you cannot.</text>
+<text x="40.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="normal" fill="#9ca3af" text-anchor="start">Same rule as Minecraft: a chunk must not depend on which neighbour happened to load first.</text>
+<text x="40.0" y="130.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#60a5fa" text-anchor="start">Inside one block (MC subchunk)</text>
+<polygon points="135.0,245.0 259.7,317.0 197.4,353.0 72.6,281.0" fill="#1e40af" fill-opacity="0.3" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="135.0,245.0 72.6,281.0 72.6,209.0 135.0,173.0" fill="#1e40af" fill-opacity="0.3" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="135.0,245.0 259.7,317.0 259.7,245.0 135.0,173.0" fill="#1e40af" fill-opacity="0.3" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="135.0" y1="245.0" x2="259.7" y2="317.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="135.0" y1="245.0" x2="135.0" y2="173.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="135.0" y1="245.0" x2="72.6" y2="281.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<polygon points="72.6,281.0 197.4,353.0 197.4,340.4 72.6,268.4" fill="#fdba74" fill-opacity="0.9" stroke="#ea580c" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="259.7,317.0 197.4,353.0 197.4,340.4 259.7,304.4" fill="#fb923c" fill-opacity="0.9" stroke="#ea580c" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="135.0,232.4 259.7,304.4 197.4,340.4 72.6,268.4" fill="#7c2d12" fill-opacity="0.9" stroke="#ea580c" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="105.4,247.7 117.9,254.9 117.9,240.5 105.4,233.3" fill="#fb923c" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="130.3,247.7 117.9,254.9 117.9,240.5 130.3,233.3" fill="#ea580c" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="117.9,226.1 130.3,233.3 117.9,240.5 105.4,233.3" fill="#fdba74" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="121.7,257.2 134.2,264.4 134.2,250.0 121.7,242.8" fill="#fb923c" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="146.7,257.2 134.2,264.4 134.2,250.0 146.7,242.8" fill="#ea580c" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="134.2,235.5 146.7,242.8 134.2,250.0 121.7,242.8" fill="#fdba74" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="138.1,266.6 150.6,273.8 150.6,259.4 138.1,252.2" fill="#fb923c" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="163.1,266.6 150.6,273.8 150.6,259.4 163.1,252.2" fill="#ea580c" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="150.6,245.0 163.1,252.2 150.6,259.4 138.1,252.2" fill="#fdba74" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="154.5,276.1 167.0,283.2 167.0,268.8 154.5,261.6" fill="#fb923c" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="179.4,276.1 167.0,283.2 167.0,268.8 179.4,261.6" fill="#ea580c" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="167.0,254.5 179.4,261.6 167.0,268.8 154.5,261.6" fill="#fdba74" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="170.9,285.5 183.3,292.7 183.3,278.3 170.9,271.1" fill="#fb923c" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="195.8,285.5 183.3,292.7 183.3,278.3 195.8,271.1" fill="#ea580c" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="183.3,263.9 195.8,271.1 183.3,278.3 170.9,271.1" fill="#fdba74" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="187.2,294.9 199.7,302.2 199.7,287.8 187.2,280.5" fill="#fb923c" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="212.2,294.9 199.7,302.2 199.7,287.8 212.2,280.5" fill="#ea580c" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="199.7,273.3 212.2,280.5 199.7,287.8 187.2,280.5" fill="#fdba74" fill-opacity="1" stroke="#fdba74" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="244.1,308.0 244.1,236.0 181.8,272.0 181.8,344.0" fill="#64748b" fill-opacity="0.35" stroke="#e5e7eb" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polygon points="72.6,281.0 197.4,353.0 197.4,281.0 72.6,209.0" fill="#bfdbfe" fill-opacity="0.18" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="259.7,317.0 197.4,353.0 197.4,281.0 259.7,245.0" fill="#bfdbfe" fill-opacity="0.18" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="135.0,173.0 259.7,245.0 197.4,281.0 72.6,209.0" fill="#bfdbfe" fill-opacity="0.18" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="163.1" y1="252.2" x2="322.0" y2="165.0" stroke="#e5e7eb" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="163.1" cy="252.2" r="3.5" fill="#e5e7eb"/>
+<text x="330.0" y="170.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#e5e7eb" text-anchor="start">threads t0, t1, ...</text>
+<text x="330.0" y="190.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">MC: workers inside the subchunk</text>
+<line x1="212.9" y1="268.4" x2="322.0" y2="227.0" stroke="#e5e7eb" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="212.9" cy="268.4" r="3.5" fill="#e5e7eb"/>
+<text x="330.0" y="232.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#e5e7eb" text-anchor="start">__syncthreads()</text>
+<text x="330.0" y="252.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">a barrier: everyone waits at this plane</text>
+<line x1="220.7" y1="333.2" x2="322.0" y2="289.0" stroke="#e5e7eb" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="220.7" cy="333.2" r="3.5" fill="#e5e7eb"/>
+<text x="330.0" y="294.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#e5e7eb" text-anchor="start">__shared__ memory</text>
+<text x="330.0" y="314.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">fast scratchpad of this block</text>
+<text x="40.0" y="380.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">MC: the workers inside one subchunk can pause together and share a scratchpad.</text>
+<text x="640.0" y="130.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#60a5fa" text-anchor="start">Between blocks: no order, no waiting</text>
+<text x="640.0" y="194.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#9ca3af" text-anchor="start">run 1</text>
+<polygon points="722.7,192.0 740.0,202.0 740.0,182.0 722.7,172.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="757.3,192.0 740.0,202.0 740.0,182.0 757.3,172.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="740.0,162.0 757.3,172.0 740.0,182.0 722.7,172.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="764.0" y="190.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#60a5fa" text-anchor="start">b3</text>
+<polygon points="806.7,192.0 824.0,202.0 824.0,182.0 806.7,172.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="841.3,192.0 824.0,202.0 824.0,182.0 841.3,172.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="824.0,162.0 841.3,172.0 824.0,182.0 806.7,172.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="848.0" y="190.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#60a5fa" text-anchor="start">b0</text>
+<polygon points="890.7,192.0 908.0,202.0 908.0,182.0 890.7,172.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="925.3,192.0 908.0,202.0 908.0,182.0 925.3,172.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="908.0,162.0 925.3,172.0 908.0,182.0 890.7,172.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="932.0" y="190.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#60a5fa" text-anchor="start">b2</text>
+<polygon points="974.7,192.0 992.0,202.0 992.0,182.0 974.7,172.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="1009.3,192.0 992.0,202.0 992.0,182.0 1009.3,172.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="992.0,162.0 1009.3,172.0 992.0,182.0 974.7,172.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="1016.0" y="190.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#60a5fa" text-anchor="start">b1</text>
+<line x1="1056.0" y1="182.0" x2="1092.0" y2="182.0" stroke="#64748b" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="1096.0,182.0 1086.1,186.8 1086.1,177.2" fill="#64748b"/>
+<text x="640.0" y="260.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#9ca3af" text-anchor="start">run 2</text>
+<polygon points="722.7,258.0 740.0,268.0 740.0,248.0 722.7,238.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="757.3,258.0 740.0,268.0 740.0,248.0 757.3,238.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="740.0,228.0 757.3,238.0 740.0,248.0 722.7,238.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="764.0" y="256.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#60a5fa" text-anchor="start">b1</text>
+<polygon points="806.7,258.0 824.0,268.0 824.0,248.0 806.7,238.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="841.3,258.0 824.0,268.0 824.0,248.0 841.3,238.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="824.0,228.0 841.3,238.0 824.0,248.0 806.7,238.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="848.0" y="256.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#60a5fa" text-anchor="start">b3</text>
+<polygon points="890.7,258.0 908.0,268.0 908.0,248.0 890.7,238.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="925.3,258.0 908.0,268.0 908.0,248.0 925.3,238.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="908.0,228.0 925.3,238.0 908.0,248.0 890.7,238.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="932.0" y="256.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#60a5fa" text-anchor="start">b0</text>
+<polygon points="974.7,258.0 992.0,268.0 992.0,248.0 974.7,238.0" fill="#60a5fa" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="1009.3,258.0 992.0,268.0 992.0,248.0 1009.3,238.0" fill="#3b82f6" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="992.0,228.0 1009.3,238.0 992.0,248.0 974.7,238.0" fill="#93c5fd" fill-opacity="1" stroke="#93c5fd" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="1016.0" y="256.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#60a5fa" text-anchor="start">b2</text>
+<line x1="1056.0" y1="248.0" x2="1092.0" y2="248.0" stroke="#64748b" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="1096.0,248.0 1086.1,252.8 1086.1,243.2" fill="#64748b"/>
+<text x="1100.0" y="192.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">time</text>
+<text x="640.0" y="316.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold" fill="#f87171" text-anchor="start">block 0 reads what block 1 wrote?  data race: undefined result</text>
+<text x="640.0" y="340.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">(atomics fix single operations, not the order)</text>
+<text x="640.0" y="380.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">MC: chunk load order near the player is not fixed either.</text>
+<line x1="40.0" y1="402.0" x2="1160.0" y2="402.0" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
+<text x="40.0" y="440.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#60a5fa" text-anchor="start">Kernel launches are the only global sync (MC: generation stages)</text>
+<text x="116.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="end">SM 0</text>
+<rect x="130.0" y="510.0" width="196.0" height="44.0" rx="8" fill="#1e40af" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="228.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#bfdbfe" text-anchor="middle">b0</text>
+<rect x="330.0" y="510.0" width="156.0" height="44.0" rx="8" fill="#1e40af" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="408.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#bfdbfe" text-anchor="middle">b3</text>
+<rect x="490.0" y="510.0" width="116.0" height="44.0" rx="8" fill="#1e40af" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="548.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#bfdbfe" text-anchor="middle">b6</text>
+<rect x="610.0" y="510.0" width="20.0" height="44.0" rx="8" fill="#111a2e" stroke="#334155" stroke-width="1" opacity="1"/>
+<text x="620.0" y="537.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="middle">idle</text>
+<rect x="658.0" y="510.0" width="136.0" height="44.0" rx="8" fill="#134e4a" stroke="#5eead4" stroke-width="2" opacity="1"/>
+<text x="726.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#5eead4" text-anchor="middle">b0</text>
+<rect x="798.0" y="510.0" width="176.0" height="44.0" rx="8" fill="#134e4a" stroke="#5eead4" stroke-width="2" opacity="1"/>
+<text x="886.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#5eead4" text-anchor="middle">b3</text>
+<rect x="978.0" y="510.0" width="96.0" height="44.0" rx="8" fill="#134e4a" stroke="#5eead4" stroke-width="2" opacity="1"/>
+<text x="1026.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#5eead4" text-anchor="middle">b6</text>
+<text x="116.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="end">SM 1</text>
+<rect x="130.0" y="566.0" width="116.0" height="44.0" rx="8" fill="#1e40af" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="188.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#bfdbfe" text-anchor="middle">b1</text>
+<rect x="250.0" y="566.0" width="236.0" height="44.0" rx="8" fill="#1e40af" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="368.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#bfdbfe" text-anchor="middle">b4</text>
+<rect x="490.0" y="566.0" width="136.0" height="44.0" rx="8" fill="#1e40af" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="558.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#bfdbfe" text-anchor="middle">b7</text>
+<rect x="658.0" y="566.0" width="216.0" height="44.0" rx="8" fill="#134e4a" stroke="#5eead4" stroke-width="2" opacity="1"/>
+<text x="766.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#5eead4" text-anchor="middle">b1</text>
+<rect x="878.0" y="566.0" width="116.0" height="44.0" rx="8" fill="#134e4a" stroke="#5eead4" stroke-width="2" opacity="1"/>
+<text x="936.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#5eead4" text-anchor="middle">b4</text>
+<rect x="998.0" y="566.0" width="96.0" height="44.0" rx="8" fill="#134e4a" stroke="#5eead4" stroke-width="2" opacity="1"/>
+<text x="1046.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#5eead4" text-anchor="middle">b7</text>
+<text x="116.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="end">SM 2</text>
+<rect x="130.0" y="622.0" width="176.0" height="44.0" rx="8" fill="#1e40af" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="218.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#bfdbfe" text-anchor="middle">b2</text>
+<rect x="310.0" y="622.0" width="136.0" height="44.0" rx="8" fill="#1e40af" stroke="#60a5fa" stroke-width="2" opacity="1"/>
+<text x="378.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#bfdbfe" text-anchor="middle">b5</text>
+<rect x="450.0" y="622.0" width="180.0" height="44.0" rx="8" fill="#111a2e" stroke="#334155" stroke-width="1" opacity="1"/>
+<text x="540.0" y="649.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="middle">idle</text>
+<rect x="658.0" y="622.0" width="116.0" height="44.0" rx="8" fill="#134e4a" stroke="#5eead4" stroke-width="2" opacity="1"/>
+<text x="716.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#5eead4" text-anchor="middle">b2</text>
+<rect x="778.0" y="622.0" width="196.0" height="44.0" rx="8" fill="#134e4a" stroke="#5eead4" stroke-width="2" opacity="1"/>
+<text x="876.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#5eead4" text-anchor="middle">b5</text>
+<rect x="978.0" y="622.0" width="76.0" height="44.0" rx="8" fill="#134e4a" stroke="#5eead4" stroke-width="2" opacity="1"/>
+<text x="1016.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#5eead4" text-anchor="middle">b8</text>
+<line x1="644.0" y1="488.0" x2="644.0" y2="678.0" stroke="#e5e7eb" stroke-width="3" stroke-linecap="butt"/>
+<text x="644.0" y="480.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#e5e7eb" text-anchor="middle">end of launch 1</text>
+<text x="130.0" y="480.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold" fill="#60a5fa" text-anchor="start">launch 1 (e.g. structures)</text>
+<text x="658.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold" fill="#5eead4" text-anchor="start">launch 2 (e.g. features): starts after all of launch 1 is done</text>
+<text x="40.0" y="760.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">MC: ChunkStatus stages. A chunk advances to the next stage only when its neighbours reached the previous one.</text>
+<text x="40.0" y="790.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">Order inside a launch is free; order between launches is guaranteed.</text>
+<text x="40.0" y="830.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">Best of all, make each block depend only on its own inputs, like per-chunk seeded worldgen:</text>
+<text x="40.0" y="854.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#e5e7eb" text-anchor="start">then the order stops mattering and no sync is needed.</text>
+</svg>
