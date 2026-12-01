@@ -491,7 +491,7 @@ def fig_order():
 
     # A: inside one block (translucent subchunk)
     body.append(text(40, 130, "Inside one block (MC subchunk)", 20, BLUE, weight="bold"))
-    c = Iso(26, 140, 262)
+    c = Iso(26, 195, 262)
     nx, ny, nz = 4, 4, 4
     body += ghost_back(c, 0, 0, 0, nx, ny, nz, "#dbeafe", 0, BLUE)
     for pts, col in (([(0, 0.7, 0), (nx, 0.7, 0), (nx, 0.7, nz), (0, 0.7, nz)], "#64748b"),
@@ -510,9 +510,9 @@ def fig_order():
         body.append(c.line(a_, b_, INK, 2, "7 5"))
     body += ghost_front(c, 0, 0, 0, nx, ny, nz, "#bfdbfe", 0, BLUE)
     for (px_, py_), (lx, ly), lab, sub in (
-            (c.p(1.2, 2.1, 2.05), (330, 170), "threads t0, t1, ...", "MC: workers inside the subchunk"),
-            (c.p(3, 3.2, 2), (330, 232), "__syncthreads()", "a barrier: everyone waits at this plane"),
-            (c.p(3.2, 0.7, 3.3), (330, 294), "__shared__ memory", "fast scratchpad of this block")):
+            (c.p(1.2, 2.1, 2.05), (360, 170), "threads t0, t1, ...", "MC: workers inside the subchunk"),
+            (c.p(3, 3.2, 2), (360, 232), "__syncthreads()", "a barrier: everyone waits at this plane"),
+            (c.p(3.2, 0.7, 3.3), (360, 294), "__shared__ memory", "fast scratchpad of this block")):
         body.append(line(px_, py_, lx - 8, ly - 5, INK, 1.3))
         body.append(dot(px_, py_, INK, 3.5))
         body.append(text(lx, ly, lab, 16, INK, weight="bold", family=MONO))
