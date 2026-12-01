@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 800" width="1320" height="800" role="img" aria-label="The grid as a queue, the block scheduler as a dispatcher, and SMs as workers">
+<title>The grid as a queue, the block scheduler as a dispatcher, and SMs as workers</title>
+<rect width="1320" height="800" fill="#fafafa"/>
+<text x="40.0" y="48.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="bold" fill="#1f2937" text-anchor="start">Streaming multiprocessors: the worker pool</text>
+<text x="40.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="normal" fill="#6b7280" text-anchor="start">A GPU is many SMs. The grid is a queue of blocks, and a scheduler hands them out.</text>
+<text x="40.0" y="120.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#2563eb" text-anchor="start">CUDA grid</text>
+<text x="40.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#6b7280" text-anchor="start">MC: the queue of chunk tasks</text>
+<rect x="40.0" y="150.0" width="56.0" height="56.0" rx="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2" opacity="1"/>
+<text x="68.0" y="183.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#6b7280" text-anchor="middle">b0</text>
+<rect x="104.0" y="150.0" width="56.0" height="56.0" rx="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2" opacity="1"/>
+<text x="132.0" y="183.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#6b7280" text-anchor="middle">b1</text>
+<rect x="168.0" y="150.0" width="56.0" height="56.0" rx="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2" opacity="1"/>
+<text x="196.0" y="183.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#6b7280" text-anchor="middle">b2</text>
+<rect x="232.0" y="150.0" width="56.0" height="56.0" rx="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2" opacity="1"/>
+<text x="260.0" y="183.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#6b7280" text-anchor="middle">b3</text>
+<rect x="40.0" y="214.0" width="56.0" height="56.0" rx="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2" opacity="1"/>
+<text x="68.0" y="247.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#6b7280" text-anchor="middle">b4</text>
+<rect x="104.0" y="214.0" width="56.0" height="56.0" rx="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2" opacity="1"/>
+<text x="132.0" y="247.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#6b7280" text-anchor="middle">b5</text>
+<rect x="168.0" y="214.0" width="56.0" height="56.0" rx="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2" opacity="1"/>
+<text x="196.0" y="247.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#6b7280" text-anchor="middle">b6</text>
+<rect x="232.0" y="214.0" width="56.0" height="56.0" rx="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2" opacity="1"/>
+<text x="260.0" y="247.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#6b7280" text-anchor="middle">b7</text>
+<rect x="40.0" y="278.0" width="56.0" height="56.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="68.0" y="311.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="middle">b8</text>
+<rect x="104.0" y="278.0" width="56.0" height="56.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="132.0" y="311.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="middle">b9</text>
+<rect x="168.0" y="278.0" width="56.0" height="56.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="196.0" y="311.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="middle">b10</text>
+<rect x="232.0" y="278.0" width="56.0" height="56.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="260.0" y="311.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="middle">b11</text>
+<text x="40.0" y="356.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="start">grey = already handed to an SM</text>
+<text x="40.0" y="376.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="start">blue = still waiting in the queue</text>
+<rect x="350.0" y="215.0" width="170.0" height="150.0" rx="12" fill="#f3f4f6" stroke="#1f2937" stroke-width="2" opacity="1"/>
+<text x="435.0" y="255.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Block scheduler</text>
+<text x="435.0" y="279.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#6b7280" text-anchor="middle">MC: the pool's</text>
+<text x="435.0" y="298.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#6b7280" text-anchor="middle">dispatcher</text>
+<text x="435.0" y="327.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#1f2937" text-anchor="middle">next block goes to</text>
+<text x="435.0" y="345.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#1f2937" text-anchor="middle">any SM with room</text>
+<line x1="300.0" y1="270.0" x2="342.2" y2="283.8" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<polygon points="346.0,285.0 335.1,286.5 338.1,277.4" fill="#1f2937"/>
+<line x1="520.0" y1="290.0" x2="600.0" y2="290.0" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="600.0" y1="290.0" x2="600.0" y2="420.0" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="600.0" y1="420.0" x2="1130.0" y2="420.0" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="790.0" y1="420.0" x2="790.0" y2="406.0" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="790.0,402.0 794.8,411.9 785.2,411.9" fill="#9ca3af"/>
+<line x1="790.0" y1="420.0" x2="790.0" y2="434.0" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="790.0,438.0 785.2,428.1 794.8,428.1" fill="#9ca3af"/>
+<line x1="1130.0" y1="420.0" x2="1130.0" y2="406.0" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="1130.0,402.0 1134.8,411.9 1125.2,411.9" fill="#9ca3af"/>
+<line x1="1130.0" y1="420.0" x2="1130.0" y2="434.0" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="1130.0,438.0 1125.2,428.1 1134.8,428.1" fill="#9ca3af"/>
+<rect x="640.0" y="110.0" width="300.0" height="290.0" rx="14" fill="#ffffff" stroke="#1f2937" stroke-width="2" opacity="1"/>
+<text x="656.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#1f2937" text-anchor="start">SM 0</text>
+<text x="924.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="end">MC: one worker</text>
+<text x="656.0" y="172.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="start">resident blocks (occupancy)</text>
+<rect x="656.0" y="182.0" width="124.0" height="54.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5" opacity="1"/>
+<text x="718.0" y="215.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="middle">block b0</text>
+<rect x="790.0" y="182.0" width="124.0" height="54.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5" opacity="1"/>
+<text x="852.0" y="215.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="middle">block b4</text>
+<rect x="656.0" y="252.0" width="268.0" height="26.0" rx="6" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="790.0" y="270.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9a3412" text-anchor="middle">shared memory (per block)</text>
+<rect x="656.0" y="286.0" width="268.0" height="26.0" rx="6" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5" opacity="1"/>
+<text x="790.0" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#1f2937" text-anchor="middle">register file (shared by all warps)</text>
+<rect x="656.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="690.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="724.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="758.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="792.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="826.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="860.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="894.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<text x="656.0" y="372.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="start">green = warps; the SM switches to a ready</text>
+<text x="656.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="start">warp while others wait on memory</text>
+<rect x="980.0" y="110.0" width="300.0" height="290.0" rx="14" fill="#ffffff" stroke="#1f2937" stroke-width="2" opacity="1"/>
+<text x="996.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#1f2937" text-anchor="start">SM 1</text>
+<text x="1264.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="end">MC: one worker</text>
+<text x="996.0" y="172.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="start">resident blocks (occupancy)</text>
+<rect x="996.0" y="182.0" width="124.0" height="54.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5" opacity="1"/>
+<text x="1058.0" y="215.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="middle">block b1</text>
+<rect x="1130.0" y="182.0" width="124.0" height="54.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5" opacity="1"/>
+<text x="1192.0" y="215.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="middle">block b5</text>
+<rect x="996.0" y="252.0" width="268.0" height="26.0" rx="6" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="1130.0" y="270.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9a3412" text-anchor="middle">shared memory (per block)</text>
+<rect x="996.0" y="286.0" width="268.0" height="26.0" rx="6" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5" opacity="1"/>
+<text x="1130.0" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#1f2937" text-anchor="middle">register file (shared by all warps)</text>
+<rect x="996.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1030.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1064.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1098.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1132.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1166.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1200.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1234.0" y="328.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<text x="996.0" y="372.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="start">green = warps; the SM switches to a ready</text>
+<text x="996.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="start">warp while others wait on memory</text>
+<rect x="640.0" y="440.0" width="300.0" height="290.0" rx="14" fill="#ffffff" stroke="#1f2937" stroke-width="2" opacity="1"/>
+<text x="656.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#1f2937" text-anchor="start">SM 2</text>
+<text x="924.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="end">MC: one worker</text>
+<text x="656.0" y="502.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="start">resident blocks (occupancy)</text>
+<rect x="656.0" y="512.0" width="124.0" height="54.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5" opacity="1"/>
+<text x="718.0" y="545.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="middle">block b2</text>
+<rect x="790.0" y="512.0" width="124.0" height="54.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5" opacity="1"/>
+<text x="852.0" y="545.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="middle">block b6</text>
+<rect x="656.0" y="582.0" width="268.0" height="26.0" rx="6" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="790.0" y="600.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9a3412" text-anchor="middle">shared memory (per block)</text>
+<rect x="656.0" y="616.0" width="268.0" height="26.0" rx="6" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5" opacity="1"/>
+<text x="790.0" y="634.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#1f2937" text-anchor="middle">register file (shared by all warps)</text>
+<rect x="656.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="690.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="724.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="758.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="792.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="826.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="860.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="894.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<text x="656.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="start">green = warps; the SM switches to a ready</text>
+<text x="656.0" y="718.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="start">warp while others wait on memory</text>
+<rect x="980.0" y="440.0" width="300.0" height="290.0" rx="14" fill="#ffffff" stroke="#1f2937" stroke-width="2" opacity="1"/>
+<text x="996.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#1f2937" text-anchor="start">SM 3</text>
+<text x="1264.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="end">MC: one worker</text>
+<text x="996.0" y="502.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="start">resident blocks (occupancy)</text>
+<rect x="996.0" y="512.0" width="124.0" height="54.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5" opacity="1"/>
+<text x="1058.0" y="545.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="middle">block b3</text>
+<rect x="1130.0" y="512.0" width="124.0" height="54.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5" opacity="1"/>
+<text x="1192.0" y="545.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="middle">block b7</text>
+<rect x="996.0" y="582.0" width="268.0" height="26.0" rx="6" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="1130.0" y="600.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9a3412" text-anchor="middle">shared memory (per block)</text>
+<rect x="996.0" y="616.0" width="268.0" height="26.0" rx="6" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5" opacity="1"/>
+<text x="1130.0" y="634.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#1f2937" text-anchor="middle">register file (shared by all warps)</text>
+<rect x="996.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1030.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#16a34a" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1064.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1098.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1132.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1166.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1200.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<rect x="1234.0" y="658.0" width="28.0" height="22.0" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.2" opacity="1"/>
+<text x="996.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="start">green = warps; the SM switches to a ready</text>
+<text x="996.0" y="718.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="start">warp while others wait on memory</text>
+<line x1="40.0" y1="580.0" x2="560.0" y2="580.0" stroke="#d1d5db" stroke-width="1" stroke-linecap="round"/>
+<text x="40.0" y="612.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="start">SM (NVIDIA) = CU / WGP (AMD)</text>
+<text x="40.0" y="632.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#6b7280" text-anchor="start">a worker thread in the pool</text>
+<text x="40.0" y="656.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="start">a block stays on one SM</text>
+<text x="40.0" y="676.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#6b7280" text-anchor="start">until it finishes (no migration)</text>
+<text x="40.0" y="700.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="start">occupancy</text>
+<text x="40.0" y="720.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#6b7280" text-anchor="start">how many blocks fit on an SM at once</text>
+<text x="40.0" y="744.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="start">RTX 4090</text>
+<text x="40.0" y="764.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#6b7280" text-anchor="start">128 SMs = 128 workers</text>
+<text x="40.0" y="790.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#6b7280" text-anchor="start">Unlike a CPU worker, an SM keeps many warps in flight at once.</text>
+</svg>

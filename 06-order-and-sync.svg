@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 890" width="1200" height="890" role="img" aria-label="Shared memory and syncthreads inside a block, no ordering between blocks, kernel launches as stages">
+<title>Shared memory and syncthreads inside a block, no ordering between blocks, kernel launches as stages</title>
+<rect width="1200" height="890" fill="#fafafa"/>
+<text x="40.0" y="48.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="bold" fill="#1f2937" text-anchor="start">Inside a block you can sync. Between blocks you cannot.</text>
+<text x="40.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="normal" fill="#6b7280" text-anchor="start">Same rule as Minecraft: a chunk must not depend on which neighbour happened to load first.</text>
+<text x="40.0" y="130.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#2563eb" text-anchor="start">Inside one block (MC subchunk)</text>
+<rect x="40.0" y="148.0" width="520.0" height="190.0" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5" opacity="1"/>
+<rect x="60.0" y="166.0" width="40.0" height="30.0" rx="5" fill="#fdba74" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="80.0" y="186.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#9a3412" text-anchor="middle">t0</text>
+<rect x="109.0" y="166.0" width="40.0" height="30.0" rx="5" fill="#fdba74" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="129.0" y="186.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#9a3412" text-anchor="middle">t1</text>
+<rect x="158.0" y="166.0" width="40.0" height="30.0" rx="5" fill="#fdba74" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="178.0" y="186.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#9a3412" text-anchor="middle">t2</text>
+<rect x="207.0" y="166.0" width="40.0" height="30.0" rx="5" fill="#fdba74" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="227.0" y="186.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#9a3412" text-anchor="middle">t3</text>
+<rect x="256.0" y="166.0" width="40.0" height="30.0" rx="5" fill="#fdba74" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="276.0" y="186.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#9a3412" text-anchor="middle">t4</text>
+<rect x="305.0" y="166.0" width="40.0" height="30.0" rx="5" fill="#fdba74" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="325.0" y="186.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#9a3412" text-anchor="middle">t5</text>
+<rect x="354.0" y="166.0" width="40.0" height="30.0" rx="5" fill="#fdba74" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="374.0" y="186.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#9a3412" text-anchor="middle">t6</text>
+<rect x="403.0" y="166.0" width="40.0" height="30.0" rx="5" fill="#fdba74" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="423.0" y="186.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#9a3412" text-anchor="middle">t7</text>
+<rect x="452.0" y="166.0" width="40.0" height="30.0" rx="5" fill="#fdba74" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="472.0" y="186.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#9a3412" text-anchor="middle">t8</text>
+<rect x="501.0" y="166.0" width="40.0" height="30.0" rx="5" fill="#fdba74" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="521.0" y="186.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#9a3412" text-anchor="middle">t9</text>
+<line x1="52.0" y1="222.0" x2="548.0" y2="222.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 6"/>
+<text x="300.0" y="216.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle" paint-order="stroke" stroke="#fafafa" stroke-width="5" stroke-linejoin="round">__syncthreads()</text>
+<text x="300.0" y="240.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="middle">every thread of this block waits here</text>
+<rect x="60.0" y="262.0" width="480.0" height="34.0" rx="6" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
+<text x="300.0" y="284.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#9a3412" text-anchor="middle">__shared__ memory: fast, visible to the whole block</text>
+<text x="40.0" y="362.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#1f2937" text-anchor="start">MC: the workers inside one subchunk can pause together and share a scratchpad.</text>
+<text x="640.0" y="130.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#2563eb" text-anchor="start">Between blocks: no order, no waiting</text>
+<text x="640.0" y="190.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#6b7280" text-anchor="start">run 1</text>
+<rect x="720.0" y="160.0" width="72.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="756.0" y="188.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">block 3</text>
+<rect x="804.0" y="160.0" width="72.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="840.0" y="188.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">block 0</text>
+<rect x="888.0" y="160.0" width="72.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="924.0" y="188.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">block 2</text>
+<rect x="972.0" y="160.0" width="72.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="1008.0" y="188.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">block 1</text>
+<line x1="1060.0" y1="182.0" x2="1092.0" y2="182.0" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="1096.0,182.0 1086.1,186.8 1086.1,177.2" fill="#9ca3af"/>
+<text x="640.0" y="250.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#6b7280" text-anchor="start">run 2</text>
+<rect x="720.0" y="220.0" width="72.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="756.0" y="248.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">block 1</text>
+<rect x="804.0" y="220.0" width="72.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="840.0" y="248.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">block 3</text>
+<rect x="888.0" y="220.0" width="72.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="924.0" y="248.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">block 0</text>
+<rect x="972.0" y="220.0" width="72.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="1008.0" y="248.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">block 2</text>
+<line x1="1060.0" y1="242.0" x2="1092.0" y2="242.0" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="1096.0,242.0 1086.1,246.8 1086.1,237.2" fill="#9ca3af"/>
+<text x="1100.0" y="192.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="start">time</text>
+<text x="640.0" y="306.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold" fill="#dc2626" text-anchor="start">block 0 reads what block 1 wrote?  data race: undefined result</text>
+<text x="640.0" y="330.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="start">(atomics fix single operations, not the order)</text>
+<text x="640.0" y="362.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#1f2937" text-anchor="start">MC: chunk load order near the player is not fixed either.</text>
+<line x1="40.0" y1="400.0" x2="1160.0" y2="400.0" stroke="#d1d5db" stroke-width="1" stroke-linecap="round"/>
+<text x="40.0" y="440.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#2563eb" text-anchor="start">Kernel launches are the only global sync (MC: generation stages)</text>
+<text x="116.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#6b7280" text-anchor="end">SM 0</text>
+<rect x="130.0" y="510.0" width="196.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="228.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">b0</text>
+<rect x="330.0" y="510.0" width="156.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="408.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">b3</text>
+<rect x="490.0" y="510.0" width="116.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="548.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">b6</text>
+<rect x="610.0" y="510.0" width="20.0" height="44.0" rx="8" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1" opacity="1"/>
+<text x="620.0" y="537.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="middle">idle</text>
+<rect x="658.0" y="510.0" width="136.0" height="44.0" rx="8" fill="#99f6e4" stroke="#0f766e" stroke-width="2" opacity="1"/>
+<text x="726.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="middle">b0</text>
+<rect x="798.0" y="510.0" width="176.0" height="44.0" rx="8" fill="#99f6e4" stroke="#0f766e" stroke-width="2" opacity="1"/>
+<text x="886.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="middle">b3</text>
+<rect x="978.0" y="510.0" width="96.0" height="44.0" rx="8" fill="#99f6e4" stroke="#0f766e" stroke-width="2" opacity="1"/>
+<text x="1026.0" y="538.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="middle">b6</text>
+<text x="116.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#6b7280" text-anchor="end">SM 1</text>
+<rect x="130.0" y="566.0" width="116.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="188.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">b1</text>
+<rect x="250.0" y="566.0" width="236.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="368.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">b4</text>
+<rect x="490.0" y="566.0" width="136.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="558.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">b7</text>
+<rect x="658.0" y="566.0" width="216.0" height="44.0" rx="8" fill="#99f6e4" stroke="#0f766e" stroke-width="2" opacity="1"/>
+<text x="766.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="middle">b1</text>
+<rect x="878.0" y="566.0" width="116.0" height="44.0" rx="8" fill="#99f6e4" stroke="#0f766e" stroke-width="2" opacity="1"/>
+<text x="936.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="middle">b4</text>
+<rect x="998.0" y="566.0" width="96.0" height="44.0" rx="8" fill="#99f6e4" stroke="#0f766e" stroke-width="2" opacity="1"/>
+<text x="1046.0" y="594.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="middle">b7</text>
+<text x="116.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#6b7280" text-anchor="end">SM 2</text>
+<rect x="130.0" y="622.0" width="176.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="218.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">b2</text>
+<rect x="310.0" y="622.0" width="136.0" height="44.0" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" opacity="1"/>
+<text x="378.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">b5</text>
+<rect x="450.0" y="622.0" width="180.0" height="44.0" rx="8" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1" opacity="1"/>
+<text x="540.0" y="649.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="middle">idle</text>
+<rect x="658.0" y="622.0" width="116.0" height="44.0" rx="8" fill="#99f6e4" stroke="#0f766e" stroke-width="2" opacity="1"/>
+<text x="716.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="middle">b2</text>
+<rect x="778.0" y="622.0" width="196.0" height="44.0" rx="8" fill="#99f6e4" stroke="#0f766e" stroke-width="2" opacity="1"/>
+<text x="876.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="middle">b5</text>
+<rect x="978.0" y="622.0" width="76.0" height="44.0" rx="8" fill="#99f6e4" stroke="#0f766e" stroke-width="2" opacity="1"/>
+<text x="1016.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#0f766e" text-anchor="middle">b8</text>
+<line x1="644.0" y1="488.0" x2="644.0" y2="678.0" stroke="#1f2937" stroke-width="3" stroke-linecap="butt"/>
+<text x="644.0" y="480.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">end of launch 1</text>
+<text x="130.0" y="480.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="start">launch 1 (e.g. structures)</text>
+<text x="658.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold" fill="#0f766e" text-anchor="start">launch 2 (e.g. features): starts after all of launch 1 is done</text>
+<text x="40.0" y="760.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#1f2937" text-anchor="start">MC: ChunkStatus stages. A chunk advances to the next stage only when its neighbours reached the previous one.</text>
+<text x="40.0" y="790.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#1f2937" text-anchor="start">Order inside a launch is free; order between launches is guaranteed.</text>
+<text x="40.0" y="830.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#1f2937" text-anchor="start">Best of all, make each block depend only on its own inputs, like per-chunk seeded worldgen:</text>
+<text x="40.0" y="854.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#1f2937" text-anchor="start">then the order stops mattering and no sync is needed.</text>
+</svg>

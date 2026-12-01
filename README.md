@@ -1,0 +1,40 @@
+# CUDA/HIP thread indexing, in Minecraft terms
+
+SVGs that explain `int tid = blockIdx.x * blockDim.x + threadIdx.x;` and the GPU
+execution model to people who already know Minecraft's 16x16x16 subchunks.
+
+| CUDA / HIP | Minecraft |
+|---|---|
+| grid (`gridDim`) | world, or the queue of chunk tasks |
+| block (`blockIdx`, `blockDim`) | subchunk (16x16x16) |
+| thread (`threadIdx`) | block |
+| MC chunk (16x16x256) | a group of 16 CUDA blocks, not one block |
+| `blockIdx.x * blockDim.x` | world X of the subchunk's first block |
+| `threadIdx.x` | block offset inside the subchunk |
+| SM (NVIDIA) / CU, WGP (AMD) | a worker thread in the chunk pool |
+| block scheduler | the pool's dispatcher |
+| occupancy | several chunk tasks resident on one worker |
+| warp | 32 consecutive threads of a block (two 16-block strips) |
+| lane ID | position in the warp, `linear % 32` |
+| lockstep | one `/fill` applied to a strip |
+| divergence | both branches run, other lanes masked |
+| shuffle (`__shfl_sync`) | a block reads a neighbouring strip's block directly |
+| coalescing | neighbouring lanes touching neighbouring memory |
+| `__shared__` + `__syncthreads()` | scratchpad and barrier inside one subchunk |
+| no order between blocks | chunk load order near the player |
+| kernel launch boundary | worldgen stage boundary (ChunkStatus) |
+
+Figures:
+
+- `01-world.svg`: grid, block and thread as world, subchunk and block; per-axis formulas; flat index.
+- `02-index-1d.svg`: the 1D calculation on a row of 4 subchunks (tid = 2 * 16 + 5 = 37).
+- `03-warp.svg`: warps and lane IDs inside one subchunk slice.
+- `04-sm-scheduler.svg`: grid queue, block scheduler, SMs, occupancy, shared memory, registers.
+- `05-warp-behaviour.svg`: lockstep, divergence, lane shuffles, coalescing.
+- `06-order-and-sync.svg`: `__syncthreads()`, no ordering between blocks, launches as stages.
+
+Where the analogy bends: Minecraft's 16 is fixed, `blockDim` is your choice (at most
+1024 threads per block on current GPUs), and an SM keeps many warps in flight, unlike a
+CPU worker thread.
+
+Regenerate with `python3 gen.py` (standard library only).
