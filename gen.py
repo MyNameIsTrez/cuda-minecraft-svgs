@@ -231,7 +231,7 @@ class Iso:
         corners0 = [o, tuple(o[i] + u[i] for i in range(3)),
                     tuple(o[i] + u[i] + v[i] for i in range(3)), tuple(o[i] + v[i] for i in range(3))]
         pts = " ".join("%.2f,%.2f" % self.p(*q) for q in corners0)
-        out = [f'<polygon points="{pts}" fill="{mc}" stroke="{mc}" stroke-width="1" stroke-linejoin="round"/>',
+        out = [f'<polygon points="{pts}" fill="{mc}" stroke="{mc}" stroke-width="1" stroke-linejoin="round" data-u="1"/>',
                f'<use href="#tx-{tex}" transform="matrix({a:.4f} {b:.4f} {c:.4f} {d:.4f} {e:.2f} {f:.2f})"{clip}/>']
         corners = [o, tuple(o[i] + u[i] for i in range(3)),
                    tuple(o[i] + u[i] + v[i] for i in range(3)), tuple(o[i] + v[i] for i in range(3))]
@@ -458,7 +458,7 @@ def fig_sm():
     q = Iso(14, 186, 250)
     dim = lambda x, y, z: ("#000000", 0.55) if ids(x // 4, y // 4, z // 4) < DONE else None
     body += terrain_voxels(q, 4 * GX, 4 * GZ, tile_height, 1, tint_of=dim,
-                           overlay=grid_overlay(q, GX, GY, GZ, hot=lambda c: ids(*c) >= DONE))
+                           overlay=grid_overlay(q, GX, GY, GZ, hot=lambda c: ids(*c) >= DONE, cold_solid="#4a515b"))
     for z_ in range(GZ):                   # ids on the faces that can be seen from the front
         for y_ in range(GY):
             for x_ in range(GX):
@@ -729,10 +729,12 @@ def terrain_voxels(iso, nx, nz, height, dirt_depth, y_base=0, edge=False, overla
                                         show=tuple(show), edge=edge)))
     items += [(depth, 1, els) for depth, els in overlay]
     items.sort(key=lambda t: (t[0], t[1]))          # equal depth: the block first, then the line
-    return [e for _, _, els in items for e in els]
+    flat = [e for _, _, els in items for e in els]
+    # seam underlays go first, under every block and line, so they fill seams but never poke over a line
+    return [e for e in flat if 'data-u="1"' in e] + [e for e in flat if 'data-u="1"' not in e]
 
 
-def grid_overlay(t, GX, GY, GZ, hot=lambda c: False):
+def grid_overlay(t, GX, GY, GZ, hot=lambda c: False, cold_solid=None):
     """The subchunk grid as tile-length segments for terrain_voxels(overlay=...).
 
     Each edge shared by several subchunks is drawn once. Edges of a subchunk for which hot(chunk)
@@ -758,7 +760,13 @@ def grid_overlay(t, GX, GY, GZ, hot=lambda c: False):
             Q = list(P)
             Q[axis] += 1
             (x1, y1), (x2, y2) = t.p(*P), t.p(*Q)
+            # run 0.3 px past the far end so consecutive segments overlap: butt ends meeting exactly leave an
+            # antialiased notch at every joint
+            ln = math.hypot(x2 - x1, y2 - y1) or 1
+            x2, y2 = x2 + (x2 - x1) / ln * 0.3, y2 + (y2 - y1) / ln * 0.3
             col, sw, op = (BLUE, 1.3, 0.95) if is_hot else ("#ffffff", 0.8, 0.2)
+            if cold_solid and not is_hot:       # opaque, so the overlapping joints cannot show as dots
+                col, op = cold_solid, 1
             out.append((sum(P) + 0.5, [line(x1, y1, x2, y2, col, sw, cap="butt")
                                        .replace("/>", f' stroke-opacity="{op}"/>')]))
     return out
