@@ -323,7 +323,6 @@ def fig_1d():
             body.append(tile(tex, x0 + i * cw, y0 + r * cw, cw))
             body.append(rect(x0 + i * cw, y0 + r * cw, cw, cw, "#000000", "none", 0).replace("/>", ' fill-opacity="0.3"/>')
                         if c != BI else rect(x0 + i * cw, y0 + r * cw, cw, cw, BLUE, "none", 0).replace("/>", ' fill-opacity="0.22"/>'))
-            body.append(rect(x0 + i * cw, y0 + r * cw, cw, cw, "none", "#000000", 0.5).replace("/>", ' stroke-opacity="0.35"/>'))
     for c in range(nchunks + 1):
         body.append(line(x0 + c * per * cw, y0 - 6, x0 + c * per * cw, y0 + ch + 6, BLUE, 2.5, cap="butt"))
     assert tid not in DIPS
