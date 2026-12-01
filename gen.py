@@ -491,7 +491,7 @@ def fig_order():
 
     # A: inside one block (translucent subchunk)
     body.append(text(40, 130, "Inside one block (MC subchunk)", 20, BLUE, weight="bold"))
-    c = Iso(26, 195, 262)
+    c = Iso(26, 195, 252)
     nx, ny, nz = 4, 4, 4
     body += ghost_back(c, 0, 0, 0, nx, ny, nz, "#dbeafe", 0, BLUE)
     for pts, col in (([(0, 0.7, 0), (nx, 0.7, 0), (nx, 0.7, nz), (0, 0.7, nz)], "#64748b"),
@@ -517,7 +517,7 @@ def fig_order():
         body.append(dot(px_, py_, INK, 3.5))
         body.append(text(lx, ly, lab, 16, INK, weight="bold", family=MONO))
         body.append(text(lx, ly + 20, sub, 14, MUTED))
-    body.append(text(40, 380, "MC: the workers inside one subchunk can pause together and share a scratchpad.", 15, INK))
+    body.append(text(40, 390, "MC: the workers inside one subchunk can pause together and share a scratchpad.", 15, INK))
 
     # B: between blocks
     body.append(text(640, 130, "Between blocks: no order, no waiting", 20, BLUE, weight="bold"))
