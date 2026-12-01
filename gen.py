@@ -557,25 +557,27 @@ def fig_order():
 # subchunk draws it block by block, so both show the same grass, dirt and stone.
 # --------------------------------------------------------------------------
 def _surface(X, Z):
-    """Natural rolling terrain, flattened to a low plateau under the highlighted subchunk.
+    """Natural rolling terrain, shaped under the highlighted subchunk (3, 1, 2) around warp 3.
 
-    Inside subchunk (3, 1, 2) the ground is 2 blocks into it along the back row (z = 0), where
-    warp 0 lives, and rising to the front, never hiding it, so warp 0 sits on top of the surface.
+    Warp 3 is threadIdx.y = 6..7 at z = 0. Along that back row the ground is 7 or 8 blocks into
+    the subchunk, so the lower strip is inside the ground and the upper strip is half grass, half
+    air. In front the ground rises at most one block per row, so no column hides the strips.
     """
     natural = (15 + 4.5 * math.sin(0.11 * X + 0.6) + 3.5 * math.sin(0.15 * Z + 1.3)
                + 2.5 * math.sin(0.09 * (X + Z) + 2) + 1.2 * math.sin(0.35 * X + 0.2 * Z)
                + 4 * math.exp(-((X - 54) ** 2 + (Z - 40) ** 2) / (2 * 11 ** 2)) + 0.698)
     d = math.hypot(max(48 - X, 0, X - 63), max(32 - Z, 0, Z - 47))
     if d == 0:                                     # inside the highlighted subchunk
-        k = Z - 32                                 # rows in front of warp 0
+        k = Z - 32                                 # rows in front of the warp
         if k == 0:
-            return 18
-        # a slope of at most 1 block per row keeps every block of warp 0 in view: a column k rows
-        # in front of the warp can be at most k blocks high before it hides the strips behind it
-        cap = 6 + (1 if math.sin(0.5 * X + 0.7 * Z) > 0.2 else 0) - (1 if math.sin(1.3 * X + Z) > 0.8 else 0)
-        return 16 + min(k, cap)
+            return 16 + (7 if (X - 48) in AIR_LANES else 8)
+        cap = 11 + (1 if math.sin(0.5 * X + 0.7 * Z) > 0.2 else 0) - (1 if math.sin(1.3 * X + Z) > 0.8 else 0)
+        return 16 + min(6 + k, cap)
     w = min(1.0, d / 10)                           # blend back to the natural hills over 10 blocks
-    return 22 * (1 - w) + natural * w
+    return 24 * (1 - w) + natural * w
+
+
+AIR_LANES = {0, 1, 2, 3, 8, 9, 10, 12, 13}        # columns where the warp's upper strip is air
 
 
 def surface_height(X, Z):
@@ -627,19 +629,19 @@ def terrain_voxels(iso, nx, nz, height, dirt_depth, y_base=0, edge=False, overla
     return [e for _, _, els in items for e in els]
 
 
-def xray_strips(iso, N):
-    """Warp 0 (z = 0, y = 0..1) as a see-through selection box, like WorldEdit's, over the terrain."""
+def xray_strips(iso, N, y0):
+    """A warp (z = 0, y = y0..y0+1) as a see-through selection box, like WorldEdit's."""
     out = []
-    for yy in (0, 1):
+    for yy in (y0, y0 + 1):
         for xx in range(N):
             out.append(iso.poly([(xx, yy, 1), (xx + 1, yy, 1), (xx + 1, yy + 1, 1), (xx, yy + 1, 1)],
                                 GREEN, "#ffffff", 0.8, 0.42))
-            if yy == 1:
-                out.append(iso.poly([(xx, 2, 0), (xx + 1, 2, 0), (xx + 1, 2, 1), (xx, 2, 1)],
+            if yy == y0 + 1:
+                out.append(iso.poly([(xx, y0 + 2, 0), (xx + 1, y0 + 2, 0), (xx + 1, y0 + 2, 1), (xx, y0 + 2, 1)],
                                     GREEN, "#ffffff", 0.8, 0.42))
         out.append(iso.poly([(N, yy, 0), (N, yy, 1), (N, yy + 1, 1), (N, yy + 1, 0)],
                             GREEN, "#ffffff", 0.8, 0.42))
-    out.append(iso.poly([(0, 0, 1), (N, 0, 1), (N, 2, 1), (0, 2, 1)], "none", "#4ade80", 1.8))
+    out.append(iso.poly([(0, y0, 1), (N, y0, 1), (N, y0 + 2, 1), (0, y0 + 2, 1)], "none", "#4ade80", 1.8))
     return out
 
 
@@ -855,7 +857,8 @@ def fig_world():
 
     # ---- the zoomed subchunk: translucent, warp 0 and one thread inside ---
     z = Iso(19, 930, 480)
-    TX, TY, TZ = 5, 1, 0                 # threadIdx: a lane of warp 0
+    WY = 6                               # warp 3 = threadIdx.y 6..7 at z = 0
+    TX, TY, TZ = 5, WY + 1, 0            # threadIdx: lane 21 of that warp
     for a, b in (((HX, HY + 1, HZ), (0, N, 0)), ((HX + 1, HY, HZ + 1), (0, 0, N))):
         (x1, y1), (x2, y2) = w.p(*a), z.p(*b)
         body.append(line(x1, y1, x2, y2, BLUE, 1.5, "6 5"))
@@ -864,16 +867,16 @@ def fig_world():
     assert col(TX, TZ) - BASE == TY + 1             # the thread stands on the surface grass block
     body += ghost_back(z, 0, 0, 0, N, N, N, "#dbeafe", 0.3, BLUE)
     body += terrain_voxels(z, N, N, lambda x, zq: min(col(x, zq), BASE + N), 3, y_base=BASE)
-    body += xray_strips(z, N)
+    body += xray_strips(z, N, WY)
     body.append(z.outline(TX, TY, TZ, 1, ORANGE, 2.2))
     body += z.creeper(TX + 0.5, TY + 1, TZ + 0.5, 1)
     for i in range(1, N):                # faint 16x16 grid on the top face
         body.append(z.line((i, N, 0), (i, N, N), "#1e40af", 0.7))
         body.append(z.line((0, N, i), (N, N, i), "#1e40af", 0.7))
-    for yy in (0, 1):
+    for yy in (WY, WY + 1):
         for i in range(N):
             lx, ly = z.p(i + 0.5, yy + 0.5, 1)
-            body.append(text(lx, ly + 3.5, str(i + 16 * yy), 8.5, "#ffffff", "middle", "bold", MONO))
+            body.append(text(lx, ly + 3.5, str(i + 16 * (yy - WY)), 8.5, "#ffffff", "middle", "bold", MONO))
     body += ghost_front(z, 0, 0, 0, N, N, N, "#bfdbfe", 0.14, BLUE)
 
     for i in (0, N - 1):
@@ -902,10 +905,10 @@ def fig_world():
     body.append(line(tx, ty, tx, 128, ORANGE, 2))
     body.append(dot(tx, ty, ORANGE))
     body.append(text(tx + 12, 126, "CUDA thread (MC block)", 19, ORANGE, weight="bold", halo=True))
-    body.append(text(tx + 12, 148, f"threadIdx = ({TX}, {TY}, {TZ})  =  lane {TX + 16 * TY} of warp 0",
+    body.append(text(tx + 12, 148, f"threadIdx = ({TX}, {TY}, {TZ})  =  lane {(TX + 16 * TY) % 32} of warp {(TX + 16 * TY) // 32}",
                      14, MUTED, family=MONO, halo=True))
 
-    wx, wy = z.p(N, 1, 0.5)
+    wx, wy = z.p(N, WY + 1, 0.5)
     body.append(line(wx, wy, 1236, 650, GREEN, 2))
     body.append(dot(wx, wy, GREEN))
     body.append(text(1246, 646, "CUDA warp", 19, GREEN, weight="bold", halo=True))
