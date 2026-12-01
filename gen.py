@@ -955,12 +955,12 @@ def fig_world():
                      14, MUTED, family=MONO, halo=True))
 
     wx, wy = z.p(N, WY + 1, 0.5)
-    body.append(line(wx, wy, 1236, 650, GREEN, 2))
+    body.append(line(wx, wy, 1236, wy + 8, GREEN, 2))
     body.append(dot(wx, wy, GREEN))
-    body.append(text(1246, 646, "CUDA warp", 19, GREEN, weight="bold", halo=True))
-    body.append(text(1246, 668, "32 threads in lockstep", 14, MUTED, halo=True))
-    body.append(text(1246, 688, "= two strips of 16 blocks", 14, MUTED, halo=True))
-    body.append(text(1246, 708, "numbers on the strips = lane IDs", 14, MUTED, halo=True))
+    body.append(text(1246, wy + 8, "CUDA warp", 19, GREEN, weight="bold", halo=True))
+    body.append(text(1246, wy + 30, "32 threads in lockstep", 14, MUTED, halo=True))
+    body.append(text(1246, wy + 50, "= two strips of 16 blocks", 14, MUTED, halo=True))
+    body.append(text(1246, wy + 70, "numbers on the strips = lane IDs", 14, MUTED, halo=True))
 
     # ---- formulas -------------------------------------------------------
     body.append(line(40, 818, W - 40, 818, "#d1d5db", 1))
