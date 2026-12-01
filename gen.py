@@ -422,6 +422,7 @@ def fig_sm():
     body.append(text(qx, qy + 262, "gridDim = (4, 2, 3), the same grid as figure 1", 14, MUTED))
     body.append(text(qx, qy + 282, "dark = already handed to an SM (b0..b7)", 14, MUTED))
     body.append(text(qx, qy + 302, "blue edges = still waiting (b8..b23)", 14, MUTED))
+    body.append(text(qx, qy + 322, "which SM gets which block is not specified", 14, MUTED))
 
     # scheduler
     sx, sy, sw_, sh = 380, 215, 170, 150
@@ -443,7 +444,7 @@ def fig_sm():
 
     # SMs
     boxes = [(640, 110), (980, 110), (640, 440), (980, 440)]
-    res = [(0, 4), (1, 5), (2, 6), (3, 7)]              # (y = 0, y = 1) block of the z = 0 slab, per SM
+    res = [(2, 5), (0, 7), (3, 4), (1, 6)]              # the two resident blocks per SM: any assignment is valid
     for n, ((bx, by), (r1, r2)) in enumerate(zip(boxes, res)):
         bw, bh = 300, 290
         body.append(rr(bx, by, bw, bh, "#111a2e", INK, 2, 14))
