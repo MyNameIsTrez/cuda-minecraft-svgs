@@ -272,7 +272,7 @@ class Iso:
                                 {"top": (T, top), "left": (T, front), "right": (T, side)},
                                 edge=False)
         out = []
-        for lx, lz in sorted([(-4, -4), (0, -4), (-4, 0), (0, 0)], key=sum):      # far legs first
+        for lx, lz in sorted([(-4, -6), (0, -6), (-4, 2), (0, 2)], key=sum):      # far legs first; pairs 4 texels apart, as in the model
             out += box(lx, 0, lz, 4, 6, 4, (4, 16, 4, 4), (4, 20, 4, 6), (8, 20, 4, 6))
         out += box(-4, 6, -2, 8, 12, 4, (20, 16, 8, 4), (20, 20, 8, 12), (28, 20, 4, 12))
         out += box(-4, 18, -4, 8, 8, 8, (8, 0, 8, 8), (8, 8, 8, 8), (16, 8, 8, 8))
