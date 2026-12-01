@@ -1426,8 +1426,8 @@
 <rect x="826.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
 <rect x="860.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
 <rect x="894.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<text x="656.0" y="372.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">green = running, gray = waiting on memory;</text>
-<text x="656.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">the SM switches to a ready warp</text>
+<text x="656.0" y="372.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">squares = warps: green = running, gray =</text>
+<text x="656.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">waiting on memory; SM runs a ready one</text>
 <rect x="980.0" y="110.0" width="300.0" height="290.0" rx="14" fill="#111a2e" stroke="#e5e7eb" stroke-width="2" opacity="1"/>
 <text x="996.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM 1</text>
 <text x="1264.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="end">MC: one worker</text>
@@ -1622,8 +1622,8 @@
 <rect x="1166.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
 <rect x="1200.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
 <rect x="1234.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<text x="996.0" y="372.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">green = running, gray = waiting on memory;</text>
-<text x="996.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">the SM switches to a ready warp</text>
+<text x="996.0" y="372.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">squares = warps: green = running, gray =</text>
+<text x="996.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">waiting on memory; SM runs a ready one</text>
 <rect x="640.0" y="440.0" width="300.0" height="290.0" rx="14" fill="#111a2e" stroke="#e5e7eb" stroke-width="2" opacity="1"/>
 <text x="656.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM 2</text>
 <text x="924.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="end">MC: one worker</text>
@@ -1812,8 +1812,8 @@
 <rect x="826.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
 <rect x="860.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
 <rect x="894.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<text x="656.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">green = running, gray = waiting on memory;</text>
-<text x="656.0" y="718.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">the SM switches to a ready warp</text>
+<text x="656.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">squares = warps: green = running, gray =</text>
+<text x="656.0" y="718.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">waiting on memory; SM runs a ready one</text>
 <rect x="980.0" y="440.0" width="300.0" height="290.0" rx="14" fill="#111a2e" stroke="#e5e7eb" stroke-width="2" opacity="1"/>
 <text x="996.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM 3</text>
 <text x="1264.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="end">MC: one worker</text>
@@ -1964,8 +1964,8 @@
 <rect x="1166.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
 <rect x="1200.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
 <rect x="1234.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<text x="996.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">green = running, gray = waiting on memory;</text>
-<text x="996.0" y="718.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">the SM switches to a ready warp</text>
+<text x="996.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">squares = warps: green = running, gray =</text>
+<text x="996.0" y="718.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">waiting on memory; SM runs a ready one</text>
 <line x1="40.0" y1="580.0" x2="560.0" y2="580.0" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
 <text x="40.0" y="612.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM (NVIDIA) = CU / WGP (AMD)</text>
 <text x="40.0" y="632.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="start">a worker thread in the pool</text>

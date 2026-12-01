@@ -471,8 +471,8 @@ def fig_sm():
         for k in range(8):
             run = k in (0, 1)
             body.append(rr(bx + 16 + k * 34, by + 218, 28, 22, GREEN if run else WAIT, "none", 0, 3))
-        body.append(text(bx + 16, by + 262, "green = running, gray = waiting on memory;", 13, MUTED))
-        body.append(text(bx + 16, by + 278, "the SM switches to a ready warp", 13, MUTED))
+        body.append(text(bx + 16, by + 262, "squares = warps: green = running, gray =", 13, MUTED))
+        body.append(text(bx + 16, by + 278, "waiting on memory; SM runs a ready one", 13, MUTED))
 
     # legend
     body.append(line(40, 580, 560, 580, "#d1d5db", 1))
