@@ -1418,16 +1418,24 @@
 <line x1="915.6" y1="286.0" x2="915.6" y2="312.0" stroke="#ea580c" stroke-width="1" stroke-linecap="butt"/>
 <rect x="656.0" y="286.0" width="268.0" height="26.0" rx="4" fill="none" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
 <text x="790.0" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#e5e7eb" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">register file: a slice per thread</text>
-<rect x="656.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="690.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="724.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="758.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="792.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="826.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="860.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="894.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<text x="656.0" y="372.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">squares = warps: green = running, gray =</text>
-<text x="656.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">waiting on memory; SM runs a ready one</text>
+<rect x="667.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="667.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="696.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="696.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="725.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="725.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="754.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="754.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="801.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="801.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="830.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="830.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="859.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="859.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="888.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="888.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<text x="656.0" y="372.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">green = running, gray = waiting on memory;</text>
+<text x="656.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">the SM runs a ready warp</text>
 <rect x="980.0" y="110.0" width="300.0" height="290.0" rx="14" fill="#111a2e" stroke="#e5e7eb" stroke-width="2" opacity="1"/>
 <text x="996.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM 1</text>
 <text x="1264.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="end">MC: one worker</text>
@@ -1614,16 +1622,24 @@
 <line x1="1255.6" y1="286.0" x2="1255.6" y2="312.0" stroke="#ea580c" stroke-width="1" stroke-linecap="butt"/>
 <rect x="996.0" y="286.0" width="268.0" height="26.0" rx="4" fill="none" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
 <text x="1130.0" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#e5e7eb" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">register file: a slice per thread</text>
-<rect x="996.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1030.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1064.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1098.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1132.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1166.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1200.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1234.0" y="328.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<text x="996.0" y="372.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">squares = warps: green = running, gray =</text>
-<text x="996.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">waiting on memory; SM runs a ready one</text>
+<rect x="1007.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1007.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1036.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1036.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1065.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1065.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1094.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1094.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1141.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1141.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1170.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1170.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1199.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1199.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1228.0" y="328.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1228.0" y="339.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<text x="996.0" y="372.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">green = running, gray = waiting on memory;</text>
+<text x="996.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">the SM runs a ready warp</text>
 <rect x="640.0" y="440.0" width="300.0" height="290.0" rx="14" fill="#111a2e" stroke="#e5e7eb" stroke-width="2" opacity="1"/>
 <text x="656.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM 2</text>
 <text x="924.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="end">MC: one worker</text>
@@ -1804,16 +1820,24 @@
 <line x1="915.6" y1="616.0" x2="915.6" y2="642.0" stroke="#ea580c" stroke-width="1" stroke-linecap="butt"/>
 <rect x="656.0" y="616.0" width="268.0" height="26.0" rx="4" fill="none" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
 <text x="790.0" y="634.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#e5e7eb" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">register file: a slice per thread</text>
-<rect x="656.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="690.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="724.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="758.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="792.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="826.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="860.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="894.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<text x="656.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">squares = warps: green = running, gray =</text>
-<text x="656.0" y="718.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">waiting on memory; SM runs a ready one</text>
+<rect x="667.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="667.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="696.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="696.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="725.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="725.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="754.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="754.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="801.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="801.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="830.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="830.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="859.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="859.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="888.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="888.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<text x="656.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">green = running, gray = waiting on memory;</text>
+<text x="656.0" y="718.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">the SM runs a ready warp</text>
 <rect x="980.0" y="440.0" width="300.0" height="290.0" rx="14" fill="#111a2e" stroke="#e5e7eb" stroke-width="2" opacity="1"/>
 <text x="996.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM 3</text>
 <text x="1264.0" y="470.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="end">MC: one worker</text>
@@ -1956,16 +1980,24 @@
 <line x1="1255.6" y1="616.0" x2="1255.6" y2="642.0" stroke="#ea580c" stroke-width="1" stroke-linecap="butt"/>
 <rect x="996.0" y="616.0" width="268.0" height="26.0" rx="4" fill="none" stroke="#ea580c" stroke-width="1.5" opacity="1"/>
 <text x="1130.0" y="634.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#e5e7eb" text-anchor="middle" paint-order="stroke" stroke="#0b1220" stroke-width="5" stroke-linejoin="round">register file: a slice per thread</text>
-<rect x="996.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1030.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1064.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1098.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1132.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1166.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1200.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<rect x="1234.0" y="658.0" width="28.0" height="22.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
-<text x="996.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">squares = warps: green = running, gray =</text>
-<text x="996.0" y="718.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">waiting on memory; SM runs a ready one</text>
+<rect x="1007.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1007.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1036.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1036.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1065.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1065.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1094.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1094.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1141.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1141.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1170.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1170.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#16a34a" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1199.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1199.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1228.0" y="658.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="1228.0" y="669.0" width="25.0" height="9.0" rx="2" fill="#9ca3af" stroke="none" stroke-width="0" opacity="1"/>
+<text x="996.0" y="702.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">green = running, gray = waiting on memory;</text>
+<text x="996.0" y="718.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="start">the SM runs a ready warp</text>
 <line x1="40.0" y1="580.0" x2="560.0" y2="580.0" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
 <text x="40.0" y="612.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#e5e7eb" text-anchor="start">SM (NVIDIA) = CU / WGP (AMD)</text>
 <text x="40.0" y="632.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="start">a worker thread in the pool</text>

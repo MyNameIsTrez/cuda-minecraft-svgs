@@ -469,11 +469,13 @@ def fig_sm():
             body.append(line(sx_, by + 176, sx_, by + 202, ORANGE, 1, cap="butt"))
         body.append(rr(bx + 16, by + 176, bw - 32, 26, "none", ORANGE, 1.5, 4))
         body.append(text(bx + bw / 2, by + 194, "register file: a slice per thread", 13, INK, "middle", halo=True))
-        for k in range(8):
-            run = k in RUNNING[n]
-            body.append(rr(bx + 16 + k * 34, by + 218, 28, 22, GREEN if run else WAIT, "none", 0, 3))
-        body.append(text(bx + 16, by + 262, "squares = warps: green = running, gray =", 13, MUTED))
-        body.append(text(bx + 16, by + 278, "waiting on memory; SM runs a ready one", 13, MUTED))
+        for k in range(8):                              # 8 warps, 4 per resident block, each as figure 1's two strips
+            col = GREEN if k in RUNNING[n] else WAIT
+            wx_ = bx + 16 + (k // 4) * 134 + 8 + 3 + (k % 4) * 29
+            body.append(rr(wx_, by + 218, 25, 9, col, "none", 0, 2))
+            body.append(rr(wx_, by + 229, 25, 9, col, "none", 0, 2))
+        body.append(text(bx + 16, by + 262, "green = running, gray = waiting on memory;", 13, MUTED))
+        body.append(text(bx + 16, by + 278, "the SM runs a ready warp", 13, MUTED))
 
     # legend
     body.append(line(40, 580, 560, 580, "#d1d5db", 1))
