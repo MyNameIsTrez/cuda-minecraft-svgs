@@ -784,15 +784,14 @@ TEXFILL = {"stone": ("stone", None), "dirt": ("dirt", None)}
 
 
 def fig_warp_behaviour():
-    SH = 400                                  # room for the bigger zoomed subchunk
+    SH = 355                                  # room for the bigger zoomed subchunk
     W, H = 1220, 1150 + SH
     c, x0, N = 24, 60, 32
     body = [text(40, 48, "What a warp does: four things to know", 28, INK, weight="bold"),
             text(40, 76, f"Warp {WARP} is two strips of 16 blocks in a subchunk; flattened it is lanes 0 to 31.", 17, MUTED)]
 
     # ---- 1 + 2: lockstep and shuffle in the translucent subchunk
-    body.append(text(40, 118, "1. Lockstep and 2. Shuffle", 20, GREEN, weight="bold"))
-    z = Iso(20, 610, 465)
+    z = Iso(20, 610, 420)
     N16, HX, HY, HZ = 16, 3, 1, 2                      # the same subchunk (blockIdx) and terrain as figure 1
     Y0 = 2 * WARP
     BASE = HY * N16
@@ -828,7 +827,7 @@ def fig_warp_behaviour():
         body += arrow(qx_, qy_, p1[0], p1[1], ORANGE, 2.5)
     body += ghost_front(z, 0, 0, 0, N16, N16, N16, "#bfdbfe", 0, BLUE, 2)
 
-    ty = 840                                           # the three notes sit in columns under the render
+    ty = 795                                           # the three notes sit in columns under the render
     cols = (60, 440, 820)
     body.append(text(cols[0], ty, "Lockstep", 18, GREEN, weight="bold"))
     body.append(text(cols[0], ty + 24, "All 32 green lanes run the same", 15, INK))
@@ -840,7 +839,7 @@ def fig_warp_behaviour():
     body.append(text(cols[1], ty + 44, f"The lower strip (y = {Y0}) is lanes 0 to 15,", 15, INK))
     body.append(text(cols[1], ty + 64, f"the strip above it (y = {Y0 + 1}) is lanes", 15, INK))
     body.append(text(cols[1], ty + 84, "16 to 31.", 15, INK))
-    body.append(text(cols[2], ty, "Shuffle (orange)", 18, ORANGE, weight="bold"))
+    body.append(text(cols[2], ty, "Shuffle", 18, ORANGE, weight="bold"))
     body.append(text(cols[2], ty + 24, "__shfl_sync(mask_2_11, v, 4):", 15, INK, family=MONO))
     body.append(text(cols[2], ty + 44, "lanes 2 and 11 read lane 4's v", 15, INK, family=MONO))
     body.append(text(cols[2], ty + 64, "straight from its register, no memory", 15, INK))
@@ -872,7 +871,7 @@ def fig_warp_behaviour():
     y = 640 + SH
     stone, dirt = "stone", "dirt"
     kinds = [stone if (i < 10 or i >= 20) else dirt for i in range(N)]
-    body.append(text(40, y - 30, "3. Divergence:  if (block == STONE) A(); else B();", 20, GREEN, weight="bold"))
+    body.append(text(40, y - 30, "Divergence:  if (block == STONE) A(); else B();", 20, GREEN, weight="bold"))
     body += strip(y, kinds)
     body.append(text(side, y + 17, "example: each lane's block, chosen to split the warp", 14, MUTED))
     body += strip(y + 46, kinds, numbers=False, op=[1 if k == stone else 0.15 for k in kinds])
@@ -883,7 +882,7 @@ def fig_warp_behaviour():
 
     # ---- 4 coalescing
     y = 880 + SH
-    body.append(text(40, y - 36, "4. Coalescing: neighbouring lanes should touch neighbouring memory", 20, GREEN, weight="bold"))
+    body.append(text(40, y - 36, "Coalescing: neighbouring lanes should touch neighbouring memory", 20, GREEN, weight="bold"))
     for k, (label, good) in enumerate((("good: lane i reads address i", True), ("bad: lane i reads address 5*i % 32", False))):
         yy = y + k * 150
         body += strip(yy, [GREEN] * N, numbers=False)
