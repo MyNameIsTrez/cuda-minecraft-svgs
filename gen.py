@@ -818,7 +818,7 @@ def fig_warp_behaviour():
         nx_, ny_ = -ey_, ex_                                   # perpendicular; bow it upward on screen
         if (ny_ > 0) != below:                                 # below = bow the arrow under the strip
             nx_, ny_ = -nx_, -ny_
-        k_ = 0.45
+        k_ = 0.9 if below else 0.45                           # the arrow under the strip bows further
         cx_, cy_ = mx_ + nx_ * k_, my_ + ny_ * k_
         t = 0.9
         qx_ = (1 - t) ** 2 * src[0] + 2 * (1 - t) * t * cx_ + t * t * p1[0]
