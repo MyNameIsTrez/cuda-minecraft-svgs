@@ -458,9 +458,10 @@ def fig_sm():
             body += chunk_voxels(mc, b % GX, b // GX % GY, b // (GX * GY))
             for pw in range(4):                         # this block's 4 warps: figure 1's two strips each, on the front face
                 col = GREEN if (k * 4 + pw) in RUNNING[n] else WAIT
-                for st in (0, 1):
-                    y0 = 0.3 + pw * 0.9 + st * 0.27
-                    body.append(mc.poly([(0, y0, 4), (4, y0, 4), (4, y0 + 0.22, 4), (0, y0 + 0.22, 4)], col, "none", 0, 1))
+                y0 = 0.3 + pw * 0.9                      # the warp's two strips of 16 blocks (0.25 units each)
+                for st in (0, 1):                        # each strip is outlined; the terrain stays visible through it
+                    y_ = y0 + st * 0.25
+                    body.append(mc.poly([(0, y_, 4), (4, y_, 4), (4, y_ + 0.25, 4), (0, y_ + 0.25, 4)], "none", col, 1.4))
             body += ghost_front(mc, 0, 0, 0, 4, 4, 4, "#bfdbfe", 0, BLUE, 2)
             body.append(text(bx + 16 + k * 134 + 67 + 46, by + 130, f"b{b}", 17, BLUE, "start", "bold", MONO))
         for k, b in enumerate((r1, r2)):               # the SM's shared memory, one slice per resident block
