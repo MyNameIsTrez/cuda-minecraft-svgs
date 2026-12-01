@@ -17,9 +17,9 @@
 <text x="500.0" y="102.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#9ca3af" text-anchor="middle">gridDim.x = 4 blocks  (MC: world width / 16)</text>
 <text x="164.0" y="144.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#9ca3af" text-anchor="middle">blockIdx.x = 0</text>
 <text x="388.0" y="144.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#9ca3af" text-anchor="middle">blockIdx.x = 1</text>
-<text x="612.0" y="144.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#60a5fa" text-anchor="middle">blockIdx.x = 2</text>
-<text x="612.0" y="162.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#60a5fa" text-anchor="middle">(MC subchunk)</text>
-<text x="836.0" y="144.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#9ca3af" text-anchor="middle">blockIdx.x = 3</text>
+<text x="612.0" y="144.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="normal" fill="#9ca3af" text-anchor="middle">blockIdx.x = 2</text>
+<text x="836.0" y="144.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#60a5fa" text-anchor="middle">blockIdx.x = 3</text>
+<text x="836.0" y="162.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#60a5fa" text-anchor="middle">(MC subchunk)</text>
 <use href="#tx-grass_side" transform="translate(52.0 196.0) scale(0.875)" opacity="1"/>
 <rect x="52.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(52.0 210.0) scale(0.875)" opacity="1"/>
@@ -195,192 +195,192 @@
 <use href="#tx-dirt" transform="translate(486.0 224.0) scale(0.875)" opacity="1"/>
 <rect x="486.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(500.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="500.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="500.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(500.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="500.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="500.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(500.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="500.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="500.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(514.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="514.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="514.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(514.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="514.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="514.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(514.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="514.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="514.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(528.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="528.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="528.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(528.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="528.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="528.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(528.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="528.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="528.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(542.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="542.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="542.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(542.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="542.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="542.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(542.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="542.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="542.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(556.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="556.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="556.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(556.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="556.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="556.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(556.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="556.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="556.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(570.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="570.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="570.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(570.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="570.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="570.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(570.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="570.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="570.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(584.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="584.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="584.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(584.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="584.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="584.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(584.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="584.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="584.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(598.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="598.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="598.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(598.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="598.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="598.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(598.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="598.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="598.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(612.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="612.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="612.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(612.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="612.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="612.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(612.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="612.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="612.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(626.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="626.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="626.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(626.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="626.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="626.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(640.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="640.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="640.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(640.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="640.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="640.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(654.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="654.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="654.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(654.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="654.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="654.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(668.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="668.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="668.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(668.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="668.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="668.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(682.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="682.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="682.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(682.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="682.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="682.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(682.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="682.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="682.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(696.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="696.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="696.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(696.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="696.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="696.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(696.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="696.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="696.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(710.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="710.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="710.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(710.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="710.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="710.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-dirt" transform="translate(710.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="710.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
+<rect x="710.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
 <use href="#tx-grass_side" transform="translate(724.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="724.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="724.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(724.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="724.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="724.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(724.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="724.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="724.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(738.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="738.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="738.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(738.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="738.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="738.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(738.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="738.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="738.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(752.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="752.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="752.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(752.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="752.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="752.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(752.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="752.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="752.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(766.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="766.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="766.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(766.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="766.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="766.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(766.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="766.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="766.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(780.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="780.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="780.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(780.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="780.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="780.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(780.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="780.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="780.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(794.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="794.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="794.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(794.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="794.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="794.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(794.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="794.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="794.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(808.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="808.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="808.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(808.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="808.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="808.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(808.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="808.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="808.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(822.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="822.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="822.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(822.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="822.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="822.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(836.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="836.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="836.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(836.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="836.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="836.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(850.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="850.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="850.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(850.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="850.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="850.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(864.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="864.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="864.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(864.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="864.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="864.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(878.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="878.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="878.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(878.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="878.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="878.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(892.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="892.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="892.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(892.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="892.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="892.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(892.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="892.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="892.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(906.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="906.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="906.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(906.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="906.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="906.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(906.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="906.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="906.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(920.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="920.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="920.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(920.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="920.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="920.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(920.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="920.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="920.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-grass_side" transform="translate(934.0 196.0) scale(0.875)" opacity="1"/>
-<rect x="934.0" y="196.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="934.0" y="196.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(934.0 210.0) scale(0.875)" opacity="1"/>
-<rect x="934.0" y="210.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="934.0" y="210.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <use href="#tx-dirt" transform="translate(934.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="934.0" y="224.0" width="14.0" height="14.0" fill="#000000" stroke="none" stroke-width="0" fill-opacity="0.3"/>
+<rect x="934.0" y="224.0" width="14.0" height="14.0" fill="#60a5fa" stroke="none" stroke-width="0" fill-opacity="0.22"/>
 <line x1="52.0" y1="190.0" x2="52.0" y2="244.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="butt"/>
 <line x1="276.0" y1="190.0" x2="276.0" y2="244.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="butt"/>
 <line x1="500.0" y1="190.0" x2="500.0" y2="244.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="butt"/>
 <line x1="724.0" y1="190.0" x2="724.0" y2="244.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="butt"/>
 <line x1="948.0" y1="190.0" x2="948.0" y2="244.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="butt"/>
-<use href="#tx-grass_side" transform="translate(570.0 196.0) scale(0.875)" opacity="1"/>
-<use href="#tx-dirt" transform="translate(570.0 210.0) scale(0.875)" opacity="1"/>
-<use href="#tx-dirt" transform="translate(570.0 224.0) scale(0.875)" opacity="1"/>
-<rect x="570.0" y="196.0" width="14.0" height="14.0" fill="none" stroke="#ea580c" stroke-width="3"/>
-<use href="#tx-creeper" transform="translate(570.00 173.25) scale(0.875)" clip-path="url(#cl0)"/>
-<use href="#tx-creeper" transform="translate(573.50 173.25) scale(0.875)" clip-path="url(#cl0)"/>
-<use href="#tx-creeper" transform="translate(556.00 162.75) scale(0.875)" clip-path="url(#cl1)"/>
-<use href="#tx-creeper" transform="translate(566.50 166.25) scale(0.875)" clip-path="url(#cl2)"/>
+<use href="#tx-grass_side" transform="translate(794.0 196.0) scale(0.875)" opacity="1"/>
+<use href="#tx-dirt" transform="translate(794.0 210.0) scale(0.875)" opacity="1"/>
+<use href="#tx-dirt" transform="translate(794.0 224.0) scale(0.875)" opacity="1"/>
+<rect x="794.0" y="196.0" width="14.0" height="14.0" fill="none" stroke="#ea580c" stroke-width="3"/>
+<use href="#tx-creeper" transform="translate(794.00 173.25) scale(0.875)" clip-path="url(#cl0)"/>
+<use href="#tx-creeper" transform="translate(797.50 173.25) scale(0.875)" clip-path="url(#cl0)"/>
+<use href="#tx-creeper" transform="translate(780.00 162.75) scale(0.875)" clip-path="url(#cl1)"/>
+<use href="#tx-creeper" transform="translate(790.50 166.25) scale(0.875)" clip-path="url(#cl2)"/>
 <text x="52.0" y="258.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">0</text>
 <text x="164.0" y="258.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">8</text>
 <text x="276.0" y="258.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">16</text>
@@ -390,18 +390,18 @@
 <text x="724.0" y="258.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">48</text>
 <text x="836.0" y="258.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">56</text>
 <text x="948.0" y="258.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#9ca3af" text-anchor="middle">64</text>
-<text x="594.0" y="188.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#ea580c" text-anchor="start">tid = 37</text>
-<line x1="52.0" y1="286.0" x2="500.0" y2="286.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round"/>
+<text x="818.0" y="188.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#ea580c" text-anchor="start">tid = 53</text>
+<line x1="52.0" y1="286.0" x2="724.0" y2="286.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round"/>
 <line x1="52.0" y1="280.0" x2="52.0" y2="292.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round"/>
-<line x1="500.0" y1="280.0" x2="500.0" y2="292.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round"/>
-<text x="276.0" y="312.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="normal" fill="#e5e7eb" text-anchor="middle"><tspan fill="#60a5fa" font-weight="bold">blockIdx.x</tspan> * <tspan fill="#60a5fa" font-weight="bold">blockDim.x</tspan> = 2 * 16 = 32</text>
-<text x="276.0" y="332.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="middle">MC: the subchunk's first block, in world coordinates</text>
-<line x1="500.0" y1="326.0" x2="570.0" y2="326.0" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
-<line x1="500.0" y1="320.0" x2="500.0" y2="332.0" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
-<line x1="570.0" y1="320.0" x2="570.0" y2="332.0" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
-<text x="584.0" y="332.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="normal" fill="#e5e7eb" text-anchor="start"><tspan fill="#ea580c" font-weight="bold">threadIdx.x</tspan> = 5</text>
-<text x="584.0" y="352.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">MC: offset inside the subchunk</text>
+<line x1="724.0" y1="280.0" x2="724.0" y2="292.0" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round"/>
+<text x="388.0" y="312.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="normal" fill="#e5e7eb" text-anchor="middle"><tspan fill="#60a5fa" font-weight="bold">blockIdx.x</tspan> * <tspan fill="#60a5fa" font-weight="bold">blockDim.x</tspan> = 3 * 16 = 48</text>
+<text x="388.0" y="332.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="middle">MC: the subchunk's first block, in world coordinates</text>
+<line x1="724.0" y1="326.0" x2="794.0" y2="326.0" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="724.0" y1="320.0" x2="724.0" y2="332.0" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="794.0" y1="320.0" x2="794.0" y2="332.0" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
+<text x="808.0" y="332.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="normal" fill="#e5e7eb" text-anchor="start"><tspan fill="#ea580c" font-weight="bold">threadIdx.x</tspan> = 5</text>
+<text x="808.0" y="352.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">MC: offset in the subchunk</text>
 <line x1="40.0" y1="372.0" x2="960.0" y2="372.0" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
-<text x="40.0" y="408.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="normal" fill="#e5e7eb" text-anchor="start"><tspan fill="#9ca3af" font-weight="bold">CUDA</tspan>  tid = <tspan fill="#60a5fa" font-weight="bold">blockIdx.x</tspan> * <tspan fill="#60a5fa" font-weight="bold">blockDim.x</tspan> + <tspan fill="#ea580c" font-weight="bold">threadIdx.x</tspan>  =  <tspan fill="#60a5fa" font-weight="bold">2</tspan> * <tspan fill="#60a5fa" font-weight="bold">16</tspan> + <tspan fill="#ea580c" font-weight="bold">5</tspan>  =  37</text>
+<text x="40.0" y="408.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="normal" fill="#e5e7eb" text-anchor="start"><tspan fill="#9ca3af" font-weight="bold">CUDA</tspan>  tid = <tspan fill="#60a5fa" font-weight="bold">blockIdx.x</tspan> * <tspan fill="#60a5fa" font-weight="bold">blockDim.x</tspan> + <tspan fill="#ea580c" font-weight="bold">threadIdx.x</tspan>  =  <tspan fill="#60a5fa" font-weight="bold">3</tspan> * <tspan fill="#60a5fa" font-weight="bold">16</tspan> + <tspan fill="#ea580c" font-weight="bold">5</tspan>  =  53</text>
 <text x="40.0" y="442.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="normal" fill="#e5e7eb" text-anchor="start"><tspan fill="#9ca3af" font-weight="bold">MC</tspan>    block_x = <tspan fill="#60a5fa" font-weight="bold">subchunk.x</tspan> * 16 + <tspan fill="#ea580c" font-weight="bold">block_x_offset_in_subchunk</tspan></text>
 </svg>

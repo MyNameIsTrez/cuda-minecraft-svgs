@@ -288,7 +288,7 @@ def fig_1d():
     cw, x0, y0, ch = 14, 52, 196, 42
     DIPS = set(range(8, 14)) | set(range(21, 24)) | set(range(41, 45)) | set(range(55, 60))   # columns one lower
     nchunks, per = 4, 16
-    BI, TI = 2, 5
+    BI, TI = 3, 5
     tid = BI * per + TI
     body = [text(40, 48, "The 1D index: tid = blockIdx.x * blockDim.x + threadIdx.x", 26, INK, weight="bold"),
             text(40, 76, "One row of the world along X: 4 subchunks of 16 blocks each.", 17, MUTED)]
@@ -354,7 +354,7 @@ def fig_1d():
     body += [line(xc, b2 + 40, xd, b2 + 40, ORANGE, 2.5), line(xc, b2 + 34, xc, b2 + 46, ORANGE, 2.5),
              line(xd, b2 + 34, xd, b2 + 46, ORANGE, 2.5)]
     body.append(text(xd + 14, b2 + 46, f"{tsp('threadIdx.x', ORANGE)} = {TI}", 17, INK, "start", family=MONO))
-    body.append(text(xd + 14, b2 + 66, "MC: offset inside the subchunk", 14, MUTED, "start"))
+    body.append(text(xd + 14, b2 + 66, "MC: offset in the subchunk", 14, MUTED, "start"))
 
     # formulas
     body.append(line(40, 372, W - 40, 372, "#d1d5db", 1))

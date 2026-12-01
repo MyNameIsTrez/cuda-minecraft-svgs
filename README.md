@@ -28,7 +28,7 @@ Figures (all dark mode; isometric ones use a translucent subchunk so inner struc
 
 - `01-world-and-subchunk.svg`: grid, block, warp and thread as world, subchunk, two strips and block, in one
   translucent subchunk with lane IDs on the strips; per-axis formulas, `linear`/`warp`/`lane`.
-- `02-index-1d.svg`: the 1D calculation on a row of 4 subchunks (tid = 2 * 16 + 5 = 37). Flat on purpose:
+- `02-index-1d.svg`: the 1D calculation on a row of 4 subchunks (tid = 3 * 16 + 5 = 53, the thread from figure 1). Flat on purpose:
   a 64-block row in 3D would slope off the page.
 - `03-sm-scheduler.svg`: grid queue of cubes, block scheduler, SMs, occupancy, shared memory, registers.
 - `04-warp-behaviour.svg`: lockstep and lane shuffle in the translucent subchunk, then divergence and
