@@ -419,10 +419,18 @@ def fig_sm():
                 else:
                     continue                # inside the grid, hidden behind other blocks
                 body.append(text(px, py + 4, f"b{ids(x_, y_, z_)}", 11, "#ffffff", "middle", "bold", MONO, halo=True))
-    body.append(text(qx, qy + 262, "gridDim = (4, 2, 3), the same grid as figure 1", 14, MUTED))
-    body.append(text(qx, qy + 282, "dark = already handed to an SM (b0..b7)", 14, MUTED))
-    body.append(text(qx, qy + 302, "blue edges = still waiting (b8..b23)", 14, MUTED))
-    body.append(text(qx, qy + 322, "b = x + y * 4 + z * 8; b0..b2 and b8..b10 are hidden inside", 13, MUTED))
+    px, py = q.p(2 * GX, 0, 4 * GZ)                     # axis names, as in figure 1
+    body.append(text(px - 22, py + 34, "blockIdx.x", 13, BLUE, "middle", "bold", MONO, rot=30))
+    px, py = q.p(4 * GX, 0, 2 * GZ)
+    body.append(text(px + 22, py + 34, "blockIdx.z", 13, BLUE, "middle", "bold", MONO, rot=-30))
+    px, py = q.p(0, 2 * GY, 4 * GZ)
+    body.append(text(px - 14, py, "blockIdx.y", 13, BLUE, "middle", "bold", MONO, rot=-90))
+    ny_ = qy + 296
+    body.append(text(qx, ny_, "gridDim = (4, 2, 3), the same grid as figure 1", 14, MUTED))
+    body.append(text(qx, ny_ + 20, "dark = already handed to an SM (b0..b7)", 14, MUTED))
+    body.append(text(qx, ny_ + 40, "blue edges = still waiting (b8..b23)", 14, MUTED))
+    body.append(text(qx, ny_ + 60, "b = blockIdx.x + blockIdx.y * 4 + blockIdx.z * 8", 13, MUTED))
+    body.append(text(qx, ny_ + 78, "b0..b2 and b8..b10 are hidden behind other blocks", 13, MUTED))
 
     # scheduler
     sx, sy, sw_, sh = 380, 215, 170, 150
