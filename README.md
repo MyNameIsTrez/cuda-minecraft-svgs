@@ -24,17 +24,41 @@ execution model to people who already know Minecraft's 16x16x16 subchunks.
 | no order between blocks | chunk load order near the player |
 | kernel launch boundary | worldgen stage boundary (ChunkStatus) |
 
-Figures (all dark mode; isometric ones use a translucent subchunk so inner structure shows through):
+## Figures
 
-- `01-world-and-subchunk.svg`: grid, block, warp and thread as world, subchunk, two strips and block, in one
-  translucent subchunk with lane IDs on the strips; per-axis formulas, `linear`/`warp`/`lane`.
-- `02-index-1d.svg`: the 1D calculation on a row of 4 subchunks (tid = 3 * 16 + 5 = 53, the thread from figure 1). Flat on purpose:
-  a 64-block row in 3D would slope off the page.
-- `03-sm-scheduler.svg`: grid queue of cubes, block scheduler, SMs, occupancy, shared memory, registers.
-- `04-warp-behaviour.svg`: lockstep and lane shuffle in the translucent subchunk, then divergence and
-  coalescing as strips.
-- `05-order-and-sync.svg`: `__syncthreads()` and `__shared__` in a translucent block, no ordering
-  between blocks, launches as stages.
+All dark mode. The isometric ones use a translucent subchunk so inner structure shows through.
+
+### 1. World and subchunk
+
+Grid, block, warp and thread as world, subchunk, two strips and block, in one translucent subchunk with lane IDs
+on the strips; per-axis formulas, `linear`/`warp`/`lane`.
+
+![World, subchunk, warp and thread](01-world-and-subchunk.svg)
+
+### 2. The 1D index
+
+The 1D calculation on a row of 4 subchunks (tid = 3 * 16 + 5 = 53, the thread from figure 1). Flat on purpose:
+a 64-block row in 3D would slope off the page.
+
+![The 1D index](02-index-1d.svg)
+
+### 3. SM scheduler
+
+Grid queue of cubes, block scheduler, SMs, occupancy, shared memory, registers.
+
+![The SM scheduler](03-sm-scheduler.svg)
+
+### 4. Warp behaviour
+
+Lockstep and lane shuffle in the translucent subchunk, then divergence and coalescing as strips.
+
+![Warp behaviour](04-warp-behaviour.svg)
+
+### 5. Order and sync
+
+`__syncthreads()` and `__shared__` in a translucent block, no ordering between blocks, launches as stages.
+
+![Order and sync](05-order-and-sync.svg)
 
 Where the analogy bends: Minecraft's 16 is fixed, `blockDim` is your choice (at most
 1024 threads per block on current GPUs), and an SM keeps many warps in flight, unlike a
