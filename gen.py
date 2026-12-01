@@ -866,7 +866,7 @@ def fig_world():
     BASE = HY * N                                   # world y of the subchunk's bottom layer
     col = lambda x, zq: surface_height(HX * N + x, HZ * N + zq)
     assert col(TX, TZ) - BASE == TY + 1             # the thread stands on the surface grass block
-    body += ghost_back(z, 0, 0, 0, N, N, N, "#dbeafe", 0.3, BLUE)
+    body += ghost_back(z, 0, 0, 0, N, N, N, "#dbeafe", 0, BLUE)
     body += terrain_voxels(z, N, N, lambda x, zq: min(col(x, zq), BASE + N), 3, y_base=BASE)
     body += xray_strips(z, N, WY)
     body.append(z.outline(TX, TY, TZ, 1, ORANGE, 2.2))
@@ -875,7 +875,7 @@ def fig_world():
         for i in range(N):
             lx, ly = z.p(i + 0.5, yy + 0.5, 1)
             body.append(text(lx, ly + 3.5, str(i + 16 * (yy - WY)), 8.5, "#ffffff", "middle", "bold", MONO))
-    body += ghost_front(z, 0, 0, 0, N, N, N, "#bfdbfe", 0.14, BLUE)
+    body += ghost_front(z, 0, 0, 0, N, N, N, "#bfdbfe", 0, BLUE)
 
     for i in (0, N - 1):
         px, py = z.p(i + 0.5, 0, N)

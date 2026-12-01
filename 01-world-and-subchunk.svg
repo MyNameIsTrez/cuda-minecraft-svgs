@@ -1143,9 +1143,9 @@
 <text x="40.0" y="580.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">a group of CUDA blocks, not one block.</text>
 <line x1="260.0" y1="296.0" x2="930.0" y2="176.0" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 5"/>
 <line x1="260.0" y1="400.0" x2="666.7" y2="632.0" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 5"/>
-<polygon points="930.0,480.0 1193.3,632.0 930.0,784.0 666.7,632.0" fill="#1e40af" fill-opacity="0.3" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="930.0,480.0 666.7,632.0 666.7,328.0 930.0,176.0" fill="#1e40af" fill-opacity="0.3" stroke="none" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="930.0,480.0 1193.3,632.0 1193.3,328.0 930.0,176.0" fill="#1e40af" fill-opacity="0.3" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="930.0,480.0 1193.3,632.0 930.0,784.0 666.7,632.0" fill="#1e40af" fill-opacity="0" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="930.0,480.0 666.7,632.0 666.7,328.0 930.0,176.0" fill="#1e40af" fill-opacity="0" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="930.0,480.0 1193.3,632.0 1193.3,328.0 930.0,176.0" fill="#1e40af" fill-opacity="0" stroke="none" stroke-width="0" stroke-linejoin="round"/>
 <line x1="930.0" y1="480.0" x2="1193.3" y2="632.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-dasharray="5 4"/>
 <line x1="930.0" y1="480.0" x2="930.0" y2="176.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-dasharray="5 4"/>
 <line x1="930.0" y1="480.0" x2="666.7" y2="632.0" stroke="#60a5fa" stroke-width="1.3" stroke-linecap="butt" stroke-dasharray="5 4"/>
@@ -1999,9 +1999,9 @@
 <text x="1135.7" y="478.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="bold" fill="#ffffff" text-anchor="middle">29</text>
 <text x="1152.1" y="488.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="bold" fill="#ffffff" text-anchor="middle">30</text>
 <text x="1168.6" y="497.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="bold" fill="#ffffff" text-anchor="middle">31</text>
-<polygon points="666.7,632.0 930.0,784.0 930.0,480.0 666.7,328.0" fill="#bfdbfe" fill-opacity="0.14" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
-<polygon points="1193.3,632.0 930.0,784.0 930.0,480.0 1193.3,328.0" fill="#bfdbfe" fill-opacity="0.14" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
-<polygon points="930.0,176.0 1193.3,328.0 930.0,480.0 666.7,328.0" fill="#bfdbfe" fill-opacity="0.14" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="666.7,632.0 930.0,784.0 930.0,480.0 666.7,328.0" fill="#bfdbfe" fill-opacity="0" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="1193.3,632.0 930.0,784.0 930.0,480.0 1193.3,328.0" fill="#bfdbfe" fill-opacity="0" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="930.0,176.0 1193.3,328.0 930.0,480.0 666.7,328.0" fill="#bfdbfe" fill-opacity="0" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="667.0" y="652.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="middle">0</text>
 <text x="1193.0" y="652.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="middle">0</text>
 <text x="656.7" y="627.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="normal" fill="#9ca3af" text-anchor="end">0</text>
