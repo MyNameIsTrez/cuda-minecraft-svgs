@@ -554,7 +554,7 @@ def fig_sm():
 # 06: order, sync and shared memory
 # --------------------------------------------------------------------------
 def fig_order():
-    W, H = 1240, 880
+    W, H = 1300, 880
     body = [text(40, 48, "Inside a block you can sync. Between blocks you normally cannot.", 28, INK, weight="bold"),
             text(40, 76, "Same rule as Minecraft: a chunk must not depend on which neighbour happened to load first.", 17, MUTED)]
 
@@ -603,9 +603,8 @@ def fig_order():
     body.append(text(640, 332, "same location, concurrent, a write, no synchronization", 14, MUTED))
     url = "https://blog.regehr.org/archives/490"       # John Regehr: race condition vs data race
     link = lambda t: f'<a href="{url}" target="_blank"><tspan fill="{BLUE}" text-decoration="underline">{t}</tspan></a>'
-    for yy, line_ in ((352, "MC: if load order can change the result, that is a race condition,"),
-                      (369, "and only a data race if chunk access is unsynchronized."),
-                      (386, link("(Regehr's explanation)"))):
+    for yy, line_ in ((362, "MC: if load order can change the result, that is a race condition,"),
+                      (382, "and only a data race if chunk access is unsynchronized. " + link("(Regehr's explanation)"))):
         body.append(text(640, yy, line_, 15, INK))
 
     # C: launches as generation stages (gantt)
