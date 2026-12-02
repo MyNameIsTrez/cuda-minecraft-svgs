@@ -453,7 +453,7 @@ def fig_1d():
     body += [line(xc, b2 + 40, xd, b2 + 40, ORANGE, 2.5), line(xc, b2 + 34, xc, b2 + 46, ORANGE, 2.5),
              line(xd, b2 + 34, xd, b2 + 46, ORANGE, 2.5)]
     body.append(text(xd + 14, b2 + 46, f"{tsp('threadIdx.x', ORANGE)} = {TI}", 17, INK, "start", family=MONO))
-    body.append(text(xd + 14, b2 + 66, "MC: offset in the subchunk", 14, MUTED, "start"))
+    body.append(text(xd + 14, b2 + 66, "MC: block offset", 14, MUTED, "start"))
 
     # formulas
     body.append(line(40, 372, W - 40, 372, "#d1d5db", 1))
@@ -907,7 +907,7 @@ def fig_warp_behaviour():
     SH = 385                                  # room for the bigger zoomed subchunk
     W, H = 1220, 1150 + SH
     c, x0, N = 24, 60, 32
-    body = [text(40, 48, "What a warp does: four things to know", 28, INK, weight="bold"),
+    body = [text(40, 48, "What a warp does: five things to know", 28, INK, weight="bold"),
             text(40, 76, f"Warp {WARP} is two strips of 16 blocks in a subchunk; flattened it is lanes 0 to 31.", 17, MUTED),
             text(40, 100, "AMD calls a warp a wavefront (or wave), with 32 or 64 lanes depending on the GPU.", 15, MUTED)]
 
@@ -994,7 +994,8 @@ def fig_warp_behaviour():
     kinds = [stone if (i < 10 or i >= 20) else dirt for i in range(N)]
     body.append(text(40, y - 30, "Divergence:  if (block == STONE) A(); else B();", 20, GREEN, weight="bold"))
     body += strip(y, kinds)
-    body.append(text(side, y + 17, "example: each lane's block, chosen to split the warp", 14, MUTED))
+    body.append(text(side, y + 12, "example: each lane's block,", 14, MUTED))
+    body.append(text(side, y + 30, "chosen to split the warp", 14, MUTED))
     body += strip(y + 46, kinds, numbers=False, op=[1 if k == stone else 0.15 for k in kinds])
     body.append(text(side, y + 46 + 17, "pass 1: run A, dirt lanes masked off", 14, INK))
     body += strip(y + 80, kinds, numbers=False, op=[1 if k == dirt else 0.15 for k in kinds])
