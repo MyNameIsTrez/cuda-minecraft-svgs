@@ -922,7 +922,7 @@ def fig_warp_behaviour():
     body += xray_strips(z, N16, Y0)
     lanes = {4: (4, Y0), 11: (11, Y0), 2: (2, Y0)}  # lane -> (threadIdx.x, threadIdx.y) at z = 0
     for lx_, ly_ in lanes.values():
-        body.append(z.outline(lx_, ly_, 0, 1, ORANGE, 2.2))
+        body.append(z.outline(lx_, ly_, 0, 1, ORANGE, 1.6))
     CX, CZ = 9, 13
     body += z.creeper(CX + 0.5, col(CX, CZ) - BASE, CZ + 0.5, 1)
     for yy in (Y0, Y0 + 1):
@@ -1078,7 +1078,7 @@ def fig_world():
     body += ghost_back(z, 0, 0, 0, N, N, N, "#dbeafe", 0, BLUE)
     body += terrain_voxels(z, N, N, lambda x, zq: min(col(x, zq), BASE + N), 3, y_base=BASE)
     body += xray_strips(z, N, WY)
-    body.append(z.outline(TX, TY, TZ, 1, ORANGE, 2.2))
+    body.append(z.outline(TX, TY, TZ, 1, ORANGE, 1.6))
     CX, CZ = 9, 13                       # the creeper stands on the ground at threadIdx.x = 9, z = 13
     body += z.creeper(CX + 0.5, col(CX, CZ) - BASE, CZ + 0.5, 1)
     for yy in (WY, WY + 1):
