@@ -78,6 +78,11 @@ and a translucent plane for the `__syncthreads()` barrier.
 Block and creeper textures in `textures/` come from Minecraft 1.12.2 (© Mojang). The grass top is
 tinted with the plains biome colour (`#91bd59`).
 
+## License
+
+The code (`gen.py`), the README and the generated figures' layout are under the MIT license, see `LICENSE`.
+The Minecraft textures in `textures/` are © Mojang and are not covered by it.
+
 ## Further reading
 
 Race condition vs. data race (used in figure 5): https://blog.regehr.org/archives/490
