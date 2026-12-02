@@ -554,7 +554,7 @@ def fig_sm():
 # 06: order, sync and shared memory
 # --------------------------------------------------------------------------
 def fig_order():
-    W, H = 1300, 880
+    W, H = 1300, 900
     body = [text(40, 48, "Inside a block you can sync. Between blocks you normally cannot.", 28, INK, weight="bold"),
             text(40, 76, "Same rule as Minecraft: a chunk must not depend on which neighbour happened to load first.", 17, MUTED)]
 
@@ -641,10 +641,11 @@ def fig_order():
     body.append(text(barrier, gy - 30, "end of launch 1", 14, INK, "middle", "bold", MONO))
     body.append(text(gx, gy - 30, "launch 1 (e.g. structures)", 15, BLUE, weight="bold"))
     body.append(text(barrier + 14, gy + 3 * rowh + 16, "launch 2 (e.g. features): starts after all of launch 1 is done", 15, "#0f766e", weight="bold"))
-    body.append(text(40, 760, "MC: ChunkStatus stages. A chunk needs its neighbours to have finished the previous stage; a launch boundary is the strict, global version.", 15, INK))
-    body.append(text(40, 790, "Order inside a launch is free (each SM keeps two blocks resident, placed differently each launch); between launches it is guaranteed.", 15, INK))
-    body.append(text(40, 830, "Best of all, make each block depend only on its own inputs, like per-chunk seeded worldgen:", 15, INK))
-    body.append(text(40, 854, "then the order stops mattering and no sync is needed.", 15, INK))
+    body.append(text(40, 756, "MC: worldgen's ChunkStatus stages (structures, then features, ...). A chunk needs its neighbours", 15, INK))
+    body.append(text(40, 776, "to have finished the previous stage; a launch boundary is the strict, global version.", 15, INK))
+    body.append(text(40, 806, "Inside a launch, the order of the blocks is free (each SM keeps two blocks resident, placed differently each launch). Between launches, the order is guaranteed.", 15, INK))
+    body.append(text(40, 846, "Best of all, make each block depend only on its own inputs, like per-chunk seeded worldgen:", 15, INK))
+    body.append(text(40, 870, "then the order stops mattering and no sync is needed.", 15, INK))
     return svg(W, H, body, "Shared memory and syncthreads inside a block, no ordering between blocks, kernel launches as stages")
 
 
