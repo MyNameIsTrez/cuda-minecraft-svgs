@@ -60,21 +60,20 @@ Lockstep and lane shuffle in the translucent subchunk, then divergence and coale
 
 ![Order and sync](05-order-and-sync.svg)
 
-Where the analogy bends: Minecraft's 16 is fixed, `blockDim` is your choice (at most
-1024 threads per block on current GPUs), and an SM keeps many warps in flight, unlike a
-CPU worker thread.
-
-Regenerate with `python3 gen.py` (standard library only).
+Where the analogy bends: Minecraft's 16 is fixed, `blockDim` is your choice, and an SM keeps many warps in
+flight, unlike a CPU worker thread. Also, a real block is limited to 1024 threads on current GPUs, so a
+16x16x16 block (4096 threads) is not launchable: the figures keep 16x16x16 because it is the subchunk.
 
 ## Regenerating
 
-`python3 gen.py` rewrites all five SVGs (standard library only).
+`python3 gen.py` rewrites all five SVGs (Python 3, standard library only).
 
 ## Textures
 
 A texture always means "this is a block in the world" (terrain, the creeper, the lanes' blocks in the divergence row).
-Abstract things get flat palette colours instead: green for warps and lanes (gray when stalled), blue for blocks,
-orange for threads, slate for memory and registers, and a translucent plane for the `__syncthreads()` barrier.
+Abstract things get flat palette colours instead: green for warps and lanes (gray when stalled), blue for blocks
+and their shared memory, orange for threads and their registers, slate for the global-memory strips in figure 4,
+and a translucent plane for the `__syncthreads()` barrier.
 
 Block and creeper textures in `textures/` come from Minecraft 1.12.2 (© Mojang). The grass top is
 tinted with the plains biome colour (`#91bd59`).

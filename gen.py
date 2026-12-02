@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Generate the "CUDA thread indexing in Minecraft terms" SVGs.
 
-Run:  python3 gen.py
-Writes 01-world.svg, 02-index-1d.svg and 03-warp.svg next to this script.
+Run:  python3 gen.py   (standard library only)
+Writes the five NN-*.svg figures next to this script.
 
 Legend used everywhere:
   blue   = CUDA block  = Minecraft subchunk (16x16x16)
@@ -13,6 +13,7 @@ import base64
 import math
 import re
 import struct
+import zlib
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent
@@ -43,19 +44,71 @@ _CLIPS = {}    # (name, region) -> clipPath id
 _MEAN = {}     # texture id -> mean colour, for the seam underlay
 
 
+def _read_png(path):
+    """(w, h, [(r, g, b, a), ...]) of an 8-bit, non-interlaced RGBA or palette PNG, standard library only."""
+    data = Path(path).read_bytes()
+    pos, idat, plte, trns = 8, b"", None, b""
+    while pos < len(data):
+        n, kind = struct.unpack(">I4s", data[pos:pos + 8])
+        body = data[pos + 8:pos + 8 + n]
+        if kind == b"IHDR":
+            w, h, depth, ctype, _, _, interlace = struct.unpack(">IIBBBBB", body)
+            assert depth == 8 and ctype in (3, 6) and interlace == 0, f"{path}: unsupported PNG"
+        elif kind == b"PLTE":
+            plte = body
+        elif kind == b"tRNS":
+            trns = body
+        elif kind == b"IDAT":
+            idat += body
+        pos += 12 + n
+    bpp = 4 if ctype == 6 else 1
+    raw, stride = zlib.decompress(idat), w * bpp
+    rows, prev = [], bytearray(stride)
+    for y in range(h):
+        f, line_ = raw[y * (stride + 1)], bytearray(raw[y * (stride + 1) + 1:(y + 1) * (stride + 1)])
+        for i in range(stride):
+            a_ = line_[i - bpp] if i >= bpp else 0
+            b_ = prev[i]
+            c_ = prev[i - bpp] if i >= bpp else 0
+            if f == 1:
+                line_[i] = (line_[i] + a_) & 255
+            elif f == 2:
+                line_[i] = (line_[i] + b_) & 255
+            elif f == 3:
+                line_[i] = (line_[i] + (a_ + b_) // 2) & 255
+            elif f == 4:
+                pa, pb, pc = abs(b_ - c_), abs(a_ - c_), abs(a_ + b_ - 2 * c_)
+                line_[i] = (line_[i] + (a_ if pa <= pb and pa <= pc else b_ if pb <= pc else c_)) & 255
+        rows.append(line_)
+        prev = line_
+    if ctype == 6:
+        px = [tuple(r[i:i + 4]) for r in rows for i in range(0, stride, 4)]
+    else:
+        px = [(plte[3 * i], plte[3 * i + 1], plte[3 * i + 2], trns[i] if i < len(trns) else 255)
+              for r in rows for i in r]
+    return w, h, px
+
+
+def _png_bytes(w, h, px):
+    """An RGBA PNG from (r, g, b, a) tuples."""
+    raw = b"".join(b"\x00" + bytes(v for q in px[y * w:(y + 1) * w] for v in q) for y in range(h))
+    chunk = lambda k, d: struct.pack(">I", len(d)) + k + d + struct.pack(">I", zlib.crc32(k + d))
+    return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 6, 0, 0, 0))
+            + chunk(b"IDAT", zlib.compress(raw, 9)) + chunk(b"IEND", b""))
+
+
+def _set_mean(vid, px):
+    solid = [q for q in px if q[3] > 0]
+    _MEAN[vid] = "#%02x%02x%02x" % tuple(round(sum(q[i] for q in solid) / len(solid)) for i in range(3))
+
+
 def _tex(name):
     if name not in _TEX:
         data = (TEXDIR / f"{name}.png").read_bytes()
         w, h = struct.unpack(">II", data[16:24])
         _TEX[name] = (w, h, base64.b64encode(data).decode())
-        from PIL import Image
-        _MEAN_set(name, Image.open(TEXDIR / f"{name}.png"))
+        _set_mean(name, _read_png(TEXDIR / f"{name}.png")[2])
     return _TEX[name]
-
-
-def _MEAN_set(vid, im):
-    px = [q for q in im.convert("RGBA").getdata() if q[3] > 0]
-    _MEAN[vid] = "#%02x%02x%02x" % tuple(round(sum(q[i] for q in px) / len(px)) for i in range(3))
 
 
 def _variant(name, shade, tint, tint_op):
@@ -66,22 +119,16 @@ def _variant(name, shade, tint, tint_op):
     """
     vid = f"{name}-s{round(shade * 100)}" + (f"-{tint.lstrip('#')}{round(tint_op * 100)}" if tint else "")
     if vid not in _TEX:
-        from PIL import Image
-        import io
-        im = Image.open(TEXDIR / f"{name}.png").convert("RGBA")
-        px = im.load()
+        w, h, px = _read_png(TEXDIR / f"{name}.png")
         tr = tuple(int(tint.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4)) if tint else None
-        for y in range(im.height):
-            for x in range(im.width):
-                r, g, b, a = px[x, y]
-                c = [r * (1 - shade), g * (1 - shade), b * (1 - shade)]
-                if tr:
-                    c = [c[i] * (1 - tint_op) + tr[i] * tint_op for i in range(3)]
-                px[x, y] = (round(c[0]), round(c[1]), round(c[2]), a)
-        buf = io.BytesIO()
-        im.save(buf, "PNG")
-        _TEX[vid] = (im.width, im.height, base64.b64encode(buf.getvalue()).decode())
-        _MEAN_set(vid, im)
+        out = []
+        for r, g, b, a in px:
+            c = [r * (1 - shade), g * (1 - shade), b * (1 - shade)]
+            if tr:
+                c = [c[i] * (1 - tint_op) + tr[i] * tint_op for i in range(3)]
+            out.append((round(c[0]), round(c[1]), round(c[2]), a))
+        _TEX[vid] = (w, h, base64.b64encode(_png_bytes(w, h, out)).decode())
+        _set_mean(vid, out)
     return vid
 
 
