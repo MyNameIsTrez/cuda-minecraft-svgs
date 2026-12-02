@@ -1078,7 +1078,7 @@ def fig_world():
 
     # ---- formulas -------------------------------------------------------
     body.append(line(40, 818, W - 40, 818, "#d1d5db", 1))
-    FX = 200                                  # the two columns (600 + 124 gap + 380 wide) centred on the canvas
+    FX = 182                                  # the two columns (636 + 124 gap + 376 wide) centred on the canvas
     for n, (axis, ax, tx_) in enumerate((("x", HX, TX), ("y", HY, TY), ("z", HZ, TZ))):
         yy = 852 + n * 28
         body.append(text(FX, yy,
@@ -1088,11 +1088,11 @@ def fig_world():
                          f"{tsp(ax * 16 + tx_, INK)}",
                          18, INK, family=MONO, weight="normal"))
     lin = TX + TY * 16 + TZ * 256
-    body.append(text(FX + 720, 852, f"{tsp('linear', ORANGE)} = {TX} + {TY} * 16 + {TZ} * 256 = {lin}", 18, INK,
+    body.append(text(FX + 760, 852, f"{tsp('linear', ORANGE)} = {TX} + {TY} * 16 + {TZ} * 256 = {lin}", 18, INK,
                      family=MONO, weight="normal"))
-    body.append(text(FX + 720, 880, f"{tsp('warp', GREEN)} = {lin} / 32 = {lin // 32}", 18, INK, family=MONO,
+    body.append(text(FX + 760, 880, f"{tsp('warp', GREEN)} = {lin} / 32 = {lin // 32}", 18, INK, family=MONO,
                      weight="normal"))
-    body.append(text(FX + 720, 908, f"{tsp('lane', GREEN)} = {lin} % 32 = {lin % 32}", 18, INK, family=MONO,
+    body.append(text(FX + 760, 908, f"{tsp('lane', GREEN)} = {lin} % 32 = {lin % 32}", 18, INK, family=MONO,
                      weight="normal"))
     return svg(W, H, body, "A CUDA grid, block, warp and thread drawn as a Minecraft world with a translucent subchunk")
 
