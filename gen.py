@@ -604,7 +604,7 @@ def fig_order():
     url = "https://blog.regehr.org/archives/490"       # John Regehr: race condition vs data race
     link = lambda t: f'<a href="{url}" target="_blank"><tspan fill="{BLUE}" text-decoration="underline">{t}</tspan></a>'
     for yy, line_ in ((362, "MC: if load order can change the result, that is a race condition,"),
-                      (382, "and only a data race if chunk access is unsynchronized. " + link("(Regehr's explanation)"))):
+                      (382, "and only a data race if chunk access is unsynchronized: " + link("blog.regehr.org/archives/490"))):
         body.append(text(640, yy, line_, 15, INK))
 
     # C: launches as generation stages (gantt)
