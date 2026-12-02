@@ -1062,12 +1062,12 @@ def fig_world():
     body.append(text(430, cy + 37, "blockDim = (16, 16, 16)", 14, MUTED, family=MONO, halo=True))
 
     tx, ty = z.p(TX + 1, TY + 1, TZ + 0.5)
-    LX = 1130                                   # the label sits up and to the right, so the leader is slanted
+    LX = 1110                                   # the label sits up and to the right, so the leader is slanted
     body.append(line(tx, ty, LX - 8, 122, ORANGE, 2))
     body.append(dot(tx, ty, ORANGE))
     body.append(text(LX, 126, "CUDA thread (MC block)", 19, ORANGE, weight="bold", halo=True))
-    body.append(text(LX, 148, f"threadIdx = ({TX}, {TY}, {TZ})", 14, MUTED, family=MONO, halo=True))
-    body.append(text(LX, 166, f"= lane {(TX + 16 * TY) % 32} of warp {(TX + 16 * TY) // 32}", 14, MUTED, family=MONO, halo=True))
+    body.append(text(LX, 148, f"threadIdx = ({TX}, {TY}, {TZ})  =  lane {(TX + 16 * TY) % 32} of warp {(TX + 16 * TY) // 32}",
+                     14, MUTED, family=MONO, halo=True))
 
     wx, wy = z.p(N, WY + 1, 0.5)
     body.append(line(wx, wy, 1236, wy + 8, GREEN, 2))
