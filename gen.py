@@ -1082,7 +1082,7 @@ def fig_world():
     for n, (axis, ax, tx_) in enumerate((("x", HX, TX), ("y", HY, TY), ("z", HZ, TZ))):
         yy = 852 + n * 28
         body.append(text(FX, yy,
-                         f"{tsp('blockIdx.' + axis, BLUE)} * {tsp('blockDim.' + axis, BLUE)} + "
+                         f"{axis} = {tsp('blockIdx.' + axis, BLUE)} * {tsp('blockDim.' + axis, BLUE)} + "
                          f"{tsp('threadIdx.' + axis, ORANGE)}  =  "
                          f"{tsp(ax, BLUE)} * {tsp(16, BLUE)} + {tsp(tx_, ORANGE)}  =  "
                          f"{tsp(ax * 16 + tx_, INK)}",
