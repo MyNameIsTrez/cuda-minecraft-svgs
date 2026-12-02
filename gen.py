@@ -554,7 +554,7 @@ def fig_sm():
 # 06: order, sync and shared memory
 # --------------------------------------------------------------------------
 def fig_order():
-    W, H = 1200, 880
+    W, H = 1240, 880
     body = [text(40, 48, "Inside a block you can sync. Between blocks you normally cannot.", 28, INK, weight="bold"),
             text(40, 76, "Same rule as Minecraft: a chunk must not depend on which neighbour happened to load first.", 17, MUTED)]
 
