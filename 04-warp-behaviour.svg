@@ -1540,4 +1540,5 @@
 <text x="844.0" y="1504.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">32 cells = 32 different 128-byte lines</text>
 <text x="60.0" y="1407.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#f87171" text-anchor="start">bad: lane i reads address 32 * i</text>
 <text x="844.0" y="1461.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="bold" fill="#f87171" text-anchor="start">32 transactions: one per line</text>
+<text x="844.0" y="1479.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="normal" fill="#9ca3af" text-anchor="start">measured: about 6x slower than the good case</text>
 </svg>

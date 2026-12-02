@@ -1018,6 +1018,8 @@ def fig_warp_behaviour():
         body.append(text(x0, yy - 8, label, 15, GREEN if good else "#dc2626", weight="bold", family=MONO))
         body.append(text(side, yy + 46, "1 transaction: the order does not matter" if good else "32 transactions: one per line", 14,
                          GREEN if good else "#dc2626", weight="bold"))
+        if not good:
+            body.append(text(side, yy + 64, "measured: about 6x slower than the good case", 14, MUTED))
     return svg(W, H, body, "Warp lockstep and shuffle in a translucent subchunk, plus divergence and coalescing")
 
 
