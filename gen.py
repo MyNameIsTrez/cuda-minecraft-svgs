@@ -580,7 +580,7 @@ def fig_order():
     for (px_, py_), (lx, ly), lab, sub, col in (
             (c.p(1.45, 2.3, 2.15), (360, 170), "CUDA threads t0, t1, ...", "MC: the blocks inside the subchunk", ORANGE),
             (c.p(3, 3.2, 2), (360, 232), "__syncthreads()", "a barrier: everyone waits at this plane", INK),
-            (c.p(3.2, 0.7, 3.3), (360, 294), "__shared__ memory", "fast scratchpad of this block", INK)):
+            (c.p(3.2, 0.7, 3.3), (360, 294), "__shared__ memory", "fast scratchpad of this block", BLUE)):
         body.append(line(px_, py_, lx - 8, ly - 5, col, 1.3))
         body.append(dot(px_, py_, col, 3.5))
         body.append(text(lx, ly, lab, 16, col, weight="bold", family=MONO))
@@ -1062,11 +1062,12 @@ def fig_world():
     body.append(text(430, cy + 37, "blockDim = (16, 16, 16)", 14, MUTED, family=MONO, halo=True))
 
     tx, ty = z.p(TX + 1, TY + 1, TZ + 0.5)
-    body.append(line(tx, ty, tx, 128, ORANGE, 2))
+    LX = 1130                                   # the label sits up and to the right, so the leader is slanted
+    body.append(line(tx, ty, LX - 8, 122, ORANGE, 2))
     body.append(dot(tx, ty, ORANGE))
-    body.append(text(tx + 12, 126, "CUDA thread (MC block)", 19, ORANGE, weight="bold", halo=True))
-    body.append(text(tx + 12, 148, f"threadIdx = ({TX}, {TY}, {TZ})  =  lane {(TX + 16 * TY) % 32} of warp {(TX + 16 * TY) // 32}",
-                     14, MUTED, family=MONO, halo=True))
+    body.append(text(LX, 126, "CUDA thread (MC block)", 19, ORANGE, weight="bold", halo=True))
+    body.append(text(LX, 148, f"threadIdx = ({TX}, {TY}, {TZ})", 14, MUTED, family=MONO, halo=True))
+    body.append(text(LX, 166, f"= lane {(TX + 16 * TY) % 32} of warp {(TX + 16 * TY) // 32}", 14, MUTED, family=MONO, halo=True))
 
     wx, wy = z.p(N, WY + 1, 0.5)
     body.append(line(wx, wy, 1236, wy + 8, GREEN, 2))
